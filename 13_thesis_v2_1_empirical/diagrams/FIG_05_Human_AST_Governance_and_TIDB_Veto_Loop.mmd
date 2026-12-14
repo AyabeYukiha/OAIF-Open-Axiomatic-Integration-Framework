@@ -1,0 +1,13 @@
+%% FIG_05: Human AST Governance Plane, HGPI Procedures & TIDB Anti-Rubber-Stamp Loop (Ch. 9, Pipeline A Human-Side Diagram)
+flowchart LR
+    subgraph GOV["(一) 人類端治理平面 (Appendix H)"]
+        ART["IV.A 治理產出物件<br/>AST_CONFIG / TERM_ENTRY / ABBREV_LOCK<br/>UCCI_FRAME / SSCI_REPORT / LIT_R0_ENTRY / UCCI_MG-HGPI"]
+        HGPI["IV.B HGPI 程序性介面<br/>HGPI-UCCI-INIT / HGPI-TMA-REGISTER<br/>HGPI-SSCI-CHECK / HGPI-LIT-R0-ADD"]
+        AST["人類 AST 意識架構校準者<br/>語義校準 / 文明邊界標記 / 出版問責<br/>(絕非 AI 模組)"]
+        ART --> HGPI --> AST
+    end
+    subgraph TIDB_LOOP["(二) 流道 A：TIDB 防橡皮圖章迴路 (§9.5)"]
+        T0["版本化 Tier 0 原文<br/>Inventory v1.1 (已鎖) / Blueprint v1.2 & Registry v0.2 (候選)"] --> TIDB["TIDB (DP-7)<br/>Tier 1 邏輯圖 + Tier 2 省略項與反例 + Tier 0 錨點"]
+        TIDB --> GATE["人類 AST 實質否決閘門<br/>ACCEPT / REJECT / DEFER + 理由<br/>(不可回查即 PENDING)"]
+        GATE -.->|"直核對應之版本化 Tier 0 原文"| T0
+    end

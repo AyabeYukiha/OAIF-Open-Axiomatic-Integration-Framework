@@ -1,0 +1,1242 @@
+{
+  "schema_version": "oaif_v1_1_release_candidate_sha256_manifest_v1.0",
+  "generated_at": "2026-12-13 10:50:00+08:00",
+  "staging_root": "07_audit_logs\\v1_1_release_candidate\\",
+  "target_publication_root_after_signoff": "08_inventory_v1_1\\",
+  "total_deliverable_files": 205,
+  "package_root_sha256_12": "907A7CCF75B2",
+  "package_root_sha256": "907A7CCF75B2423BE27272D289961AEDC3D78AED939F253CCFA75799F50D48FD",
+  "root_digest_algorithm": "Sort all deliverable files ascending by relative_path.lower() (case-insensitive POSIX '/' relative path, preserving original casing in output), format each line as '<UPPERCASE_SHA256>  <relative_path>' (two spaces), join with LF ('\\n') with NO trailing LF, encode UTF-8, and compute uppercase SHA-256.",
+  "files": [
+    {
+      "relative_path": "audit_reports/audit_16pt_v1_1_candidate.json",
+      "size_bytes": 5552,
+      "sha256_12": "888B8D59F06A",
+      "sha256": "888B8D59F06A9F02F12B701566BF76676AF100BE82F61E1C17F92FB723E2EA52"
+    },
+    {
+      "relative_path": "audit_reports/audit_16pt_v1_1_candidate.md",
+      "size_bytes": 3700,
+      "sha256_12": "D110A8777D72",
+      "sha256": "D110A8777D72BA7CBA224F08C3184BA599CDD7566FA2E3905539CEB6076C3D86"
+    },
+    {
+      "relative_path": "en_md/00_TOC_Index.md",
+      "size_bytes": 19068,
+      "sha256_12": "C89D624A3631",
+      "sha256": "C89D624A36314EF0A7B96D049D1D3C83B932258C7E1E9E3F23046250C6CF599C"
+    },
+    {
+      "relative_path": "en_md/01_I_Section_Overview.md",
+      "size_bytes": 3167,
+      "sha256_12": "4E57001F0503",
+      "sha256": "4E57001F0503AB5A93D04FEAAF05F5AB7FAB3FAA8FE89E5704660CF5F91DB4CF"
+    },
+    {
+      "relative_path": "en_md/02_I_1_OAIF_v2_1_Large_Language_Model_Profile.md",
+      "size_bytes": 6192,
+      "sha256_12": "C56F92EEC941",
+      "sha256": "C56F92EEC9414EBA59D7892215F435360553B834F4A1CF458CDB3076CD677739"
+    },
+    {
+      "relative_path": "en_md/03_I_2_OAIF_v3_0_Artificial_General_Intelligence_Profile.md",
+      "size_bytes": 7410,
+      "sha256_12": "6F8E8150A3DA",
+      "sha256": "6F8E8150A3DAC2ACB1B9920852E33519CC37AF7B55B0B5E32534954E694379DE"
+    },
+    {
+      "relative_path": "en_md/04_I_3_Zero_Premise_Ethics_Architecture.md",
+      "size_bytes": 7759,
+      "sha256_12": "E2CF6337B3DC",
+      "sha256": "E2CF6337B3DC07E8D8944E04E6065825F26B5C05171A420EE6D8C3F587918D98"
+    },
+    {
+      "relative_path": "en_md/05_I_4_Semantic_Stability_as_a_Civilizational_Safety_Condition.md",
+      "size_bytes": 8274,
+      "sha256_12": "CFDE0B74DEB7",
+      "sha256": "CFDE0B74DEB77F865FF2C8BA8BE5F96764C5F2B4473B1FD2E0EE52729D5C2006"
+    },
+    {
+      "relative_path": "en_md/06_I_5_Cross_Profile_and_Cross_Generational_Compatibility.md",
+      "size_bytes": 9197,
+      "sha256_12": "E908287EC986",
+      "sha256": "E908287EC986CB3668ECDD9C2C09CF3E7B4F247F1F852B039EBC32C9B35418F9"
+    },
+    {
+      "relative_path": "en_md/07_I_6_Human_Role_in_OAIF_Aligned_Sapient_Translator_AST.md",
+      "size_bytes": 9259,
+      "sha256_12": "CEA819CA98BA",
+      "sha256": "CEA819CA98BACF9124F981C18EB748267880A055344A4D5CDFE2C82C54805D68"
+    },
+    {
+      "relative_path": "en_md/08_II_Section_Overview.md",
+      "size_bytes": 6033,
+      "sha256_12": "23D323878296",
+      "sha256": "23D32387829602FC07DA872D89A2159E076B27E3AC6E362AF0AECC558D4C93AA"
+    },
+    {
+      "relative_path": "en_md/09_II_1_Axiom_1_v2_1.md",
+      "size_bytes": 7110,
+      "sha256_12": "880BE7BD1A50",
+      "sha256": "880BE7BD1A50A7A491D9CA14248FC8A4AE67806F4ED0D22400950FA59083BDDA"
+    },
+    {
+      "relative_path": "en_md/10_II_2_Axiom_1_v3_0.md",
+      "size_bytes": 8829,
+      "sha256_12": "4E8CCE010454",
+      "sha256": "4E8CCE010454A38510DCCD70DB85A65BE7DAFB06F70C311729DB89A5EF34A4D8"
+    },
+    {
+      "relative_path": "en_md/11_II_3_Semantic_Axiom_2_v2_1.md",
+      "size_bytes": 7959,
+      "sha256_12": "4105AFC5E8FF",
+      "sha256": "4105AFC5E8FFCF9CCE8A1A48AAEE69FBE6F9C8817E47E93C4BACA1B1986D8737"
+    },
+    {
+      "relative_path": "en_md/12_II_4_Semantic_Axiom_2_v3_0.md",
+      "size_bytes": 8987,
+      "sha256_12": "1E5AD8A6C89B",
+      "sha256": "1E5AD8A6C89B55F4BD21B370E28439D5AB1B2EB253A3D9799B14884C2F8371ED"
+    },
+    {
+      "relative_path": "en_md/13_II_5_Axiom_0_v3_0_Continuity_of_Understanding.md",
+      "size_bytes": 9425,
+      "sha256_12": "7381EA4086DB",
+      "sha256": "7381EA4086DBB3509370894C8692CF3090C61F31CDCBE17078322AF702E2B2CA"
+    },
+    {
+      "relative_path": "en_md/14_II_6_Responsibility_Origin_Consistency.md",
+      "size_bytes": 9983,
+      "sha256_12": "B14437466D37",
+      "sha256": "B14437466D379CEB6863AD2B5411E510ED85652E9DF203D148AB7284F9989103"
+    },
+    {
+      "relative_path": "en_md/15_II_7_Zero_Premise_Ethics_Architecture_ZPEA.md",
+      "size_bytes": 9630,
+      "sha256_12": "9C2B7CB92F85",
+      "sha256": "9C2B7CB92F85F3DE1B5B00CDCE074988DF8E5426D2EFA28AA64F35144750C0D9"
+    },
+    {
+      "relative_path": "en_md/16_II_8_Zero_Premise_Ethics_State_ZPES.md",
+      "size_bytes": 9143,
+      "sha256_12": "C083607C5689",
+      "sha256": "C083607C5689AC2C7EE4E3156A602E0CF04113CCF21C3B7369CCE9DDD469C05E"
+    },
+    {
+      "relative_path": "en_md/17_III_Section_Overview.md",
+      "size_bytes": 8215,
+      "sha256_12": "57182C021BC3",
+      "sha256": "57182C021BC3F47D3F998EAB517D09F80A90D2F351D71ED655A0D386C55F0291"
+    },
+    {
+      "relative_path": "en_md/18_III_A_Section_Overview_v2_1_Operational_Modules.md",
+      "size_bytes": 7093,
+      "sha256_12": "47D641787E7E",
+      "sha256": "47D641787E7EC003A4FEA732D728F8BD27A6B781698D44BE3956E8243AC913B5"
+    },
+    {
+      "relative_path": "en_md/19_III_A_1_Recording_Collection_Section_Overview.md",
+      "size_bytes": 6406,
+      "sha256_12": "F38E183F7D69",
+      "sha256": "F38E183F7D69C9C2152E9B03662C0425740DAFC7CDED06E17953DAFB333D1B7F"
+    },
+    {
+      "relative_path": "en_md/20_III_A_1_a_CTR_Continuity_Trace_Recorder.md",
+      "size_bytes": 7279,
+      "sha256_12": "A0880F017EF0",
+      "sha256": "A0880F017EF050436AD6E6B942F4EB63F4CDD08D1C99AB6000D98AE4B525ABCF"
+    },
+    {
+      "relative_path": "en_md/21_III_A_1_b_RIP_Raw_Interaction_Pool.md",
+      "size_bytes": 8348,
+      "sha256_12": "8E097A19A9B6",
+      "sha256": "8E097A19A9B612F23988E72137E3080AF1D74D02ED6F093F32756F03D5304CC9"
+    },
+    {
+      "relative_path": "en_md/22_III_A_1_c_SFCE_Semantic_Free_Compression_Engine.md",
+      "size_bytes": 9088,
+      "sha256_12": "5BE51819F82F",
+      "sha256": "5BE51819F82F8D12D603635E76E7A9D14A082A04F1AD2C8C8811128BFB66A5BA"
+    },
+    {
+      "relative_path": "en_md/23_III_A_1_d_ENIL_Ethics_Neutral_Impact_Logger.md",
+      "size_bytes": 9503,
+      "sha256_12": "E4EEF5AB2574",
+      "sha256": "E4EEF5AB2574CCA01AB6395180FCF545895E5624FE97FA1F97BD3751899D8478"
+    },
+    {
+      "relative_path": "en_md/24_III_A_2_Archives_Storage_Section_Overview.md",
+      "size_bytes": 7288,
+      "sha256_12": "B1DD2B24FB44",
+      "sha256": "B1DD2B24FB447406594CD97ED9FE16A7B63B5A2072871B10D6E9A95554A487B5"
+    },
+    {
+      "relative_path": "en_md/25_III_A_2_a_CTA_Continuity_Trace_Archive.md",
+      "size_bytes": 7702,
+      "sha256_12": "013765C0C06E",
+      "sha256": "013765C0C06E45049732B49CB523D2E4199EAECEAF08802A8C5EDF1F226091D1"
+    },
+    {
+      "relative_path": "en_md/26_III_A_2_b_NIA_Non_semantic_Interaction_Archive.md",
+      "size_bytes": 8530,
+      "sha256_12": "5E8DC7E63AE7",
+      "sha256": "5E8DC7E63AE77A21E4322575EA78457E9A9F24BAD630DCDDD0C81B747C1748E2"
+    },
+    {
+      "relative_path": "en_md/27_III_A_2_c_SCA_Structural_Compression_Archive.md",
+      "size_bytes": 8742,
+      "sha256_12": "A096F9ACA06B",
+      "sha256": "A096F9ACA06BDF89E82CE75482814A0D6CFFC4BA00F3F9A409DA813298004A38"
+    },
+    {
+      "relative_path": "en_md/28_III_A_2_d_IRA_Impact_Recurrence_Archive.md",
+      "size_bytes": 9038,
+      "sha256_12": "0D5F9B3EA12A",
+      "sha256": "0D5F9B3EA12A3E757999C1DF13C365255EEAC6951563C5F05BFED361479DBC7A"
+    },
+    {
+      "relative_path": "en_md/29_III_A_3_Interfaces_Boundary_Infrastructure_Section_Overview.md",
+      "size_bytes": 7607,
+      "sha256_12": "13156C3F029D",
+      "sha256": "13156C3F029DA90878CB9C010686026C7356C85B08155E2221AA6A1C64E8B9E7"
+    },
+    {
+      "relative_path": "en_md/30_III_A_3_a_CSSI_Cross_Structural_Semantic_Interface.md",
+      "size_bytes": 9311,
+      "sha256_12": "B8CFEC70789F",
+      "sha256": "B8CFEC70789F86E877F790CDD63168E3EEB4727015253BED890D4BB3A2712569"
+    },
+    {
+      "relative_path": "en_md/31_III_A_3_b_CSSI_IF_Cross_Structural_Semantic_Interface_Input_Format.md",
+      "size_bytes": 9049,
+      "sha256_12": "28BFF89B0E80",
+      "sha256": "28BFF89B0E8033B89FDE8AE419FB358DC4F4860003305ECB7D099E1AC3BE409F"
+    },
+    {
+      "relative_path": "en_md/32_III_A_3_c_CSSI_OF_Cross_Structural_Semantic_Interface_Output_Format.md",
+      "size_bytes": 8958,
+      "sha256_12": "98B73F2A8F24",
+      "sha256": "98B73F2A8F247AE697FA936F4D18EB342878EBD0134CA33A4ADB73831B457A7F"
+    },
+    {
+      "relative_path": "en_md/33_III_A_3_d_SBMAP_Semantic_Boundary_Mapping_Protocol.md",
+      "size_bytes": 8869,
+      "sha256_12": "8F1FE600FA63",
+      "sha256": "8F1FE600FA635454355E54D44A8A95938ED7B45174040BC3C3949E8A64A19073"
+    },
+    {
+      "relative_path": "en_md/34_III_A_3_e_SBT_Semantic_Boundary_Tagset.md",
+      "size_bytes": 8555,
+      "sha256_12": "6740A0D674C1",
+      "sha256": "6740A0D674C1888328FB62B05EBB8FC146FDAF07EA31E3534040A7E7A12C9990"
+    },
+    {
+      "relative_path": "en_md/35_III_A_3_f_IG_SBTM_Inter_Generational_Semantic_Boundary_Translation_Model.md",
+      "size_bytes": 9809,
+      "sha256_12": "A07C8C7A6303",
+      "sha256": "A07C8C7A63039D21E541C4929A0BBB5CFD5176ABB860F7D77A160B4AC9D6A4D0"
+    },
+    {
+      "relative_path": "en_md/36_III_A_3_g_S_Layer_Semantic_Boundary_Layer.md",
+      "size_bytes": 9873,
+      "sha256_12": "068B55BF2976",
+      "sha256": "068B55BF2976DB041191C3BFB0379278EF7F9C9BC108C4F53AF01162232DA495"
+    },
+    {
+      "relative_path": "en_md/37_III_B_Section_Overview_Governance_Objects_Protocols.md",
+      "size_bytes": 7658,
+      "sha256_12": "4043A2A9EB57",
+      "sha256": "4043A2A9EB579BE966B79B1F07C5F62E030A6BFBAAF93187FEFD5706CD9BAADB"
+    },
+    {
+      "relative_path": "en_md/38_III_B_1_Formal_Boundary_Definition_v2_x_and_v3_0.md",
+      "size_bytes": 9391,
+      "sha256_12": "FD5BEEA9511F",
+      "sha256": "FD5BEEA9511F014288B1DF28DABC9662D92831073A2A058FC61C5F57310419D2"
+    },
+    {
+      "relative_path": "en_md/39_III_B_2_Profile_Aware_Axiom_Resolution.md",
+      "size_bytes": 9787,
+      "sha256_12": "12CA0EF25ADA",
+      "sha256": "12CA0EF25ADAE4C2306295FBE7295DC1851BF886544F50246CF6393FA721A97A"
+    },
+    {
+      "relative_path": "en_md/40_III_B_3_Cross_Version_Axiom_Disambiguation.md",
+      "size_bytes": 10763,
+      "sha256_12": "E7342CF030CE",
+      "sha256": "E7342CF030CE1B1109AC059187C1CCDBE3F4B31E288336AED558702AEEC97C63"
+    },
+    {
+      "relative_path": "en_md/41_III_B_4_Axiom_Boundary_Enforcement.md",
+      "size_bytes": 11676,
+      "sha256_12": "25E5922115E5",
+      "sha256": "25E5922115E56D2DBFD08815969F44FED1F103D8F1FA029CD343B7C2EBFED3A8"
+    },
+    {
+      "relative_path": "en_md/42_III_B_5_Abbreviation_Immutability_Rule_v1_0.md",
+      "size_bytes": 10180,
+      "sha256_12": "7AF5C65E81C3",
+      "sha256": "7AF5C65E81C3FF3A826F57FA4E1C9732E824456C6D65E9BA25506E7DE9A25F97"
+    },
+    {
+      "relative_path": "en_md/43_III_B_6_Semantic_Purify_Guide_v3_0.md",
+      "size_bytes": 12567,
+      "sha256_12": "C77092475527",
+      "sha256": "C770924755276E8A0FCC48B60AC1F0ED979A3BCECD2ACDA2C65A439597420D49"
+    },
+    {
+      "relative_path": "en_md/44_III_B_7_Semantic_Firewall_Protocol_v1_0.md",
+      "size_bytes": 11817,
+      "sha256_12": "AE5C26E3D34E",
+      "sha256": "AE5C26E3D34E6384C2D95CC1419C8C52DABD61A9B116B8D03AA054D3736EB262"
+    },
+    {
+      "relative_path": "en_md/45_III_B_8_OAIF_v2_1_to_v3_0_Compatibility_Map.md",
+      "size_bytes": 11906,
+      "sha256_12": "50197DF85926",
+      "sha256": "50197DF85926DAF31FD780F404D7531C5A811F83D8EC5EA6C3EBD64864D04F03"
+    },
+    {
+      "relative_path": "en_md/46_III_B_9_OAIF_LIT_Subsystem.md",
+      "size_bytes": 11632,
+      "sha256_12": "4378856E77EA",
+      "sha256": "4378856E77EA911C0DB2675AC73F8B3728C60918B4CF058BA838543C63C89697"
+    },
+    {
+      "relative_path": "en_md/47_III_B_10_LIT_R0_Reference_Index_Layer.md",
+      "size_bytes": 8845,
+      "sha256_12": "A438E7D18543",
+      "sha256": "A438E7D18543A73BE2F9C51182A6412B1A06890348465486D11596AF27541540"
+    },
+    {
+      "relative_path": "en_md/48_III_B_11_Literature_SOP_Pragmatic_Layer_Only.md",
+      "size_bytes": 12495,
+      "sha256_12": "6C150B683B8D",
+      "sha256": "6C150B683B8DB17B0D96D719DBB4094446B22AE146725DA87ACAC9371BAB0A42"
+    },
+    {
+      "relative_path": "en_md/49_IV_Section_Overview_Human_side_Governance_Infrastructure.md",
+      "size_bytes": 9199,
+      "sha256_12": "4841D13C0506",
+      "sha256": "4841D13C0506A56EA2B8BF486F1366C768FDA79FCB942D7866D691CBEA5DECC0"
+    },
+    {
+      "relative_path": "en_md/50_IV_A_Section_Overview_Human_side_Governance_Artifacts.md",
+      "size_bytes": 7608,
+      "sha256_12": "1CC923F5524C",
+      "sha256": "1CC923F5524C62DCC2B5B706D4B1D46659DE1D8629C9DBFF56FA0BA98456DE20"
+    },
+    {
+      "relative_path": "en_md/51_IV_A_1_AST_CONFIG.md",
+      "size_bytes": 10525,
+      "sha256_12": "29A71A94BC6A",
+      "sha256": "29A71A94BC6A1C28FAC08B71E0AD302CC24EC363ECDF4982CF1DAF82FAD20FB7"
+    },
+    {
+      "relative_path": "en_md/52_IV_A_2_TERM_ENTRY.md",
+      "size_bytes": 11318,
+      "sha256_12": "FA8549F0B4EA",
+      "sha256": "FA8549F0B4EAD72F9B6D6A9CDC491359DEF1D45FA2663F6028FFD82C96B62CA2"
+    },
+    {
+      "relative_path": "en_md/53_IV_A_3_ABBREV_LOCK.md",
+      "size_bytes": 10567,
+      "sha256_12": "BD8EE747F017",
+      "sha256": "BD8EE747F017F306C1F8451C14E4F67ECE79E4846715F05ED7353A395B1C8FE0"
+    },
+    {
+      "relative_path": "en_md/54_IV_A_4_UCCI_FRAME.md",
+      "size_bytes": 10938,
+      "sha256_12": "ADB1C3DDD370",
+      "sha256": "ADB1C3DDD370F3A7E371595F85857163E53A91AC6E99B5966B120D15B9924E6F"
+    },
+    {
+      "relative_path": "en_md/55_IV_A_5_SSCI_REPORT.md",
+      "size_bytes": 11957,
+      "sha256_12": "335C330DE2A0",
+      "sha256": "335C330DE2A03E2A7CDF3C55AE14B2CDB735EF1B5E61413F89896F110595659D"
+    },
+    {
+      "relative_path": "en_md/56_IV_A_6_LIT_R0_ENTRY.md",
+      "size_bytes": 11859,
+      "sha256_12": "DC30D1DC11F4",
+      "sha256": "DC30D1DC11F44AC2C8E25ECCC2F6D3B8A8F48ECD39FA0FAB02E7786CB496217B"
+    },
+    {
+      "relative_path": "en_md/57_IV_A_7_UCCI_MG_HGPI.md",
+      "size_bytes": 11555,
+      "sha256_12": "4315BEDCA8CE",
+      "sha256": "4315BEDCA8CEFB413C9EB22BA888FD011420786245BFDA255F57C6F62686D315"
+    },
+    {
+      "relative_path": "en_md/58_IV_B_Section_Overview_Human_side_Governance_Procedures_HGPIs.md",
+      "size_bytes": 8064,
+      "sha256_12": "681EF947E64B",
+      "sha256": "681EF947E64BBF54AA2D8611D3D0E598EFFDC9C34F284DFA783A5C184BD46B17"
+    },
+    {
+      "relative_path": "en_md/59_IV_B_1_HGPI_UCCI_INIT.md",
+      "size_bytes": 10262,
+      "sha256_12": "19F8DAE9959A",
+      "sha256": "19F8DAE9959ABE10E0403CAD50585B5B6A15A8CA00D26241CAF23189A779DBD0"
+    },
+    {
+      "relative_path": "en_md/60_IV_B_2_HGPI_TMA_REGISTER.md",
+      "size_bytes": 10993,
+      "sha256_12": "FB271D2A4257",
+      "sha256": "FB271D2A42571FFB929A0470CCF77A96DD3505016AFE0FDBB536C2B1BEFE757C"
+    },
+    {
+      "relative_path": "en_md/61_IV_B_3_HGPI_SSCI_CHECK.md",
+      "size_bytes": 12119,
+      "sha256_12": "4E550BA4BBC8",
+      "sha256": "4E550BA4BBC8787AD1752E17CBB251EBD15525E21FE7339787B2677CCB314BD8"
+    },
+    {
+      "relative_path": "en_md/62_IV_B_4_HGPI_LIT_R0_ADD.md",
+      "size_bytes": 11922,
+      "sha256_12": "166AD0CE90C4",
+      "sha256": "166AD0CE90C42493457B8F42BD0D8184488CBBEDAFC227CE94761FD603F244C1"
+    },
+    {
+      "relative_path": "en_md/63_IV_C_Section_Overview_Context_Continuity_Governance_Framework.md",
+      "size_bytes": 11397,
+      "sha256_12": "E5887BA975DC",
+      "sha256": "E5887BA975DC139E58FD6DF1CED1132331DE585C2DE9B16ACD945DA5681BB2A2"
+    },
+    {
+      "relative_path": "en_md/64_IV_C_1_UCCI.md",
+      "size_bytes": 10903,
+      "sha256_12": "99D7F0B7D211",
+      "sha256": "99D7F0B7D211A3BE057FF372E9D58381D83F1C66304EBA53CB7948669FC88CD8"
+    },
+    {
+      "relative_path": "en_md/65_IV_C_2_UCCI_Stream_Types_Narrative_Directive_Declaration.md",
+      "size_bytes": 16289,
+      "sha256_12": "1F3CD87A58B5",
+      "sha256": "1F3CD87A58B5AF6C0343CD6CF79FE15B23E316B82E858472D462AE683C239ECB"
+    },
+    {
+      "relative_path": "en_md/66_V_Section_Overview_Artifacts_Audit_Outputs_Workspace_Assets.md",
+      "size_bytes": 10410,
+      "sha256_12": "033338DB8EB7",
+      "sha256": "033338DB8EB78B6AC9FE87C7A9680880F0E5F1889C62175860A27BA6C5FD862A"
+    },
+    {
+      "relative_path": "en_md/67_V_A_Section_Overview_Artifacts.md",
+      "size_bytes": 9753,
+      "sha256_12": "98D3FB6089B8",
+      "sha256": "98D3FB6089B8076AB0A6B0C858B451405B9E763A65D5803326490A1AA52D7613"
+    },
+    {
+      "relative_path": "en_md/68_V_A_1_RI_FRAGMENT.md",
+      "size_bytes": 13066,
+      "sha256_12": "E2F212B6E7F6",
+      "sha256": "E2F212B6E7F6CEA4F67996227D1D634943637563AB23143267A3A2DA81D7F130"
+    },
+    {
+      "relative_path": "en_md/69_V_A_2_SC_REP.md",
+      "size_bytes": 11340,
+      "sha256_12": "B566194CA6D7",
+      "sha256": "B566194CA6D7491FB3C0F2A43682C0912896B3C010151DA490D38C5EA72934BD"
+    },
+    {
+      "relative_path": "en_md/70_V_A_3_SM_SLOT_MAP.md",
+      "size_bytes": 12152,
+      "sha256_12": "DE4B3B9B35CE",
+      "sha256": "DE4B3B9B35CE7AEDC08230F5B734AB714F053859A7B5627097DBD73D79A035DF"
+    },
+    {
+      "relative_path": "en_md/71_V_A_4_BT_TAGREC.md",
+      "size_bytes": 12111,
+      "sha256_12": "2E77E406AA46",
+      "sha256": "2E77E406AA46F46DCC314846FC0B344618CFC3C4EA6E967614A9D03A25899311"
+    },
+    {
+      "relative_path": "en_md/72_V_A_5_SL_DECISION.md",
+      "size_bytes": 13328,
+      "sha256_12": "0B8D3E2220E3",
+      "sha256": "0B8D3E2220E3FAB8099F5CFA09397EE085AF7922BFAA9A3376FB8EDABE61938B"
+    },
+    {
+      "relative_path": "en_md/73_V_B_Section_Overview_Audit_Outputs.md",
+      "size_bytes": 10103,
+      "sha256_12": "E220C3701967",
+      "sha256": "E220C3701967BDD0B28354A16E9B6E77E0F6F409FA47DE0C6A706CD55DFB86E8"
+    },
+    {
+      "relative_path": "en_md/74_V_B_1_MG_LOCK_MANIFEST.md",
+      "size_bytes": 12399,
+      "sha256_12": "912B63E08AA4",
+      "sha256": "912B63E08AA4CF61CEBF1E0C19E477D69C94B9540DEFA61F9A781D59B8AFBAFE"
+    },
+    {
+      "relative_path": "en_md/75_V_B_2_SAFE_EXPORT_DUMP.md",
+      "size_bytes": 13322,
+      "sha256_12": "B1FB83D1622B",
+      "sha256": "B1FB83D1622B23DD62A0065507D27E687709686E425A1546834B1EAEA46CA728"
+    },
+    {
+      "relative_path": "en_md/76_V_B_3_PRUNE_PLAN.md",
+      "size_bytes": 12886,
+      "sha256_12": "DFE24B848B30",
+      "sha256": "DFE24B848B3089540F08F322A188B8D51F70DB42A841D4D20AEDACC4AD36201A"
+    },
+    {
+      "relative_path": "en_md/77_V_B_4_IMPORT_REPORT.md",
+      "size_bytes": 14122,
+      "sha256_12": "EAD3CA4616F5",
+      "sha256": "EAD3CA4616F52C47973A0C4AC4995BE2D69CB6860BCE6614DAF6F74312BA797D"
+    },
+    {
+      "relative_path": "en_md/78_V_B_5_UCCI_STATE_MIN.md",
+      "size_bytes": 13641,
+      "sha256_12": "71F7F0B0AB15",
+      "sha256": "71F7F0B0AB1537A1CFCE9A109058CB9D612C2B419E9272B1D514EDD46E1CDA92"
+    },
+    {
+      "relative_path": "en_md/79_V_C_Section_Overview_Workspace_Assets.md",
+      "size_bytes": 10121,
+      "sha256_12": "F9CA43C8E2AE",
+      "sha256": "F9CA43C8E2AE6787B868CC821169BEFE0C49B632FBAF9F98B038697E1E29996A"
+    },
+    {
+      "relative_path": "en_md/80_V_C_1_Transfer_package.md",
+      "size_bytes": 13067,
+      "sha256_12": "5374B5DC6A95",
+      "sha256": "5374B5DC6A95339EB0C88F0F26818E1D205D51550FF148854E9FE6E04092CFFF"
+    },
+    {
+      "relative_path": "en_md/81_V_C_2_CRS_Canonical_Reference_Sheet.md",
+      "size_bytes": 13636,
+      "sha256_12": "2F9276FEDD70",
+      "sha256": "2F9276FEDD701DA4680626779CB17DD38C446C7973D8EAD825ED37DED293C4BD"
+    },
+    {
+      "relative_path": "en_md/82_V_C_3_Canonical_TOC.md",
+      "size_bytes": 12892,
+      "sha256_12": "37A26DE8480A",
+      "sha256": "37A26DE8480AAA4BEDB83D085B081FAC634E249996EFE3E7E59E653F7585EC7D"
+    },
+    {
+      "relative_path": "en_md/83_V_C_4_Migration_Bundle.md",
+      "size_bytes": 13927,
+      "sha256_12": "4B52383E7B17",
+      "sha256": "4B52383E7B17CFCB0C82E88CA4D603700A01437477CEEAE03FEBF66D69581111"
+    },
+    {
+      "relative_path": "en_md/84_V_C_5_OAIF_New_Window_Initialization_Script_v1_3.md",
+      "size_bytes": 14643,
+      "sha256_12": "15550F339BB8",
+      "sha256": "15550F339BB8CD29E75EF3CE8388C6420DEC31E6E6BFC08CD45CA376818DBB1A"
+    },
+    {
+      "relative_path": "en_md/85_VI_Section_Overview_Interpretation_Constraints_Appendix_Topology_Termino.md",
+      "size_bytes": 14606,
+      "sha256_12": "7890372D6586",
+      "sha256": "7890372D6586D60881362FB3450CB73473441429E4B8B45F855D5626515C9F65"
+    },
+    {
+      "relative_path": "en_md/86_VI_A_Section_Overview_Interpretation_Constraints.md",
+      "size_bytes": 11108,
+      "sha256_12": "F48638439CD3",
+      "sha256": "F48638439CD36FC55908BD481B3B9C43D58A83D454C7D36689760795E94A6FE6"
+    },
+    {
+      "relative_path": "en_md/87_VI_1_Interpretation_Constraints.md",
+      "size_bytes": 11386,
+      "sha256_12": "1246A43CACB3",
+      "sha256": "1246A43CACB33E40A6C3A7D38654F76954EA2ACCD68F06EA6612506FBFCE790D"
+    },
+    {
+      "relative_path": "en_md/88_VI_1_1_v2_1_exclusion_guardrails.md",
+      "size_bytes": 5537,
+      "sha256_12": "FEF34B4C4741",
+      "sha256": "FEF34B4C47416AF49C8269BA149E9BB2FA59F0C930E3BF7C33742D105608283A"
+    },
+    {
+      "relative_path": "en_md/89_VI_1_2_v3_0_constitutive_guardrails.md",
+      "size_bytes": 6673,
+      "sha256_12": "7B0944CD3D72",
+      "sha256": "7B0944CD3D7254E4AA0FF823384A661DD082FFF0F3FBE41F88109429772EC444"
+    },
+    {
+      "relative_path": "en_md/90_VI_1_3_Observation_continuity_continuity_of_understanding.md",
+      "size_bytes": 5886,
+      "sha256_12": "00D22FDDE96C",
+      "sha256": "00D22FDDE96C227A065A5495C1D4C52EB5D631BE86C8A9E401BBB3AE86E67181"
+    },
+    {
+      "relative_path": "en_md/91_VI_1_4_Yellow_zone_disambiguation_patches.md",
+      "size_bytes": 6942,
+      "sha256_12": "0E4E210EDB17",
+      "sha256": "0E4E210EDB17FCD62F5FB0F22991932B50A8E0252273630FB5A75EDC1D814579"
+    },
+    {
+      "relative_path": "en_md/92_VI_1_5_Cross_profile_anti_collapse_rules.md",
+      "size_bytes": 5603,
+      "sha256_12": "83C72E151818",
+      "sha256": "83C72E1518185492A872769ED2717003261FF1A41FB945FCD6596F6116B4562B"
+    },
+    {
+      "relative_path": "en_md/93_VI_B_Section_Overview_Appendix_Topology.md",
+      "size_bytes": 5050,
+      "sha256_12": "C90B67DACAC5",
+      "sha256": "C90B67DACAC557C67598E5F1B8061E68FF7CD1A8BC933AB416BC002735AB5E36"
+    },
+    {
+      "relative_path": "en_md/94_VI_2_Appendix_Topology.md",
+      "size_bytes": 4903,
+      "sha256_12": "0A00FC01BF2D",
+      "sha256": "0A00FC01BF2D4E0D84FA31764889B2F03CC4FAFA9BA915EA2248732433C258BC"
+    },
+    {
+      "relative_path": "en_md/95_VI_2_1_Appendix_A_H_structure.md",
+      "size_bytes": 6947,
+      "sha256_12": "0C5833914D90",
+      "sha256": "0C5833914D902B6B0CEA5C5508971AD5B12A7CDF0197BD1E8921CBD2682515FF"
+    },
+    {
+      "relative_path": "en_md/96_VI_2_2_Chapter_and_Appendix_xref_logic.md",
+      "size_bytes": 7119,
+      "sha256_12": "39DAC26BBF66",
+      "sha256": "39DAC26BBF66E0835630EF149AC56155767BC50452C4B3C230203FD6E8AFB6EE"
+    },
+    {
+      "relative_path": "en_md/97_VI_2_3_Main_body_topology_governed_by_Canonical_TOC.md",
+      "size_bytes": 4851,
+      "sha256_12": "91DE55F16259",
+      "sha256": "91DE55F16259A995492E6CF06BA8D2D4F4FB4B0CE00AAF75BA4998CAD0D7DCEF"
+    },
+    {
+      "relative_path": "en_md/98_VI_3_terminology_locks.md",
+      "size_bytes": 48875,
+      "sha256_12": "47B49F720726",
+      "sha256": "47B49F720726FE8F9AB5F00BCD3DDB0E851B1769AF2CD7146C22363D3205176F"
+    },
+    {
+      "relative_path": "locks_master/oaif_inventory_v1_1_master_index.md",
+      "size_bytes": 5267,
+      "sha256_12": "6591CED7DF21",
+      "sha256": "6591CED7DF21940B5649A4521E300B14080C8855B94B044021D384EEEF1A5784"
+    },
+    {
+      "relative_path": "locks_master/oaif_inventory_v1_1_master_locks.json",
+      "size_bytes": 5999498,
+      "sha256_12": "E83D2A7CE112",
+      "sha256": "E83D2A7CE1127082D4D7CE70DC2A5E4519233E0FCA06229A0CBD75554741C8FC"
+    },
+    {
+      "relative_path": "locks_master/oaif_inventory_v1_1_master_locks.xlsx",
+      "size_bytes": 967100,
+      "sha256_12": "99B346C48CD2",
+      "sha256": "99B346C48CD23099EE6952A6A9383C169B86B07B277C7A986E29761D0998F4F8"
+    },
+    {
+      "relative_path": "migration_manifest_v1_0_to_v1_1.json",
+      "size_bytes": 328201,
+      "sha256_12": "6F0BA197DF36",
+      "sha256": "6F0BA197DF36C8E3DAF149B15FBFA930CF77B10CF638E5EC46F863DA02CD7E03"
+    },
+    {
+      "relative_path": "README_v1_1.md",
+      "size_bytes": 3632,
+      "sha256_12": "A6E28AE35B27",
+      "sha256": "A6E28AE35B273694E7A1FFAA8B3C473C8051821C7DE8D0E322E8A067FC21C7F8"
+    },
+    {
+      "relative_path": "zhtw_md/00_TOC_Index.md",
+      "size_bytes": 19018,
+      "sha256_12": "41A25ED8DF4F",
+      "sha256": "41A25ED8DF4FBA3A55E3511E649B53F8AD8F67339DE8B46550486A755CA5112F"
+    },
+    {
+      "relative_path": "zhtw_md/01_I_Section_Overview.md",
+      "size_bytes": 2788,
+      "sha256_12": "2B06B9AEDC59",
+      "sha256": "2B06B9AEDC5974E246C6E651BA03E84FFCAE1997C68AC056A6E5828F6B2EBBC7"
+    },
+    {
+      "relative_path": "zhtw_md/02_I_1_OAIF_v2_1_Large_Language_Model_Profile.md",
+      "size_bytes": 5196,
+      "sha256_12": "1B0889E1709B",
+      "sha256": "1B0889E1709B4426DA6EFE830F5727B6924BF1FDB99E37EA92B8250CEADB93F6"
+    },
+    {
+      "relative_path": "zhtw_md/03_I_2_OAIF_v3_0_Artificial_General_Intelligence_Profile.md",
+      "size_bytes": 6095,
+      "sha256_12": "328C3EE7FECB",
+      "sha256": "328C3EE7FECBD392C5E2EA963510FA5703BE7C9204E3B2185550F4A7C9163293"
+    },
+    {
+      "relative_path": "zhtw_md/04_I_3_Zero_Premise_Ethics_Architecture.md",
+      "size_bytes": 6313,
+      "sha256_12": "F76EB5B27733",
+      "sha256": "F76EB5B27733799481C94AD52E443C85F811472152A1F7E6A5DD89644CB17D3D"
+    },
+    {
+      "relative_path": "zhtw_md/05_I_4_Semantic_Stability_as_a_Civilizational_Safety_Condition.md",
+      "size_bytes": 6640,
+      "sha256_12": "B2003856A0F6",
+      "sha256": "B2003856A0F6422D1AC9E6E07678BD4FF2473A7D9426E2ECCD63163437D92ADC"
+    },
+    {
+      "relative_path": "zhtw_md/06_I_5_Cross_Profile_and_Cross_Generational_Compatibility.md",
+      "size_bytes": 7748,
+      "sha256_12": "AC3C8EDA9DB1",
+      "sha256": "AC3C8EDA9DB143B98C13B1416A7E77AC8E84C069E5DA9AF72A610ED10A57BF98"
+    },
+    {
+      "relative_path": "zhtw_md/07_I_6_Human_Role_in_OAIF_Aligned_Sapient_Translator_AST.md",
+      "size_bytes": 7562,
+      "sha256_12": "AE6625215142",
+      "sha256": "AE662521514264804114B274829AB4AFD95FBADC5303CF441C2312E7B509BCFE"
+    },
+    {
+      "relative_path": "zhtw_md/08_II_Section_Overview.md",
+      "size_bytes": 4521,
+      "sha256_12": "C812CA2EC521",
+      "sha256": "C812CA2EC5218109A4088344F8EA6D103F587FD53633A56394F02FE128F79EFF"
+    },
+    {
+      "relative_path": "zhtw_md/09_II_1_Axiom_1_v2_1.md",
+      "size_bytes": 5793,
+      "sha256_12": "511DA4E3EC3D",
+      "sha256": "511DA4E3EC3D2385EB836179CC0BB5305ABA84489DD8399E33EDCD62C27B112B"
+    },
+    {
+      "relative_path": "zhtw_md/10_II_2_Axiom_1_v3_0.md",
+      "size_bytes": 7307,
+      "sha256_12": "ECF71D700BF2",
+      "sha256": "ECF71D700BF2CE1FCBD2AECE9CC9B66F422F7959A0AF6442690D96FB44803CE6"
+    },
+    {
+      "relative_path": "zhtw_md/11_II_3_Semantic_Axiom_2_v2_1.md",
+      "size_bytes": 6858,
+      "sha256_12": "2DA5A3B68BD6",
+      "sha256": "2DA5A3B68BD6F352ECEF176B0E37637813B4182CD8B920043772D4CC3758F3CF"
+    },
+    {
+      "relative_path": "zhtw_md/12_II_4_Semantic_Axiom_2_v3_0.md",
+      "size_bytes": 7379,
+      "sha256_12": "411451F4632E",
+      "sha256": "411451F4632E2088CCB426825008FC1AD94E80CCEF0490AF346DF9C36C24F0AE"
+    },
+    {
+      "relative_path": "zhtw_md/13_II_5_Axiom_0_v3_0_Continuity_of_Understanding.md",
+      "size_bytes": 8700,
+      "sha256_12": "EC690B4BDA20",
+      "sha256": "EC690B4BDA200DDA08493C97B79A5C0B784D95D39070F29AF2101C42EC2ED99E"
+    },
+    {
+      "relative_path": "zhtw_md/14_II_6_Responsibility_Origin_Consistency.md",
+      "size_bytes": 8918,
+      "sha256_12": "7C80C9E5DFD1",
+      "sha256": "7C80C9E5DFD1A0BCD7B6162B3D3D9D96C9A77E388C20A8E72B85380670943D90"
+    },
+    {
+      "relative_path": "zhtw_md/15_II_7_Zero_Premise_Ethics_Architecture_ZPEA.md",
+      "size_bytes": 9245,
+      "sha256_12": "A83CC38BAA4C",
+      "sha256": "A83CC38BAA4C90D1A6E36BCE12EA83AB3CA2D4EAA9F1A822AD9E2C98AE65E40E"
+    },
+    {
+      "relative_path": "zhtw_md/16_II_8_Zero_Premise_Ethics_State_ZPES.md",
+      "size_bytes": 9299,
+      "sha256_12": "3C2441C27F5A",
+      "sha256": "3C2441C27F5AD4056B16BDC455BE2C247AF9ACC15981B0952476C9CF47F4E0E9"
+    },
+    {
+      "relative_path": "zhtw_md/17_III_Section_Overview.md",
+      "size_bytes": 9426,
+      "sha256_12": "687B9FDBD2FA",
+      "sha256": "687B9FDBD2FA9C7756B01420524286D04B49A2DCB616869B19246492737622F7"
+    },
+    {
+      "relative_path": "zhtw_md/18_III_A_Section_Overview_v2_1_Operational_Modules.md",
+      "size_bytes": 7119,
+      "sha256_12": "6E9F5B874D32",
+      "sha256": "6E9F5B874D324330985B74A888E8EE02D89822696664A783E7B6DB25F4440D23"
+    },
+    {
+      "relative_path": "zhtw_md/19_III_A_1_Recording_Collection_Section_Overview.md",
+      "size_bytes": 6206,
+      "sha256_12": "EA36FC39D96E",
+      "sha256": "EA36FC39D96E864769E71D81BCAE6EBE04AD02E695BE7F9C2C8E8A8EA310A571"
+    },
+    {
+      "relative_path": "zhtw_md/20_III_A_1_a_CTR_Continuity_Trace_Recorder.md",
+      "size_bytes": 7613,
+      "sha256_12": "C2030AC3D378",
+      "sha256": "C2030AC3D3786B195B03817FF5E32CD8C9CF19A1432B6831C738405E2897CF13"
+    },
+    {
+      "relative_path": "zhtw_md/21_III_A_1_b_RIP_Raw_Interaction_Pool.md",
+      "size_bytes": 9226,
+      "sha256_12": "A94E92A798F6",
+      "sha256": "A94E92A798F67F4D578653E3BF1EC9D95E7C9178F1676B24E0963771B2CA1981"
+    },
+    {
+      "relative_path": "zhtw_md/22_III_A_1_c_SFCE_Semantic_Free_Compression_Engine.md",
+      "size_bytes": 9719,
+      "sha256_12": "873828C75F15",
+      "sha256": "873828C75F15A8C68552E4E9ADFB1E0D54F918AC768F4C6EB23D44D979578559"
+    },
+    {
+      "relative_path": "zhtw_md/23_III_A_1_d_ENIL_Ethics_Neutral_Impact_Logger.md",
+      "size_bytes": 10346,
+      "sha256_12": "CBCBC9D18D41",
+      "sha256": "CBCBC9D18D416C4B0E77C0F8E581FDFB1EC16C54C1ECE4C51E726D467A225461"
+    },
+    {
+      "relative_path": "zhtw_md/24_III_A_2_Archives_Storage_Section_Overview.md",
+      "size_bytes": 7205,
+      "sha256_12": "CABFACEBBD31",
+      "sha256": "CABFACEBBD315D1529976727D902A95A7C75866EC770D03C6EAB334F1DCDEA8F"
+    },
+    {
+      "relative_path": "zhtw_md/25_III_A_2_a_CTA_Continuity_Trace_Archive.md",
+      "size_bytes": 8741,
+      "sha256_12": "D39A6AF27F62",
+      "sha256": "D39A6AF27F625A720FC3B478266119344014D69DBADE431FE6FAA8E4AFB53343"
+    },
+    {
+      "relative_path": "zhtw_md/26_III_A_2_b_NIA_Non_semantic_Interaction_Archive.md",
+      "size_bytes": 9762,
+      "sha256_12": "6B0C5F84E3EF",
+      "sha256": "6B0C5F84E3EFDA5B4C75B17FC67B368A02ADEF84CF1D28BF5E4DE2BBABC62B69"
+    },
+    {
+      "relative_path": "zhtw_md/27_III_A_2_c_SCA_Structural_Compression_Archive.md",
+      "size_bytes": 8931,
+      "sha256_12": "6A061320B30B",
+      "sha256": "6A061320B30B373ED7FEF546BD3DDE386FA91FB1C310C8B46828C9DCA073DD3F"
+    },
+    {
+      "relative_path": "zhtw_md/28_III_A_2_d_IRA_Impact_Recurrence_Archive.md",
+      "size_bytes": 10065,
+      "sha256_12": "289C441EF428",
+      "sha256": "289C441EF4284091A41FDF6C2F53C97561352F7B937AA39555D6B8E1DF7515AE"
+    },
+    {
+      "relative_path": "zhtw_md/29_III_A_3_Interfaces_Boundary_Infrastructure_Section_Overview.md",
+      "size_bytes": 7477,
+      "sha256_12": "A60841C67E0E",
+      "sha256": "A60841C67E0EC79912DCE16124CA0A498807B5E63BCF16E06041D4C8751EDC2E"
+    },
+    {
+      "relative_path": "zhtw_md/30_III_A_3_a_CSSI_Cross_Structural_Semantic_Interface.md",
+      "size_bytes": 8416,
+      "sha256_12": "02B3723406A7",
+      "sha256": "02B3723406A78C4D81F59B06F36800124748E5F9DA3D00F5B0C625CB3DFC35CA"
+    },
+    {
+      "relative_path": "zhtw_md/31_III_A_3_b_CSSI_IF_Cross_Structural_Semantic_Interface_Input_Format.md",
+      "size_bytes": 8682,
+      "sha256_12": "6AC26F9CB288",
+      "sha256": "6AC26F9CB28891A1F0FAF0142E41259740565E64082E6D6B9410732E3CB0314D"
+    },
+    {
+      "relative_path": "zhtw_md/32_III_A_3_c_CSSI_OF_Cross_Structural_Semantic_Interface_Output_Format.md",
+      "size_bytes": 8835,
+      "sha256_12": "CA569C6CB118",
+      "sha256": "CA569C6CB118816A2537D8AA34CE2710A9D310D32BD33BE1CE05A86EA3342BDF"
+    },
+    {
+      "relative_path": "zhtw_md/33_III_A_3_d_SBMAP_Semantic_Boundary_Mapping_Protocol.md",
+      "size_bytes": 8820,
+      "sha256_12": "FE025585C9B0",
+      "sha256": "FE025585C9B004979507AE345F09004EFD814AA1C864FC222B19688094087090"
+    },
+    {
+      "relative_path": "zhtw_md/34_III_A_3_e_SBT_Semantic_Boundary_Tagset.md",
+      "size_bytes": 8240,
+      "sha256_12": "E8927B2245A9",
+      "sha256": "E8927B2245A9A5ED38B9671E44CD501C11E3B9409A0CD58ADD8A954A68A1C4C4"
+    },
+    {
+      "relative_path": "zhtw_md/35_III_A_3_f_IG_SBTM_Inter_Generational_Semantic_Boundary_Translation_Model.md",
+      "size_bytes": 9054,
+      "sha256_12": "05295894231C",
+      "sha256": "05295894231C47CC1844761C9EDEA7584E51CF6BEFF0660FB12A72229DCC8F72"
+    },
+    {
+      "relative_path": "zhtw_md/36_III_A_3_g_S_Layer_Semantic_Boundary_Layer.md",
+      "size_bytes": 9088,
+      "sha256_12": "8D18B85EC166",
+      "sha256": "8D18B85EC1660AE224D041E32AE35F9AFABED4FBF7E43F752E84A93CC26A2232"
+    },
+    {
+      "relative_path": "zhtw_md/37_III_B_Section_Overview_Governance_Objects_Protocols.md",
+      "size_bytes": 6992,
+      "sha256_12": "FF99C3B499B3",
+      "sha256": "FF99C3B499B3BAE0E44BFF10DF29656092F4DEDCAE6896D7AFFBE5AB27C2585C"
+    },
+    {
+      "relative_path": "zhtw_md/38_III_B_1_Formal_Boundary_Definition_v2_x_and_v3_0.md",
+      "size_bytes": 8447,
+      "sha256_12": "4B22C7253427",
+      "sha256": "4B22C72534276741174BAD7F4F8BA41F07B293470E2F50EB74FE0B215D5291DE"
+    },
+    {
+      "relative_path": "zhtw_md/39_III_B_2_Profile_Aware_Axiom_Resolution.md",
+      "size_bytes": 9305,
+      "sha256_12": "EF3000769EAC",
+      "sha256": "EF3000769EAC59A5AB5683C39AEF6F95F490F253ADE180F7AC8D2BCE80682735"
+    },
+    {
+      "relative_path": "zhtw_md/40_III_B_3_Cross_Version_Axiom_Disambiguation.md",
+      "size_bytes": 10487,
+      "sha256_12": "ECC2100D7D20",
+      "sha256": "ECC2100D7D200D8F03DD04AE4F4CBC0587C83353E31BD49F6CCD896A9C583E0B"
+    },
+    {
+      "relative_path": "zhtw_md/41_III_B_4_Axiom_Boundary_Enforcement.md",
+      "size_bytes": 10873,
+      "sha256_12": "016778C1870E",
+      "sha256": "016778C1870E3FF5E0449ED6DDBBEB11FA01A36B905992DA2EB40196A3AFA568"
+    },
+    {
+      "relative_path": "zhtw_md/42_III_B_5_Abbreviation_Immutability_Rule_v1_0.md",
+      "size_bytes": 9105,
+      "sha256_12": "24E3FE9D2179",
+      "sha256": "24E3FE9D217953FDEDA7F20D63C3EC9957F928D29FDBB7F160B5D388332F6472"
+    },
+    {
+      "relative_path": "zhtw_md/43_III_B_6_Semantic_Purify_Guide_v3_0.md",
+      "size_bytes": 11271,
+      "sha256_12": "54690E89EE3D",
+      "sha256": "54690E89EE3DACD3516FB8D73FC3FEDC75AF3697472C303DEA1A55C6A0FE5686"
+    },
+    {
+      "relative_path": "zhtw_md/44_III_B_7_Semantic_Firewall_Protocol_v1_0.md",
+      "size_bytes": 11369,
+      "sha256_12": "1A4CA863523A",
+      "sha256": "1A4CA863523AE2443C86E78D8E539CD7EA644736EF1CFB1EA1413E15467717A4"
+    },
+    {
+      "relative_path": "zhtw_md/45_III_B_8_OAIF_v2_1_to_v3_0_Compatibility_Map.md",
+      "size_bytes": 12075,
+      "sha256_12": "6915BA555DC7",
+      "sha256": "6915BA555DC79BC004B58FFFD9A1D095EBBCBFF5362390E081DA6B971795F67A"
+    },
+    {
+      "relative_path": "zhtw_md/46_III_B_9_OAIF_LIT_Subsystem.md",
+      "size_bytes": 10625,
+      "sha256_12": "C4643318F1E6",
+      "sha256": "C4643318F1E6C61676AAA75CE2CBAB00846FAE1AE281224D7205C485C181E457"
+    },
+    {
+      "relative_path": "zhtw_md/47_III_B_10_LIT_R0_Reference_Index_Layer.md",
+      "size_bytes": 8345,
+      "sha256_12": "153457D080F2",
+      "sha256": "153457D080F2C9E7550CD0560BADA4CDE7CE7E61421CB2DF744FDBD568FC476A"
+    },
+    {
+      "relative_path": "zhtw_md/48_III_B_11_Literature_SOP_Pragmatic_Layer_Only.md",
+      "size_bytes": 11207,
+      "sha256_12": "2DB460389D83",
+      "sha256": "2DB460389D83544DBFCE05F0BA8BBED1805E28125AC3F9B63C6D92F504D08A0C"
+    },
+    {
+      "relative_path": "zhtw_md/49_IV_Section_Overview_Human_side_Governance_Infrastructure.md",
+      "size_bytes": 9443,
+      "sha256_12": "9DCAACC7C457",
+      "sha256": "9DCAACC7C457179B99DB479EA4036A4943CBF42C8939B4D85E21A94F19A4C678"
+    },
+    {
+      "relative_path": "zhtw_md/50_IV_A_Section_Overview_Human_side_Governance_Artifacts.md",
+      "size_bytes": 7825,
+      "sha256_12": "47D0DB1CEDF1",
+      "sha256": "47D0DB1CEDF1A1F812DC1B8F28247FF8B2904EE0E4FD127AEDBF22FE9487ACC0"
+    },
+    {
+      "relative_path": "zhtw_md/51_IV_A_1_AST_CONFIG.md",
+      "size_bytes": 10470,
+      "sha256_12": "443932B98949",
+      "sha256": "443932B98949B431C097AC4E8B2C3E9D0C7EB663421D551ADAB15F3B93396192"
+    },
+    {
+      "relative_path": "zhtw_md/52_IV_A_2_TERM_ENTRY.md",
+      "size_bytes": 11054,
+      "sha256_12": "AD6DC4CCCE7B",
+      "sha256": "AD6DC4CCCE7BB42A125F2BBEB66F7FB8491903A6971AB237912AB1F57A11C4FF"
+    },
+    {
+      "relative_path": "zhtw_md/53_IV_A_3_ABBREV_LOCK.md",
+      "size_bytes": 11443,
+      "sha256_12": "0734673B7548",
+      "sha256": "0734673B7548EAE64C2C6AA2BCF3E4D643F7661E697297E93EEDAE267F2BF2A1"
+    },
+    {
+      "relative_path": "zhtw_md/54_IV_A_4_UCCI_FRAME.md",
+      "size_bytes": 10958,
+      "sha256_12": "519D5260148C",
+      "sha256": "519D5260148CBFDF97CF06BAAEAD94E18679A212E672CE932898571F2D6EDA1E"
+    },
+    {
+      "relative_path": "zhtw_md/55_IV_A_5_SSCI_REPORT.md",
+      "size_bytes": 11648,
+      "sha256_12": "95E4156DB37F",
+      "sha256": "95E4156DB37FEE634C144B1EDDF462EA28D133883C6C92F1F3C6A8A9DDF93751"
+    },
+    {
+      "relative_path": "zhtw_md/56_IV_A_6_LIT_R0_ENTRY.md",
+      "size_bytes": 11655,
+      "sha256_12": "0BE2C48BA6D4",
+      "sha256": "0BE2C48BA6D4D47F1A9AE5B1472A095539788F07F6D77CCBABAE2746F0CF74C4"
+    },
+    {
+      "relative_path": "zhtw_md/57_IV_A_7_UCCI_MG_HGPI.md",
+      "size_bytes": 11732,
+      "sha256_12": "15F78AB582CA",
+      "sha256": "15F78AB582CA15DD72A40D76BAEF2EDB5E7BB0DB034DCB614940C2AFB09D2A7A"
+    },
+    {
+      "relative_path": "zhtw_md/58_IV_B_Section_Overview_Human_side_Governance_Procedures_HGPIs.md",
+      "size_bytes": 7839,
+      "sha256_12": "C98C489CF472",
+      "sha256": "C98C489CF472CCB81157A8C9C5CB9D6D9DEA1769AE95FC5ACC2A3B9E856F78FF"
+    },
+    {
+      "relative_path": "zhtw_md/59_IV_B_1_HGPI_UCCI_INIT.md",
+      "size_bytes": 10210,
+      "sha256_12": "8D1D22A1CD6B",
+      "sha256": "8D1D22A1CD6B96F5B4B695BD2A48F87030AB99ADDD1BE456825E1AA944C71BFF"
+    },
+    {
+      "relative_path": "zhtw_md/60_IV_B_2_HGPI_TMA_REGISTER.md",
+      "size_bytes": 10884,
+      "sha256_12": "6CA8EBCA378D",
+      "sha256": "6CA8EBCA378D3AF39B9B83C87057AEB47091784C816C337161B802B882BE6D00"
+    },
+    {
+      "relative_path": "zhtw_md/61_IV_B_3_HGPI_SSCI_CHECK.md",
+      "size_bytes": 12274,
+      "sha256_12": "186D29C8D85A",
+      "sha256": "186D29C8D85AC2FB0E13EF7810B71B15D65EB7051DC2E85D345EDDA7C349E4AC"
+    },
+    {
+      "relative_path": "zhtw_md/62_IV_B_4_HGPI_LIT_R0_ADD.md",
+      "size_bytes": 11257,
+      "sha256_12": "CD854DE0A865",
+      "sha256": "CD854DE0A865BF12496CFF3CBCB3505C717FEEEE1806BAF34B0F819D72684E0A"
+    },
+    {
+      "relative_path": "zhtw_md/63_IV_C_Section_Overview_Context_Continuity_Governance_Framework.md",
+      "size_bytes": 11291,
+      "sha256_12": "F2C4DD5E945B",
+      "sha256": "F2C4DD5E945B9E66D0DE4A65BAB297B17D82C9F614ED6D250E10F01276A784DF"
+    },
+    {
+      "relative_path": "zhtw_md/64_IV_C_1_UCCI.md",
+      "size_bytes": 10739,
+      "sha256_12": "7BC9D14B45B0",
+      "sha256": "7BC9D14B45B04F045A490633151644BA332AF349F6FA41AB997E9EEB5FE8341B"
+    },
+    {
+      "relative_path": "zhtw_md/65_IV_C_2_UCCI_Stream_Types_Narrative_Directive_Declaration.md",
+      "size_bytes": 15571,
+      "sha256_12": "AEB44B072476",
+      "sha256": "AEB44B0724768851783DBA395538B4F1231F70D7B4E9C48E43CFEE48FFD964A4"
+    },
+    {
+      "relative_path": "zhtw_md/66_V_Section_Overview_Artifacts_Audit_Outputs_Workspace_Assets.md",
+      "size_bytes": 10000,
+      "sha256_12": "5B01FEB0970C",
+      "sha256": "5B01FEB0970C35195C2EF96619EE48B9D993D8B05F14A730CFE7E2D1E8A1DE70"
+    },
+    {
+      "relative_path": "zhtw_md/67_V_A_Section_Overview_Artifacts.md",
+      "size_bytes": 9055,
+      "sha256_12": "DC2501F55EA1",
+      "sha256": "DC2501F55EA1F1A410E81E43AD46E2B4B39C444CECC6C611B57B6632C8C569E9"
+    },
+    {
+      "relative_path": "zhtw_md/68_V_A_1_RI_FRAGMENT.md",
+      "size_bytes": 12574,
+      "sha256_12": "EAEF97202023",
+      "sha256": "EAEF972020235F2A56A78EAF4B5809B3B349C200E934D42778C8A1BA1B74D3BE"
+    },
+    {
+      "relative_path": "zhtw_md/69_V_A_2_SC_REP.md",
+      "size_bytes": 11574,
+      "sha256_12": "FDFC28F8EE49",
+      "sha256": "FDFC28F8EE495FC5E14546D0A554C1F73B1AFC45610567BBAB14E8A50ACB192A"
+    },
+    {
+      "relative_path": "zhtw_md/70_V_A_3_SM_SLOT_MAP.md",
+      "size_bytes": 13146,
+      "sha256_12": "DAF7F1793397",
+      "sha256": "DAF7F1793397AFF2AB8ACF56EFDF55108A63C73ACD9A6F3B73D195C97024BF03"
+    },
+    {
+      "relative_path": "zhtw_md/71_V_A_4_BT_TAGREC.md",
+      "size_bytes": 12899,
+      "sha256_12": "83F3C7C4ACB5",
+      "sha256": "83F3C7C4ACB501CEC7D3001BE9687506CF139183220D5D0250842A185A0E0D21"
+    },
+    {
+      "relative_path": "zhtw_md/72_V_A_5_SL_DECISION.md",
+      "size_bytes": 13748,
+      "sha256_12": "5C8540E77605",
+      "sha256": "5C8540E77605C9421541314D61F9C6AF8EAA994658CF224511C902AFF8A18966"
+    },
+    {
+      "relative_path": "zhtw_md/73_V_B_Section_Overview_Audit_Outputs.md",
+      "size_bytes": 9518,
+      "sha256_12": "3B0E7B2C082C",
+      "sha256": "3B0E7B2C082CB5A537916859D9758494B9E13C82DD8D4D33DEF737FFD427A75C"
+    },
+    {
+      "relative_path": "zhtw_md/74_V_B_1_MG_LOCK_MANIFEST.md",
+      "size_bytes": 11628,
+      "sha256_12": "66657A44DEE9",
+      "sha256": "66657A44DEE925053BBBEA3EECF4F188769EF3643206F4D409B57ADEDABCB5D4"
+    },
+    {
+      "relative_path": "zhtw_md/75_V_B_2_SAFE_EXPORT_DUMP.md",
+      "size_bytes": 12759,
+      "sha256_12": "9BAE3D40B355",
+      "sha256": "9BAE3D40B355F0C29537FFE78C44D4323E11120E1D31A944E2AC53339939D300"
+    },
+    {
+      "relative_path": "zhtw_md/76_V_B_3_PRUNE_PLAN.md",
+      "size_bytes": 12012,
+      "sha256_12": "E55D5F047183",
+      "sha256": "E55D5F0471830A0AB765656DD9C190C0896D31BBEDADD80EF03DC0192B5D7515"
+    },
+    {
+      "relative_path": "zhtw_md/77_V_B_4_IMPORT_REPORT.md",
+      "size_bytes": 13088,
+      "sha256_12": "6B4275B473C2",
+      "sha256": "6B4275B473C2BBB311C20B3F618BB49AA3AB94F263BD328BFD698A341825B7DD"
+    },
+    {
+      "relative_path": "zhtw_md/78_V_B_5_UCCI_STATE_MIN.md",
+      "size_bytes": 12938,
+      "sha256_12": "8A2FB4AC6B67",
+      "sha256": "8A2FB4AC6B67AAF1A00F600FEC886F240839B73FDCFEDB5CAAB53E124F899438"
+    },
+    {
+      "relative_path": "zhtw_md/79_V_C_Section_Overview_Workspace_Assets.md",
+      "size_bytes": 9763,
+      "sha256_12": "18F080550CC1",
+      "sha256": "18F080550CC1249B3DD013F51A01D59038F9246A500D1163C8C2605D8A59ED8D"
+    },
+    {
+      "relative_path": "zhtw_md/80_V_C_1_Transfer_package.md",
+      "size_bytes": 12311,
+      "sha256_12": "82173A1CEEBD",
+      "sha256": "82173A1CEEBD444BB8CBA2D9FADBAE7CF881121AEDBD5B19BCFDD3BD0F910186"
+    },
+    {
+      "relative_path": "zhtw_md/81_V_C_2_CRS_Canonical_Reference_Sheet.md",
+      "size_bytes": 12139,
+      "sha256_12": "60BB2556E741",
+      "sha256": "60BB2556E7413F3F426A284F418070918AAE07BA297DF274F7C65CEAECDC2131"
+    },
+    {
+      "relative_path": "zhtw_md/82_V_C_3_Canonical_TOC.md",
+      "size_bytes": 11334,
+      "sha256_12": "B44082E68C3A",
+      "sha256": "B44082E68C3A6B7398E3A0358B2A76F7C3185F5122453E8808CD192D4D6FA270"
+    },
+    {
+      "relative_path": "zhtw_md/83_V_C_4_Migration_Bundle.md",
+      "size_bytes": 12435,
+      "sha256_12": "BF7C3467B6D7",
+      "sha256": "BF7C3467B6D723DA41B7A0F60EBC159533CBE20CA3694ABAA4748B7769CA5B15"
+    },
+    {
+      "relative_path": "zhtw_md/84_V_C_5_OAIF_New_Window_Initialization_Script_v1_3.md",
+      "size_bytes": 13225,
+      "sha256_12": "E538D9F3DB57",
+      "sha256": "E538D9F3DB57F8523B975AA3677AC55B00D7512300C2D2597A3E513797E4FBB9"
+    },
+    {
+      "relative_path": "zhtw_md/85_VI_Section_Overview_Interpretation_Constraints_Appendix_Topology_Termino.md",
+      "size_bytes": 12840,
+      "sha256_12": "44E2560EC645",
+      "sha256": "44E2560EC6452F851B3497AC70F1621C9F4C960618F98DDBD97E8498DCE9F73F"
+    },
+    {
+      "relative_path": "zhtw_md/86_VI_A_Section_Overview_Interpretation_Constraints.md",
+      "size_bytes": 10315,
+      "sha256_12": "B6EDFB8CEC27",
+      "sha256": "B6EDFB8CEC2706004315D42FA2CA19C20B5ACB9DAE43429596A100E666972A84"
+    },
+    {
+      "relative_path": "zhtw_md/87_VI_1_Interpretation_Constraints.md",
+      "size_bytes": 10299,
+      "sha256_12": "C87F01ED531D",
+      "sha256": "C87F01ED531D0F5C215A08743D0257877C4015EDD77CBE3BF48194B794C776C7"
+    },
+    {
+      "relative_path": "zhtw_md/88_VI_1_1_v2_1_exclusion_guardrails.md",
+      "size_bytes": 5042,
+      "sha256_12": "D060916A4989",
+      "sha256": "D060916A498977DEEF0B6EAF3BD7EB1E356E1E5BB71BE0EC8DCAE50A81CC8907"
+    },
+    {
+      "relative_path": "zhtw_md/89_VI_1_2_v3_0_constitutive_guardrails.md",
+      "size_bytes": 5981,
+      "sha256_12": "07DE5E26E4F7",
+      "sha256": "07DE5E26E4F77B967CF14AB9B01F58B2F07DEB2D06FCA1A51EFEC29761AC1E77"
+    },
+    {
+      "relative_path": "zhtw_md/90_VI_1_3_Observation_continuity_continuity_of_understanding.md",
+      "size_bytes": 5340,
+      "sha256_12": "BB7FD64F0AD8",
+      "sha256": "BB7FD64F0AD8AF2D48352F0B17AA13A907E59B675F27183825AC9ADDA09C59A5"
+    },
+    {
+      "relative_path": "zhtw_md/91_VI_1_4_Yellow_zone_disambiguation_patches.md",
+      "size_bytes": 6993,
+      "sha256_12": "F00292474FF2",
+      "sha256": "F00292474FF205D8233FF7915690FAD2482F1BA524D8D190D1D0FC39CF19585A"
+    },
+    {
+      "relative_path": "zhtw_md/92_VI_1_5_Cross_profile_anti_collapse_rules.md",
+      "size_bytes": 5389,
+      "sha256_12": "90A22E1576F5",
+      "sha256": "90A22E1576F53E84FD8D853EF3BE5352E5CAAB1E946C0ED066EA21C05B5E1781"
+    },
+    {
+      "relative_path": "zhtw_md/93_VI_B_Section_Overview_Appendix_Topology.md",
+      "size_bytes": 4538,
+      "sha256_12": "4B4083C9984D",
+      "sha256": "4B4083C9984DD7028970D5E3C621E9318477B717C803B569B460168ECDCF7ED9"
+    },
+    {
+      "relative_path": "zhtw_md/94_VI_2_Appendix_Topology.md",
+      "size_bytes": 4423,
+      "sha256_12": "D8798CE7B5C0",
+      "sha256": "D8798CE7B5C0AE5448151870727EE4E2FE341CD96DFE047BFAD1523C3E018F55"
+    },
+    {
+      "relative_path": "zhtw_md/95_VI_2_1_Appendix_A_H_structure.md",
+      "size_bytes": 6593,
+      "sha256_12": "9F356A8BFD81",
+      "sha256": "9F356A8BFD81B2A01377D0C0A8594C43FA67A55F090902FFDEAA8A097AB9AA40"
+    },
+    {
+      "relative_path": "zhtw_md/96_VI_2_2_Chapter_and_Appendix_xref_logic.md",
+      "size_bytes": 6399,
+      "sha256_12": "3B9C34EBA331",
+      "sha256": "3B9C34EBA331B494FAC219875485CD296B313C897BD5E3FCD50F214D76768F7F"
+    },
+    {
+      "relative_path": "zhtw_md/97_VI_2_3_Main_body_topology_governed_by_Canonical_TOC.md",
+      "size_bytes": 4438,
+      "sha256_12": "4889FB193F85",
+      "sha256": "4889FB193F8598C0EF0D4E6F4C7106BAEA3CC625806A86B5BDE8BB5352001961"
+    },
+    {
+      "relative_path": "zhtw_md/98_VI_3_terminology_locks.md",
+      "size_bytes": 49684,
+      "sha256_12": "6BFD78545C4C",
+      "sha256": "6BFD78545C4C06E981E1E92E6E9C508E23090CCA46F8B673A767D80F6B1E79A9"
+    }
+  ]
+}

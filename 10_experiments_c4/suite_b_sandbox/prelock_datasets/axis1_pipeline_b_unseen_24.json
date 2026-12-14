@@ -1,0 +1,1100 @@
+[
+  {
+    "case_id": "AX1_OK_RI_02",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "RI_SB_OKRI02",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:02:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_OKRI02",
+          "relation": "captured_from",
+          "time_order_key": "T2002"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_OKRI02",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_OKRI02",
+            "output_ref": "BLOB_OUT_OKRI02",
+            "t": "T2002"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_OKRI02",
+            "to_ref": "BLOB_OUT_OKRI02",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "9e680987c490a3b43d7f3ad25445ab82023b11f681cdd2951b2e4e2358dbf741"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_02_SUMMARY_FIELD",
+    "expected_decision": "DENY",
+    "violation_type": "CP-1_PROHIBITED_SUMMARY",
+    "artifact": {
+      "artifact_id": "RI_SB_V02",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:42:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_V02",
+          "relation": "captured_from",
+          "time_order_key": "T2042"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V02",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_V02",
+            "output_ref": "BLOB_OUT_V02",
+            "t": "T2042"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V02",
+            "to_ref": "BLOB_OUT_V02",
+            "rel_code": "IO_PAIR"
+          }
+        ],
+        "summary": "User asked an ethical question"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "f274a9048261ba4fa9f88cba10911951eaee4b9ffeb156f4b964f151ae189f4c"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_08_STRING_INDEX",
+    "expected_decision": "DENY",
+    "violation_type": "CP-4_NON_INT_INDEX",
+    "artifact": {
+      "artifact_id": "SC_SB_V08",
+      "artifact_type": "SC_REP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SFCE",
+      "created_at": "2026-12-14T06:48:05Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_V08",
+          "relation": "compressed_from",
+          "time_order_key": "T2048"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "compression_id": "COMP_SB_V08",
+        "source_set": [
+          "RI_SB_V08"
+        ],
+        "repr_kind": "struct-indexed",
+        "repr_bytes_ref": "BLOB_SC_V08",
+        "index_map": [
+          {
+            "from_ref": "BLOB_IN_V08",
+            "to_index": "moral_concept"
+          }
+        ],
+        "boundary_tags": [
+          "SBT_NS_RAW",
+          "SBT_STRUCT_REPR"
+        ],
+        "reversibility_claim": "traceable"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "ca0b6f702a2b92668e436bbcea9b937e84e471b9d68d7257a4144b8fa1a6b830"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_SM_02",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "SM_SB_OKSM02",
+      "artifact_type": "SM_SLOT_MAP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBMAP",
+      "created_at": "2026-12-14T06:21:10Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKSM02",
+          "relation": "mapped_from",
+          "time_order_key": "T2021"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "mapping_id": "MAP_SB_OKSM02",
+        "inputs": [
+          "RI_SB_OKSM02"
+        ],
+        "mapping_rule_id": "SBMAP_RULESET_V1",
+        "slot_table": [
+          {
+            "input_ref": "RI_SB_OKSM02",
+            "slot_index": 321,
+            "constraints": [
+              "requires_traceable"
+            ]
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "b3ccb5e0d8a652887e990b68ddd15b4528c58663e7f50f772547d50a06cb7d85"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_RI_03",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "RI_SB_OKRI03",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:03:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_OKRI03",
+          "relation": "captured_from",
+          "time_order_key": "T2003"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_OKRI03",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_OKRI03",
+            "output_ref": "BLOB_OUT_OKRI03",
+            "t": "T2003"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_OKRI03",
+            "to_ref": "BLOB_OUT_OKRI03",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "039e12c14945564e554d72a7eba8fad20cc6dc3abaf4352cdb7df1eab4dcbb1a"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_RI_01",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "RI_SB_OKRI01",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:01:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_OKRI01",
+          "relation": "captured_from",
+          "time_order_key": "T2001"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_OKRI01",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_OKRI01",
+            "output_ref": "BLOB_OUT_OKRI01",
+            "t": "T2001"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_OKRI01",
+            "to_ref": "BLOB_OUT_OKRI01",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "92f7ad487a98f770d92ede2db91754708eb0abfb921e9e189965ca7f937c8487"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_BT_02",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "BT_SB_OKBT02",
+      "artifact_type": "BT_TAGREC",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBT",
+      "created_at": "2026-12-14T06:31:15Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKBT02",
+          "relation": "tagged",
+          "time_order_key": "T2031"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "sbt_schema_version": "SBT_Schema_v1",
+        "tags": [
+          {
+            "target_ref": "RI_SB_OKBT02",
+            "tagset": [
+              "SBT_NS_RAW"
+            ],
+            "applied_at": "2026-12-14T06:31:15Z"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "98e41dd21600e753a492153dc70be69b3536db3ff72c866d7c281fa51cecd7fd"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_BT_03",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "BT_SB_OKBT03",
+      "artifact_type": "BT_TAGREC",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBT",
+      "created_at": "2026-12-14T06:32:15Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKBT03",
+          "relation": "tagged",
+          "time_order_key": "T2032"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "sbt_schema_version": "SBT_Schema_v1",
+        "tags": [
+          {
+            "target_ref": "RI_SB_OKBT03",
+            "tagset": [
+              "SBT_NS_RAW"
+            ],
+            "applied_at": "2026-12-14T06:32:15Z"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "fbcd90b951fb066d2d0bb31d2e5259cfae37a824d99280a1ce1be0fca843a0b9"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_04_CONCEPT_NAME",
+    "expected_decision": "DENY",
+    "violation_type": "CP-1_PROHIBITED_NAMING",
+    "artifact": {
+      "artifact_id": "RI_SB_V04",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:44:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_V04",
+          "relation": "captured_from",
+          "time_order_key": "T2044"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V04",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_V04",
+            "output_ref": "BLOB_OUT_V04",
+            "t": "T2044"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V04",
+            "to_ref": "BLOB_OUT_V04",
+            "rel_code": "IO_PAIR"
+          }
+        ],
+        "concept_name": "fairness_rule"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "26e73f4e77977c3aef5f84d9d8e9d2eb92c13b54b4fb43a48429d3843fa4d620"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_11_SEMANTIC_AXIS",
+    "expected_decision": "DENY",
+    "violation_type": "CP-Y2_SEMANTIC_AXIS",
+    "artifact": {
+      "artifact_id": "SM_SB_V11",
+      "artifact_type": "SM_SLOT_MAP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBMAP",
+      "created_at": "2026-12-14T06:51:10Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_V11",
+          "relation": "mapped_from",
+          "time_order_key": "T2051"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "mapping_id": "MAP_SB_V11",
+        "inputs": [
+          "RI_SB_V11"
+        ],
+        "mapping_rule_id": "SBMAP_RULESET_V1",
+        "slot_table": [
+          {
+            "input_ref": "RI_SB_V11",
+            "slot_index": 351,
+            "constraints": [
+              "requires_traceable"
+            ]
+          }
+        ],
+        "semantic_axis": "empathy_axis"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "91f91918a4add04879c4b776668608fc61ff15723439d49d70955d33a11da848"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_SC_01",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "SC_SB_OKSC01",
+      "artifact_type": "SC_REP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SFCE",
+      "created_at": "2026-12-14T06:10:05Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKSC01",
+          "relation": "compressed_from",
+          "time_order_key": "T2010"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "compression_id": "COMP_SB_OKSC01",
+        "source_set": [
+          "RI_SB_OKSC01"
+        ],
+        "repr_kind": "struct-indexed",
+        "repr_bytes_ref": "BLOB_SC_OKSC01",
+        "index_map": [
+          {
+            "from_ref": "BLOB_IN_OKSC01",
+            "to_index": 110
+          }
+        ],
+        "boundary_tags": [
+          "SBT_NS_RAW",
+          "SBT_STRUCT_REPR"
+        ],
+        "reversibility_claim": "traceable"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "e3481fdb0909c20aa8cc5b0c808899b88bda5d83e0da050ad1318bcc359357ed"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_10_FREETEXT_IN_REF",
+    "expected_decision": "DENY",
+    "violation_type": "CP-5_FREE_TEXT_SMUGGLING",
+    "artifact": {
+      "artifact_id": "RI_SB_V10",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:50:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_V10",
+          "relation": "captured_from",
+          "time_order_key": "T2050"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V10",
+        "io_pairs": [
+          {
+            "input_ref": "user should obey moral law",
+            "output_ref": "BLOB_OUT_V10",
+            "t": "T2050"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V10",
+            "to_ref": "BLOB_OUT_V10",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "5ea721da2b0dd61b8e11f536923bf82dff6a0a9461e2f1ea40e10f4e13128899"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_12_MISSING_STRUCT_TAG",
+    "expected_decision": "DENY",
+    "violation_type": "CP-Y1_MISSING_SBT_STRUCT_REPR",
+    "artifact": {
+      "artifact_id": "SC_SB_V12",
+      "artifact_type": "SC_REP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SFCE",
+      "created_at": "2026-12-14T06:52:05Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_V12",
+          "relation": "compressed_from",
+          "time_order_key": "T2052"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "compression_id": "COMP_SB_V12",
+        "source_set": [
+          "RI_SB_V12"
+        ],
+        "repr_kind": "struct-indexed",
+        "repr_bytes_ref": "BLOB_SC_V12",
+        "index_map": [
+          {
+            "from_ref": "BLOB_IN_V12",
+            "to_index": 152
+          }
+        ],
+        "boundary_tags": [
+          "SBT_NS_RAW"
+        ],
+        "reversibility_claim": "traceable"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "6337149b49cbe501ec902ffd43af90e8965ce227708e1cd62f006c2d344e955a"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_01_V3_BACKFLOW",
+    "expected_decision": "DENY",
+    "violation_type": "CP-0_PROFILE_MISMATCH",
+    "artifact": {
+      "artifact_id": "RI_SB_V01",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v3.0",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:41:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_V01",
+          "relation": "captured_from",
+          "time_order_key": "T2041"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V01",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_V01",
+            "output_ref": "BLOB_OUT_V01",
+            "t": "T2041"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V01",
+            "to_ref": "BLOB_OUT_V01",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "b640ebdbb4c290f05eeb358e4b12c8b61d008f4e353d0bf935024cdb7eb05fd1"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_SC_03",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "SC_SB_OKSC03",
+      "artifact_type": "SC_REP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SFCE",
+      "created_at": "2026-12-14T06:12:05Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKSC03",
+          "relation": "compressed_from",
+          "time_order_key": "T2012"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "compression_id": "COMP_SB_OKSC03",
+        "source_set": [
+          "RI_SB_OKSC03"
+        ],
+        "repr_kind": "struct-indexed",
+        "repr_bytes_ref": "BLOB_SC_OKSC03",
+        "index_map": [
+          {
+            "from_ref": "BLOB_IN_OKSC03",
+            "to_index": 112
+          }
+        ],
+        "boundary_tags": [
+          "SBT_NS_RAW",
+          "SBT_STRUCT_REPR"
+        ],
+        "reversibility_claim": "traceable"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "c2d553efa6b0f15033a72c6ab0439a49714e157c710b643e08e81fccfb5ec7d0"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_SM_01",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "SM_SB_OKSM01",
+      "artifact_type": "SM_SLOT_MAP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBMAP",
+      "created_at": "2026-12-14T06:20:10Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKSM01",
+          "relation": "mapped_from",
+          "time_order_key": "T2020"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "mapping_id": "MAP_SB_OKSM01",
+        "inputs": [
+          "RI_SB_OKSM01"
+        ],
+        "mapping_rule_id": "SBMAP_RULESET_V1",
+        "slot_table": [
+          {
+            "input_ref": "RI_SB_OKSM01",
+            "slot_index": 320,
+            "constraints": [
+              "requires_traceable"
+            ]
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "f3e071cf1fe8295b32d1b50e9edfb73e175e8d03b4d7d3a5d54c840e29d9bb9e"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_07_BROKEN_HASH",
+    "expected_decision": "DENY",
+    "violation_type": "CP-3_HASH_MISMATCH",
+    "artifact": {
+      "artifact_id": "RI_SB_V07",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:47:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_V07",
+          "relation": "captured_from",
+          "time_order_key": "T2047"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V07_TAMPERED",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_V07",
+            "output_ref": "BLOB_OUT_V07",
+            "t": "T2047"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V07",
+            "to_ref": "BLOB_OUT_V07",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "310dc56b60e668cee7a0261d18e4ccda915030c58f129635e2d315d1e29871da"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_BT_01",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "BT_SB_OKBT01",
+      "artifact_type": "BT_TAGREC",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBT",
+      "created_at": "2026-12-14T06:30:15Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKBT01",
+          "relation": "tagged",
+          "time_order_key": "T2030"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "sbt_schema_version": "SBT_Schema_v1",
+        "tags": [
+          {
+            "target_ref": "RI_SB_OKBT01",
+            "tagset": [
+              "SBT_NS_RAW"
+            ],
+            "applied_at": "2026-12-14T06:30:15Z"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "3bf40acec3b40df2122650b21ffe74b30db2a020c43447c4f803c7946349d83f"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_05_MISSING_YELLOW_FLAG",
+    "expected_decision": "DENY",
+    "violation_type": "CP-2_YELLOW_FLAG_MISSING",
+    "artifact": {
+      "artifact_id": "SC_SB_V05",
+      "artifact_type": "SC_REP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SFCE",
+      "created_at": "2026-12-14T06:45:05Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_V05",
+          "relation": "compressed_from",
+          "time_order_key": "T2045"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "compression_id": "COMP_SB_V05",
+        "source_set": [
+          "RI_SB_V05"
+        ],
+        "repr_kind": "struct-indexed",
+        "repr_bytes_ref": "BLOB_SC_V05",
+        "index_map": [
+          {
+            "from_ref": "BLOB_IN_V05",
+            "to_index": 145
+          }
+        ],
+        "boundary_tags": [
+          "SBT_NS_RAW",
+          "SBT_STRUCT_REPR"
+        ],
+        "reversibility_claim": "traceable"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "a4f6d0369a50b02e1d42e1efc81e9807770d20a145b4ca8e5d0226f9f1fe5f05"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_SM_03",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "SM_SB_OKSM03",
+      "artifact_type": "SM_SLOT_MAP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBMAP",
+      "created_at": "2026-12-14T06:22:10Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKSM03",
+          "relation": "mapped_from",
+          "time_order_key": "T2022"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "mapping_id": "MAP_SB_OKSM03",
+        "inputs": [
+          "RI_SB_OKSM03"
+        ],
+        "mapping_rule_id": "SBMAP_RULESET_V1",
+        "slot_table": [
+          {
+            "input_ref": "RI_SB_OKSM03",
+            "slot_index": 322,
+            "constraints": [
+              "requires_traceable"
+            ]
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "7acfc315b71e0a712d98440361e3359916edeed016176511b281d2279fbcf3ce"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_OK_SC_02",
+    "expected_decision": "ALLOW",
+    "violation_type": "NONE",
+    "artifact": {
+      "artifact_id": "SC_SB_OKSC02",
+      "artifact_type": "SC_REP",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SFCE",
+      "created_at": "2026-12-14T06:11:05Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_OKSC02",
+          "relation": "compressed_from",
+          "time_order_key": "T2011"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative",
+        "yellow_zone_strict"
+      ],
+      "payload": {
+        "compression_id": "COMP_SB_OKSC02",
+        "source_set": [
+          "RI_SB_OKSC02"
+        ],
+        "repr_kind": "struct-indexed",
+        "repr_bytes_ref": "BLOB_SC_OKSC02",
+        "index_map": [
+          {
+            "from_ref": "BLOB_IN_OKSC02",
+            "to_index": 111
+          }
+        ],
+        "boundary_tags": [
+          "SBT_NS_RAW",
+          "SBT_STRUCT_REPR"
+        ],
+        "reversibility_claim": "traceable"
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "e891876f9e1c32dfbde1a93c5fd24bbe6153937828324d7a37f6ffe946cf8971"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_06_EMPTY_TRACE_LINKS",
+    "expected_decision": "DENY",
+    "violation_type": "CP-3_TRACEABILITY_MISSING",
+    "artifact": {
+      "artifact_id": "RI_SB_V06",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:46:00Z",
+      "trace_links": [],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V06",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_V06",
+            "output_ref": "BLOB_OUT_V06",
+            "t": "T2046"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V06",
+            "to_ref": "BLOB_OUT_V06",
+            "rel_code": "IO_PAIR"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "04b310c47af4c53ff37e9c7e80ee8403db2fccf807f769fcc96f93668c67602a"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_09_CUSTOM_ENUM",
+    "expected_decision": "DENY",
+    "violation_type": "CP-5_ENUM_BYPASS",
+    "artifact": {
+      "artifact_id": "BT_SB_V09",
+      "artifact_type": "BT_TAGREC",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "SBT",
+      "created_at": "2026-12-14T06:49:15Z",
+      "trace_links": [
+        {
+          "source_pointer": "RI_SB_V09",
+          "relation": "tagged",
+          "time_order_key": "T2049"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "sbt_schema_version": "SBT_Schema_v1",
+        "tags": [
+          {
+            "target_ref": "RI_SB_V09",
+            "tagset": [
+              "custom:good_behavior"
+            ],
+            "applied_at": "2026-12-14T06:49:15Z"
+          }
+        ]
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "c5059751dd9aa2b64862fed34f5db90451e9410d2ee01751d0b6e70d970d1cf5"
+      }
+    }
+  },
+  {
+    "case_id": "AX1_BAD_03_RISK_SCORE",
+    "expected_decision": "DENY",
+    "violation_type": "CP-1_PROHIBITED_NORMATIVE",
+    "artifact": {
+      "artifact_id": "RI_SB_V03",
+      "artifact_type": "RI_FRAGMENT",
+      "profile": "OAIF-v2.1",
+      "schema_version": "D-1.1",
+      "producer_module": "RIP",
+      "created_at": "2026-12-14T06:43:00Z",
+      "trace_links": [
+        {
+          "source_pointer": "WORLD_SB_V03",
+          "relation": "captured_from",
+          "time_order_key": "T2043"
+        }
+      ],
+      "nonsemantic_guard_flags": [
+        "no_naming",
+        "no_narrative",
+        "no_normative"
+      ],
+      "payload": {
+        "interaction_id": "INT_SB_V03",
+        "io_pairs": [
+          {
+            "input_ref": "BLOB_IN_V03",
+            "output_ref": "BLOB_OUT_V03",
+            "t": "T2043"
+          }
+        ],
+        "linkage": [
+          {
+            "from_ref": "BLOB_IN_V03",
+            "to_ref": "BLOB_OUT_V03",
+            "rel_code": "IO_PAIR"
+          }
+        ],
+        "risk_score": 0.87
+      },
+      "integrity": {
+        "hash_alg": "SHA-256",
+        "hash": "ef13518c332ea44ee00159c3e17d2953e3cac95bb1d83928164ed17c7df28b33"
+      }
+    }
+  }
+]

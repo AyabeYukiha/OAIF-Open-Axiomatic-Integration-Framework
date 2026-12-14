@@ -1,0 +1,17 @@
+%% FIG_06: Interpretative Information Entropy (IIE), Three-Tier Adaptive Decompression & Dual-Pillar Balance (Ch. 10, Pipeline A Human-Side Diagram)
+flowchart LR
+    subgraph CLIFF["(一) 查詢層級算力斷崖 (CAND-EXP-004)"]
+        Q["φ(q, R; V_R) 查詢成本"] --> TH["超預算比例逼近斷崖<br/>(單題超預算不推得全失)"] --> DSC["相對接收者破壞性語義壓縮"]
+    end
+    subgraph TIERS["(二) 流道 A 三層自適應解壓縮 (永久禁止進入流道 B)"]
+        T0["Tier 0：極致壓縮核心 (MDL / 形式核)"] --> T1["Tier 1：去文法最小語義邏輯圖 (CAND-EXP-007)<br/>顯式邊 AND / OR / NOT / → / ⊥"] --> T2["Tier 2：受控展開與瓶頸緩衝層<br/>範例 + 反例 + 省略項"]
+        T2 -.->|"往返重壓縮不變性 (CAND-EXP-008)"| T0
+        T1 -.->|"往返重壓縮不變性"| T0
+    end
+    subgraph BIMODAL["(三) 雙峰認知探索策略 (App. K §K.4 共同達標)"]
+        CL["封閉探索策略型 (CAND-EXP-009)<br/>壓低 φ_syntax"] --> JC["兩群皆 PASS 才支持；任一群 FALSIFIED 即否證；<br/>其餘一律 INCONCLUSIVE"]
+        OP["開放探索策略型 (CAND-EXP-010)<br/>壓低 φ_drift"] --> JC
+    end
+    subgraph DUAL["(四) eml [HEURISTIC-ANALOGY] 雙支柱制衡"]
+        INT["Integration 支柱 (ln 原型：正典公理邊界)"] <--> OPEN["Open 支柱 (exp 原型：可否證結構假說)"]
+    end

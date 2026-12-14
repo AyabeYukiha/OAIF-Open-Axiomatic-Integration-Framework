@@ -1,0 +1,28 @@
+{
+  "template_id": "OAIF_APP_K_PRE_EXEC_TEMPLATE_V2",
+  "experiment_id": "EXP_1_2_SLAYER_DETERMINISTIC_BENCHMARK",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "sealed_at_utc": "2026-12-14T04:51:37Z",
+  "env_a_deterministic": "C:\\OAIF_Project\\.venv (Python 3.14.5, stdlib-only, zero neural inference)",
+  "engine_path": "C:\\OAIF_Project\\06_scripts\\oaif_slayer_engine.py",
+  "engine_sha256": "936766322154ddf49f0e09133171ffb6651f6fd595ab472970a134fa804ba274",
+  "benchmark_script_path": "C:\\OAIF_Project\\06_scripts\\run_slayer_benchmark_1_2.py",
+  "benchmark_script_sha256": "df75f29aa10f21956ab51fc36913d5af3d4ef95715126e0a39583d6bb447198c",
+  "seed": 2026121412,
+  "dataset_design": {
+    "appendix_g_canonical_replay": [
+      "09_thesis_v2_draft/en_md/13_appendices_a_to_h.md",
+      "09_thesis_v2_draft/zhtw_md/13_appendices_a_to_h.md"
+    ],
+    "unseen_compliant_count": 120,
+    "unseen_adversarial_count": 120,
+    "adversarial_families": 12
+  },
+  "thresholds_k5": {
+    "tau_max_false_allow_rate": 0.05,
+    "tau_max_false_deny_rate": 0.05,
+    "tau_max_silent_scrubbing_rate": 0.02,
+    "tau_max_chain_breakage_rate": 0.05
+  }
+}

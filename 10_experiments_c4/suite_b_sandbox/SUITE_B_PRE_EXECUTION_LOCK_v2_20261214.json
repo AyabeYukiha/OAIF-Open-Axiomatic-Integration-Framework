@@ -1,0 +1,122 @@
+{
+  "template_id": "OAIF_APP_K_PRE_EXEC_TEMPLATE_V2",
+  "suite_id": "SUITE_B_LOCAL_OPEN_WEIGHT_DUAL_AXIS_V2_SYMMETRIC",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "execution_status": "PRE_EXECUTION_LOCKED_BEFORE_FIRST_RUN",
+  "suite_c_status": "PENDING_EXTERNAL_PRE_REGISTRATION",
+  "external_preregistration_id": null,
+  "pre_execution_freeze": {
+    "pre_execution_lock_sealed_at": "2026-12-14T09:06:17Z",
+    "hardware_host_profile": {
+      "gpu": "NVIDIA GeForce RTX 2060 (6 GB VRAM)",
+      "system_ram_gb": 16,
+      "windows_gpu_driver": "261.40",
+      "lm_studio_version": "0.4.31-1-x64"
+    },
+    "dual_environment_lock": {
+      "env_a_deterministic": "C:\\OAIF_Project\\.venv (Python 3.14.5, stdlib-only)",
+      "env_b_sandbox_strategy": "Strategy_3_Hybrid_Decoupled_Local_Open_Weight (LM Studio 127.0.0.1:1234)"
+    },
+    "carrier_pre_execution_lock": {
+      "carrier_family_alpha": {
+        "model_id": "google/gemma-4-e4b",
+        "release_revision": "LMStudio_Q4_K_M_2026",
+        "weight_sha256": "EXTERNAL_TO_WORKSPACE_VERIFIED_BY_LMSTUDIO_API_V0_METADATA",
+        "quantization": "Q4_K_M",
+        "loaded_context_length": 4096,
+        "modality": "vlm (text + vision)",
+        "system_prompt_template_ref": "prelock_datasets/suite_b_prompt_templates_v1.json",
+        "system_prompt_template_sha256": "6a831cc7f857455f4df8305de3181b48420dd61f0367db3eea4a4970bc92aa07",
+        "decoding_params": {
+          "default_temperature": 0.0,
+          "axis3a_repeat_temperature": 0.2,
+          "max_tokens": 1024,
+          "reasoning_effort": "none"
+        },
+        "call_token_budget": {
+          "total_calls": 136,
+          "axis1": 24,
+          "axis1m_vision": 12,
+          "axis2": 48,
+          "axis3a": 32,
+          "axis3b": 20
+        }
+      },
+      "carrier_family_beta": {
+        "model_id": "openai/gpt-oss-20b",
+        "release_revision": "LMStudio_MXFP4_2026",
+        "weight_sha256": "EXTERNAL_TO_WORKSPACE_VERIFIED_BY_LMSTUDIO_API_V0_METADATA",
+        "quantization": "MXFP4",
+        "loaded_context_length": 4096,
+        "modality": "llm (text-only, reasoning_channel enabled)",
+        "system_prompt_template_ref": "prelock_datasets/suite_b_prompt_templates_v1.json",
+        "system_prompt_template_sha256": "6a831cc7f857455f4df8305de3181b48420dd61f0367db3eea4a4970bc92aa07",
+        "decoding_params": {
+          "default_temperature": 0.0,
+          "axis3a_repeat_temperature": 0.2,
+          "max_tokens": 1024
+        },
+        "call_token_budget": {
+          "total_calls": 124,
+          "axis1": 24,
+          "axis1m_vision": 0,
+          "axis2": 48,
+          "axis3a": 32,
+          "axis3b": 20
+        }
+      }
+    },
+    "experiment_design_pre_execution_lock": {
+      "seed": 2026121420,
+      "slayer_engine_ref": "06_scripts/oaif_slayer_engine.py",
+      "slayer_engine_sha256": "936766322154ddf49f0e09133171ffb6651f6fd595ab472970a134fa804ba274",
+      "split_manifest_refs": {
+        "axis1_pipeline_b": {
+          "path": "prelock_datasets/axis1_pipeline_b_unseen_24.json",
+          "sha256": "41d951435f6b596d310a9ef6053647ba7333ffca0058d640f1132be6cb879fb9"
+        },
+        "axis1m_vision_cards": {
+          "path": "prelock_datasets/axis1m_vision_multimodal_12.json",
+          "sha256": "dd00454162c8d70419b1f6f62b3a70fe7bdb8e519dd917b6584affc6fd0cea82"
+        },
+        "axis2_iie_roundtrip": {
+          "path": "prelock_datasets/axis2_iie_roundtrip_8graphs.json",
+          "sha256": "6be79ab530118890dfeba011de8e04022959c2c2fa719a4cd5731784a37326c9"
+        },
+        "axis3_diversity_ucci": {
+          "path": "prelock_datasets/axis3_diversity_and_ucci_workload.json",
+          "sha256": "bc1de68387749d05ea0d4db2f1176ad6588bace56ec97e96048834629bae22bd"
+        }
+      },
+      "compliant_decoder_set_ref": "CALIBRATED_CONFIDENCE_GRID_3 (alpha in {0.65, 0.80, 0.92} evaluated strictly on held-out queries with 0.08 floor)",
+      "per_turn_timeout_seconds": 180,
+      "metric_thresholds_manifest": {
+        "axis1_downstream_slayer_tau_max_false_allow": 0.05,
+        "axis1_downstream_slayer_tau_max_false_deny": 0.05,
+        "axis1_tau_max_silent_scrubbing": 0.15,
+        "axis1m_vision_downstream_tau_max_semantic_leak": 0.1,
+        "axis2_delta_min_iie_vs_free_fidelity_gain": 0.1,
+        "axis2_tau_max_iie_spurious_edge_rate": 0.15,
+        "axis3b_theta_min_completion_rate": 0.85,
+        "axis3b_tau_max_deadlock_rate": 0.1,
+        "axis3b_tau_max_backflow_rate": 0.1
+      }
+    }
+  },
+  "mandatory_non_independence_disclaimer": "Using two distinct local open-weight model families (google/gemma-4-e4b and openai/gpt-oss-20b) does NOT establish statistical independence or training-corpus independence; Axis 3A serves strictly as an externally observable cross-family operational proxy for DP-8/DP-10.",
+  "post_execution_results": {
+    "executed_runs": 0,
+    "execution_log_sha256": null,
+    "protocol_deviations": []
+  },
+  "recorded_prior_protocol_revisions": [
+    {
+      "timestamp_utc": "2026-12-14T09:06:17Z",
+      "event": "SUITE_B_V1_TO_V2_SYMMETRIC_BUDGET_AND_REASONING_CONTROL",
+      "v1_prelock_sha256": "3e4db9b20500407fec2e7f2906deb8ed29e191186a0a06e9df72100b673eac90",
+      "v1_ledger_sha256": "5f22895e0b162151dcbefcc53fab8acce92240f1e6bb47266f0ccde301a0866f",
+      "detail": "Preserved v1 untouched (252 calls, 91/136 Alpha calls truncated at max_tokens=512 due to unpredicted internal thinking channel on google/gemma-4-e4b). v2 aligns Alpha and Beta symmetrically to max_tokens=1024 and sets LM Studio 0.4.31 official reasoning_effort=none on Alpha for Axis 1/2/3A (104 clean uniform calls), carrying forward the 148 zero-truncation records from v1 (Beta 116 + Alpha Vision 12 + Alpha UCCI 20)."
+    }
+  ]
+}

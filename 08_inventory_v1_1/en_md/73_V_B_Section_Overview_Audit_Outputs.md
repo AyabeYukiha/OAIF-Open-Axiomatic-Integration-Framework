@@ -1,0 +1,233 @@
+---
+is_ssot: true
+release_version: "v1.1"
+derived_mirror_of: "OAIF Inventory normalization table_v1.0_EN_20260428.docx"
+source_sha256_short: "60b517c9bc44"
+section_key: "V.B"
+outline_order: 73
+major_section: "Section V"
+en_heading: "V.B Section Overview — Audit Outputs"
+source_para_range: "P3715-P3786"
+non_empty_paragraph_count: 71
+excluded_blank_paragraphs: ["P3786"]
+en_word_count: 1128
+en_word_count_method: "alnum_hyphen_token_regex"
+en_word_count_regex: "[A-Za-z0-9]+(?:[-'’][A-Za-z0-9]+)*"
+generated_at: "2026-12-03 01:41:51"
+v1_0_source_mirror: "73_V_B_Section_Overview_Audit_Outputs.md"
+v1_0_source_sha12: "B3A6474D3F07"
+generated_by: "v1.1 deterministic compositional builder (Rules v1.3 §12)"
+---
+# V.B Section Overview — Audit Outputs
+<!-- P3715 -->
+V.B Section Overview — Audit Outputs
+
+<!-- P3716 -->
+(EN Version)
+
+<!-- P3717 -->
+This subsection defines the Audit Outputs layer within the broader Artifacts / Audit Outputs / Workspace Assets domain of OAIF. These are the materialized records produced by inspection, lock protection, pruning preparation, import reporting, state verification, and other governance-relevant review acts, such that the framework’s control decisions and review history become inspectable rather than remaining implicit. Their role is not to function as theory, not to serve as operational modules, and not to replace human-side governance procedures, but to preserve the review-facing results of those procedures in stable object form.
+
+<!-- P3718 -->
+The purpose of this subsection is to normalize the role of audit outputs so that they are not misread in either of two incorrect ways.
+
+<!-- P3719 -->
+First, they must not be misread as optional paperwork. In OAIF, audit outputs are not clerical residue created after the real work is done. They are part of the framework’s accountability surface. Without them, important governance actions may still occur, but later users cannot reliably inspect what was checked, what was locked, what was judged safe to prune, what was imported, or what minimal state was preserved.
+
+<!-- P3720 -->
+Second, they must not be misread as canonical theory objects. Audit outputs may preserve the results of governance decisions, but they are not axioms, not theory domains, and not semantic origin mechanisms. They do not define what OAIF is at the conceptual level. They define what a governed review or control act produced at the accountability level.
+
+<!-- P3721 -->
+This subsection is necessary because a framework like OAIF repeatedly performs actions whose value depends on later recoverability. For example:
+
+<!-- P3722 -->
+a lock may be established to protect non-prunable material,
+
+<!-- P3723 -->
+a safe-to-prune export may be generated,
+
+<!-- P3724 -->
+a prune action may first be reduced to a plan,
+
+<!-- P3725 -->
+an import may need to report what entered and under what constraints,
+
+<!-- P3726 -->
+a minimal continuity state may need to be reconstructed and declared,
+
+<!-- P3727 -->
+or an audit-facing summary may need to show what governance state was active after a control operation.
+
+<!-- P3728 -->
+If such actions leave no stable outputs, then later continuity depends on informal recollection. OAIF rejects that dependence. Audit Outputs exist so that the results of governance review and control are preserved as inspectable records rather than invisible habits.
+
+<!-- P3729 -->
+This subsection therefore answers the following question:
+
+<!-- P3730 -->
+When OAIF performs governance-sensitive review, protection, pruning, import, or state-verification actions, what kind of outputs preserve the result in a way that later users can inspect, reuse, and audit?
+
+<!-- P3731 -->
+Its answer is: Audit Outputs—that is, materialized records whose primary role is to preserve the result of a governance-facing control or review act.
+
+<!-- P3732 -->
+This means the Audit Outputs layer operates under a defining asymmetry:
+
+<!-- P3733 -->
+it may preserve the outcome of governance review or control,
+
+<!-- P3734 -->
+but it does not become the rule, the theory, or the machine-side process that originally produced that outcome.
+
+<!-- P3735 -->
+That asymmetry is essential. In many frameworks, once a review output becomes persistent, later readers begin treating it as if persistence itself confers canonical authority. OAIF blocks that move. An audit output may be highly important for continuity and accountability, but it remains a result-record, not a source of theory.
+
+<!-- P3736 -->
+Within the OAIF inventory, this layer includes objects such as:
+
+<!-- P3737 -->
+MG_LOCK_MANIFEST
+
+<!-- P3738 -->
+SAFE_EXPORT_DUMP
+
+<!-- P3739 -->
+PRUNE_PLAN
+
+<!-- P3740 -->
+IMPORT_REPORT
+
+<!-- P3741 -->
+UCCI_STATE_MIN (minimal continuity-state output under the User Context Continuity Interface [UCCI])
+
+<!-- P3742 -->
+These are grouped together because they all share one common function: they are review-facing or control-facing outputs generated by governance procedures, especially memory-governance and continuity-governance procedures.
+
+<!-- P3743 -->
+This subsection therefore distinguishes audit outputs from two neighboring layers that are easy to confuse with them.
+
+<!-- P3744 -->
+They are not the same as Artifacts, because artifacts are often the direct object-level products of operations such as fragmentation, compression, slot mapping, tag recording, or boundary decision materialization. By contrast, audit outputs are more explicitly tied to review, control, verification, protection, or transition-state reporting.
+
+<!-- P3745 -->
+They are also not the same as Workspace Assets, because workspace assets are larger support objects used for migration, initialization, canonical preservation, or state transport across environments. Audit outputs may later be incorporated into workspace assets, but their primary identity is narrower: they record the result of a specific governance-facing act.
+
+<!-- P3746 -->
+This distinction matters because OAIF needs three different scales of materialized support:
+
+<!-- P3747 -->
+artifact scale — object-level results of operations,
+
+<!-- P3748 -->
+audit scale — results of review and control,
+
+<!-- P3749 -->
+workspace scale — larger cross-environment support packages.
+
+<!-- P3750 -->
+The present subsection concerns the second of these.
+
+<!-- P3751 -->
+Audit outputs are especially important in OAIF because the framework is explicitly concerned with:
+
+<!-- P3752 -->
+memory-governance discipline,
+
+<!-- P3753 -->
+pruning without structural loss,
+
+<!-- P3754 -->
+safe export / import handling,
+
+<!-- P3755 -->
+lock protection of non-prunable material,
+
+<!-- P3756 -->
+continuity reconstruction after interruption,
+
+<!-- P3757 -->
+and reviewer-facing accountability.
+
+<!-- P3758 -->
+In all of these areas, the framework must be able to show not only that an operation occurred, but also what the governed result was. Audit outputs are the layer where that result becomes durable.
+
+<!-- P3759 -->
+This subsection also has a particularly strong reviewer-facing role. A reviewer, collaborator, or future workspace may reasonably ask questions such as:
+
+<!-- P3760 -->
+What exactly was locked?
+
+<!-- P3761 -->
+What was exported as safe to prune?
+
+<!-- P3762 -->
+What was planned for pruning, and on what basis?
+
+<!-- P3763 -->
+What was imported, and how was it classified?
+
+<!-- P3764 -->
+What minimal state remained after the operation?
+
+<!-- P3765 -->
+How do we know continuity was preserved rather than guessed?
+
+<!-- P3766 -->
+Audit outputs are the objects that make such questions answerable.
+
+<!-- P3767 -->
+At the same time, this subsection prevents overexpansion. Not every record produced during work automatically becomes an audit output in the normalized OAIF sense. To qualify here, an object must be:
+
+<!-- P3768 -->
+the result of a governance-facing review, protection, transition, or verification act,
+
+<!-- P3769 -->
+stable enough to support later inspection or reuse,
+
+<!-- P3770 -->
+and primarily oriented toward accountability rather than toward theory generation or operational objecthood.
+
+<!-- P3771 -->
+This makes audit outputs narrower than generic notes and more practically review-oriented than ordinary artifacts.
+
+<!-- P3772 -->
+Within the OAIF workflow, the Audit Outputs layer is especially relevant to:
+
+<!-- P3773 -->
+memory-governance experiments,
+
+<!-- P3774 -->
+pruning and import/export discipline,
+
+<!-- P3775 -->
+continuity preservation under constrained storage conditions,
+
+<!-- P3776 -->
+audit-ready reconstruction,
+
+<!-- P3777 -->
+workspace transfer preparation,
+
+<!-- P3778 -->
+and reviewer-facing explanation of how governance actions were actually controlled.
+
+<!-- P3779 -->
+For reviewer use, the key interpretive rule is:
+
+<!-- P3780 -->
+Audit Outputs in OAIF are materialized records of governance-facing review and control acts; they preserve what a protection, pruning, import, or state-verification process concluded, but they are not themselves canonical theory, operational modules, or semantic origin mechanisms.
+
+<!-- P3781 -->
+A reader has understood this subsection correctly if they can distinguish all three of the following:
+
+<!-- P3782 -->
+Audit outputs record the result of governance-facing review or control, rather than the underlying theory or procedure itself.
+
+<!-- P3783 -->
+Their function is accountability, reconstructability, and later inspection.
+
+<!-- P3784 -->
+They belong to the materialized support layer of OAIF, not to its canonical conceptual core.
+
+<!-- P3785 -->
+If this distinction is lost, OAIF’s control and review history will either disappear into undocumented process or be overread as pseudo-theoretical authority. Therefore, V.B must always be interpreted as the normalized audit-result layer of OAIF, containing the stable outputs of governance review, protection, pruning, import, and continuity-verification acts.

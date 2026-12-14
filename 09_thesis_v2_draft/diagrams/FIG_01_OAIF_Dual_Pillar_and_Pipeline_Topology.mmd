@@ -1,0 +1,20 @@
+%% FIG_01: OAIF Dual-Pillar & Dual-Pipeline Hard-Isolated Topology (Pipeline A Human-Side Diagram)
+flowchart LR
+    subgraph PB["(一) 流道 B：Integration 支柱 (正典公理邊界)"]
+        V21["(A) OAIF v2.1 工具類輪廓型態<br/>Axiom-1(v2.1) | 觀測連續性 II-03-012"]
+        SL["(B) S-Layer 語義邊界層<br/>CP-0..CP-7, CP-Y1..Y3 | SL_DECISION"]
+        V30_IN["(C0) v3.0 單向輸入端<br/>已驗 V.A 五工件＋枚舉／保留槽位"]
+        V30_CORE["(C1-C4) v3.0 內部構成架構<br/>Axiom-0 | Axiom-1 | Sem. Axiom-2 | ZPEA/ZPES"]
+        V21 --> SL
+        SL -->|"ALLOW"| V30_IN
+        V30_IN -.->|"僅供單向非語義讀取"| V30_CORE
+        SL -.->|"DENY → 退回外部重建"| V21
+    end
+    subgraph PA["(二) 流道 A：Open 探索支柱 (可修訂、可否證結構假說)"]
+        T0["(A) Tier 0 正典形式核心<br/>Inventory v1.1 | 術語鎖 | SHA-256"]
+        TIDB["(B) TIDB (DP-7)<br/>Tier 1 邏輯圖 + Tier 2 反例 + 省略項"]
+        AST["(C) 人類 AST 意識架構校準者<br/>ACCEPT / REJECT / DEFER + 實質否決權"]
+        T0 --> TIDB --> AST
+        AST -.->|"直接回查 Tier 0"| T0
+    end
+    PA x--x|"硬流道防火牆：永久禁止流道 A 進入流道 B"| PB

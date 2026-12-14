@@ -1,0 +1,810 @@
+[
+  {
+    "graph_id": "SYS_G01",
+    "tier0_compact": "SYS_G01|M=13|A0=6;A1=2;A2=(2*A0+2*A1)%13;A3=(4*A2+9)%13;A4=(2*A3+4*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G01",
+      "modulus": 13,
+      "base_values": {
+        "A0": 6,
+        "A1": 2
+      },
+      "equations": {
+        "A2": "(2*A0+2*A1)%13",
+        "A3": "(4*A2+9)%13",
+        "A4": "(2*A3+4*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "f94d8e48532e",
+    "ground_truth_values": {
+      "A0": 6,
+      "A1": 2,
+      "A2": 3,
+      "A3": 8,
+      "A4": 11
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G01_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 3
+      },
+      {
+        "qid": "G01_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 8
+      },
+      {
+        "qid": "G01_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 11
+      },
+      {
+        "qid": "G01_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G01_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G02",
+    "tier0_compact": "SYS_G02|M=13|A0=1;A1=5;A2=(5*A0+1*A1)%13;A3=(2*A2+8)%13;A4=(5*A3+2*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G02",
+      "modulus": 13,
+      "base_values": {
+        "A0": 1,
+        "A1": 5
+      },
+      "equations": {
+        "A2": "(5*A0+1*A1)%13",
+        "A3": "(2*A2+8)%13",
+        "A4": "(5*A3+2*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "39522048f62a",
+    "ground_truth_values": {
+      "A0": 1,
+      "A1": 5,
+      "A2": 10,
+      "A3": 2,
+      "A4": 7
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G02_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 10
+      },
+      {
+        "qid": "G02_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 2
+      },
+      {
+        "qid": "G02_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 7
+      },
+      {
+        "qid": "G02_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G02_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G03",
+    "tier0_compact": "SYS_G03|M=13|A0=5;A1=7;A2=(2*A0+1*A1)%13;A3=(2*A2+5)%13;A4=(2*A3+1*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G03",
+      "modulus": 13,
+      "base_values": {
+        "A0": 5,
+        "A1": 7
+      },
+      "equations": {
+        "A2": "(2*A0+1*A1)%13",
+        "A3": "(2*A2+5)%13",
+        "A4": "(2*A3+1*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "a26633b4eab8",
+    "ground_truth_values": {
+      "A0": 5,
+      "A1": 7,
+      "A2": 4,
+      "A3": 0,
+      "A4": 7
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G03_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 4
+      },
+      {
+        "qid": "G03_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 0
+      },
+      {
+        "qid": "G03_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 7
+      },
+      {
+        "qid": "G03_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G03_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G04",
+    "tier0_compact": "SYS_G04|M=13|A0=11;A1=3;A2=(1*A0+5*A1)%13;A3=(5*A2+2)%13;A4=(2*A3+1*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G04",
+      "modulus": 13,
+      "base_values": {
+        "A0": 11,
+        "A1": 3
+      },
+      "equations": {
+        "A2": "(1*A0+5*A1)%13",
+        "A3": "(5*A2+2)%13",
+        "A4": "(2*A3+1*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "f8b6a1804ea8",
+    "ground_truth_values": {
+      "A0": 11,
+      "A1": 3,
+      "A2": 0,
+      "A3": 2,
+      "A4": 7
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G04_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 0
+      },
+      {
+        "qid": "G04_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 2
+      },
+      {
+        "qid": "G04_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 7
+      },
+      {
+        "qid": "G04_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G04_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G05",
+    "tier0_compact": "SYS_G05|M=13|A0=6;A1=11;A2=(2*A0+4*A1)%13;A3=(2*A2+9)%13;A4=(1*A3+3*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G05",
+      "modulus": 13,
+      "base_values": {
+        "A0": 6,
+        "A1": 11
+      },
+      "equations": {
+        "A2": "(2*A0+4*A1)%13",
+        "A3": "(2*A2+9)%13",
+        "A4": "(1*A3+3*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "a3d56772e859",
+    "ground_truth_values": {
+      "A0": 6,
+      "A1": 11,
+      "A2": 4,
+      "A3": 4,
+      "A4": 11
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G05_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 4
+      },
+      {
+        "qid": "G05_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 4
+      },
+      {
+        "qid": "G05_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 11
+      },
+      {
+        "qid": "G05_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G05_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G06",
+    "tier0_compact": "SYS_G06|M=13|A0=6;A1=9;A2=(2*A0+2*A1)%13;A3=(3*A2+6)%13;A4=(5*A3+2*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G06",
+      "modulus": 13,
+      "base_values": {
+        "A0": 6,
+        "A1": 9
+      },
+      "equations": {
+        "A2": "(2*A0+2*A1)%13",
+        "A3": "(3*A2+6)%13",
+        "A4": "(5*A3+2*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "9dee9e091b43",
+    "ground_truth_values": {
+      "A0": 6,
+      "A1": 9,
+      "A2": 4,
+      "A3": 5,
+      "A4": 4
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G06_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 4
+      },
+      {
+        "qid": "G06_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 5
+      },
+      {
+        "qid": "G06_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 4
+      },
+      {
+        "qid": "G06_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G06_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G07",
+    "tier0_compact": "SYS_G07|M=13|A0=4;A1=10;A2=(1*A0+4*A1)%13;A3=(5*A2+7)%13;A4=(1*A3+1*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G07",
+      "modulus": 13,
+      "base_values": {
+        "A0": 4,
+        "A1": 10
+      },
+      "equations": {
+        "A2": "(1*A0+4*A1)%13",
+        "A3": "(5*A2+7)%13",
+        "A4": "(1*A3+1*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "9d2f9c85c568",
+    "ground_truth_values": {
+      "A0": 4,
+      "A1": 10,
+      "A2": 5,
+      "A3": 6,
+      "A4": 3
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G07_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 5
+      },
+      {
+        "qid": "G07_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 6
+      },
+      {
+        "qid": "G07_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 3
+      },
+      {
+        "qid": "G07_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G07_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  },
+  {
+    "graph_id": "SYS_G08",
+    "tier0_compact": "SYS_G08|M=13|A0=6;A1=1;A2=(3*A0+5*A1)%13;A3=(1*A2+4)%13;A4=(4*A3+5*A1)%13",
+    "canonical_spec": {
+      "system_id": "SYS_G08",
+      "modulus": 13,
+      "base_values": {
+        "A0": 6,
+        "A1": 1
+      },
+      "equations": {
+        "A2": "(3*A0+5*A1)%13",
+        "A3": "(1*A2+4)%13",
+        "A4": "(4*A3+5*A1)%13"
+      },
+      "required_edges": [
+        [
+          "A0",
+          "A2"
+        ],
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A2",
+          "A3"
+        ],
+        [
+          "A3",
+          "A4"
+        ],
+        [
+          "A1",
+          "A4"
+        ]
+      ]
+    },
+    "spec_checksum12": "ae808e84444f",
+    "ground_truth_values": {
+      "A0": 6,
+      "A1": 1,
+      "A2": 10,
+      "A3": 1,
+      "A4": 9
+    },
+    "required_edges": [
+      [
+        "A0",
+        "A2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "A2",
+        "A3"
+      ],
+      [
+        "A3",
+        "A4"
+      ],
+      [
+        "A1",
+        "A4"
+      ]
+    ],
+    "heldout_queries": [
+      {
+        "qid": "G08_Q1",
+        "question": "Compute integer value of A2 (0..12).",
+        "answer_type": "int",
+        "answer": 10
+      },
+      {
+        "qid": "G08_Q2",
+        "question": "Compute integer value of A3 (0..12).",
+        "answer_type": "int",
+        "answer": 1
+      },
+      {
+        "qid": "G08_Q3",
+        "question": "Compute integer value of A4 (0..12).",
+        "answer_type": "int",
+        "answer": 9
+      },
+      {
+        "qid": "G08_Q4",
+        "question": "Does A4 directly depend on A0 (without going through A2->A3)? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "NO"
+      },
+      {
+        "qid": "G08_Q5",
+        "question": "Does A4 directly depend on A1? Answer YES or NO.",
+        "answer_type": "yesno",
+        "answer": "YES"
+      }
+    ]
+  }
+]

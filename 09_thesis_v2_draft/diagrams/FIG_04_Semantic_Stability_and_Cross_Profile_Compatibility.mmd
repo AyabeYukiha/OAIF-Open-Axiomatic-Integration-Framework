@@ -1,0 +1,13 @@
+%% FIG_04: Semantic Stability, Front/Back-End Isolation & Four-Stage Cross-Carrier Reconstruction (Ch. 7-8, Pipeline A Human-Side Diagram)
+flowchart LR
+    subgraph CH7["Ch. 7 作為文明安全條件的語義穩定性"]
+        RISK["語義漂移 (I-04-026) ↔ 語義劫持"] --> EVOL["約束式演化<br/>邊界先於內容 / 可追溯性 (I-04-035) / 跨時檢核"]
+        EVOL --> PRI["穩定性優先於局部效能"]
+        DP8["[假說] DP-8 來源多樣性防表徵秩塌縮 (待 App. K)"]
+    end
+    subgraph CH8["Ch. 8 跨輪廓型態與跨世代相容性"]
+        FE["前端非語義採集載體 (v2.1)"] -->|"流道 B 單向移交"| CORE["v3.0 語義核心<br/>輪廓型態感知公理映射"]
+        CORE -->|"單向轉譯"| BE["後端唯讀語用轉譯載體"]
+        BE x--x|"禁止語義反向流動"| FE
+        S1["Step 1 術語鎖"] --> S2["Step 2 正規化概念庫存清單"] --> S3["Step 3 論文哲學正文"] --> S4["Step 4 演算法與審計規格 (純文本)"]
+    end

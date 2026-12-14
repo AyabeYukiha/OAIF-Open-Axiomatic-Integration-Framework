@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Open Axiomatic Integration Framework (OAIF): Dual-Pillar Governance, Non-Semantic Boundaries, and Consumer-Hardware Empirical Reproducibility Package"
+message: "If you use the OAIF framework, canonical terminology locks, deterministic S-Layer gate engine, or empirical benchmarks, please cite this work."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "Yi-Wei \"Charlotte\""
+    alias: "李翊維"
+version: "2.0.0-empirical-milestone"
+date-released: "2026-12-14"
+license: "Apache-2.0"
+keywords:
+  - "AI alignment"
+  - "Open Axiomatic Integration Framework"
+  - "OAIF"
+  - "non-semantic boundary"
+  - "Interpretative Information Entropy"
+  - "Zero-Premise Ethics Architecture"
+  - "deterministic boundary gate"
+  - "reproducibility"
+# Replace placeholders upon public GitHub release tag & Zenodo DOI minting:
+# repository-code: "https://github.com/<USERNAME>/OAIF"
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.PENDING"
+#     description: "Zenodo permanent archive for frozen release tag v2.1-preprint"
+#   - type: other
+#     value: "arXiv:PENDING"
+#     description: "arXiv preprint companion paper"

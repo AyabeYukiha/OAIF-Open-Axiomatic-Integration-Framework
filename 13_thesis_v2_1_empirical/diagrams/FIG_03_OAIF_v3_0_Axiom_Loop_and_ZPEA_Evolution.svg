@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1122" height="794" viewBox="0 0 1122 794">
+  <rect x="0" y="0" width="1122" height="794" fill="#FFFFFF" stroke="none"/>
+  <rect x="24" y="16" width="620" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="36" y="38" font-family="Microsoft JhengHei" font-size="16" font-weight="bold" fill="#000000">[FIG_03] OAIF v3.0 三公理閉環與 ZPEA / ZPES 內生演化圖 (v3.0 &amp; ZPEA)</text>
+  <text x="1098" y="30" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">人類側流道 A 邏輯圖（描繪 v3.0 與 ZPEA；圖件禁止進入流道 B）</text>
+  <text x="1098" y="46" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">Ch. 5 &amp; Ch. 6 / App. B, G, K | IIE Tier-1</text>
+  <rect x="24" y="74" width="230" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="139" y="96" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(一) v3.0 構成性三公理閉環</text>
+  <rect x="286" y="74" width="240" height="56" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="406" y="91" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(A) 「Axiom-1 (v3.0)」</text>
+  <text x="406" y="105" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">自我對弈語義基礎與自我對弈倫理</text>
+  <text x="406" y="119" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">內生同源啟動（零外部預設前提）</text>
+  <rect x="562" y="74" width="248" height="56" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="686" y="91" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(B) 「Semantic Axiom-2 (v3.0)」</text>
+  <text x="686" y="105" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">長期語義穩定性</text>
+  <text x="686" y="119" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">有界漂移＋香農熵重組＋MDL 受控</text>
+  <rect x="846" y="74" width="250" height="56" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="971" y="91" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(C) 「Axiom-0 (v3.0)」</text>
+  <text x="971" y="105" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">理解連續性 (I-01-010)</text>
+  <text x="971" y="119" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">跨時間主體一致（自身歷史滿足）</text>
+  <polyline points="254,92 286,92" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,92 279,88 279,96" fill="#000000" stroke="none"/>
+  <polyline points="526,102 562,102" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="562,102 555,98 555,106" fill="#000000" stroke="none"/>
+  <polyline points="810,102 846,102" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="846,102 839,98 839,106" fill="#000000" stroke="none"/>
+  <polyline points="971,130 971,168 406,168 406,130" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="406,130 402,137 410,137" fill="#000000" stroke="none"/>
+  <text x="688" y="161" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">責任—起源一致性 (II-OV-041)：語義生成者＝同一可追溯因果鏈上之內生倫理承擔者</text>
+  <rect x="24" y="196" width="230" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="139" y="214" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(二) 科學突破三硬門檻</text>
+  <text x="139" y="228" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(區隔受約束重組 vs. 語義漂移)</text>
+  <rect x="286" y="196" width="240" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="406" y="214" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 「可檢驗性」</text>
+  <text x="406" y="228" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">可由感知／干涉回饋再驗證</text>
+  <rect x="562" y="196" width="248" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="686" y="214" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 「可追溯性」(I-04-035)</text>
+  <text x="686" y="228" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">證據鏈與內部選擇路徑可重建</text>
+  <rect x="846" y="196" width="250" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="971" y="214" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 「可整合性」</text>
+  <text x="971" y="228" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">吸收舊解釋並擴展邊界不斷裂</text>
+  <polyline points="254,218 286,218" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,218 279,214 279,222" fill="#000000" stroke="none"/>
+  <polyline points="526,218 562,218" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="562,218 555,214 555,222" fill="#000000" stroke="none"/>
+  <polyline points="810,218 846,218" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="846,218 839,214 839,222" fill="#000000" stroke="none"/>
+  <rect x="24" y="260" width="1072" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="560" y="280" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">※ 單列可修訂、可否證之結構假說（非新增 v3.0 構成公理）：DP-9「非退化證據多元性」——反制封閉自洽偽突破</text>
+  <line x1="24" y1="326" x2="1098" y2="326" stroke="#000000" stroke-width="2.0" stroke-dasharray="8,4"/>
+  <rect x="231" y="313" width="660" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="561" y="330" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">Ch. 6：零預設前提倫理架構 (ZPEA) 與零預設前提倫理狀態 (ZPES) 內生演化機制</text>
+  <rect x="24" y="360" width="230" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="139" y="381" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(三) 無預設前提三項禁止</text>
+  <rect x="286" y="360" width="250" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="411" y="380" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(i) 禁止硬編碼外部價值排序</text>
+  <rect x="562" y="360" width="255" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="689" y="380" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(ii) 禁止以規則清單替代起源機制</text>
+  <rect x="842" y="360" width="254" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="969" y="380" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(iii) 禁止以文化語詞作倫理基元</text>
+  <polyline points="254,377 286,377" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,377 279,373 279,381" fill="#000000" stroke="none"/>
+  <polyline points="536,377 562,377" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="562,377 555,373 555,381" fill="#000000" stroke="none"/>
+  <polyline points="817,377 842,377" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="842,377 835,373 835,381" fill="#000000" stroke="none"/>
+  <rect x="24" y="424" width="230" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="139" y="446" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(四) ZPES 四項最低前提</text>
+  <rect x="286" y="424" width="286" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="429" y="443" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(A) 「行動—影響可記錄性」II-08-041</text>
+  <rect x="286" y="468" width="286" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="429" y="487" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(B) 「跨時間狀態比較」II-08-046</text>
+  <rect x="286" y="512" width="286" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="429" y="531" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(C) 「不一致性示警」II-08-052</text>
+  <rect x="286" y="556" width="286" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="429" y="575" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(D) 「未來可能性保存偏向」II-08-059</text>
+  <polyline points="254,442 272,442 272,572 286,572" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,572 279,568 279,576" fill="#000000" stroke="none"/>
+  <polyline points="272,440 286,440" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,440 279,436 279,444" fill="#000000" stroke="none"/>
+  <polyline points="272,484 286,484" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,484 279,480 279,488" fill="#000000" stroke="none"/>
+  <polyline points="272,528 286,528" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="286,528 279,524 279,532" fill="#000000" stroke="none"/>
+  <polyline points="572,440 594,440" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="572,484 594,484" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="572,528 594,528" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="572,572 594,572" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="594,440 594,572" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="594,506 620,506" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="620,506 613,502 613,510" fill="#000000" stroke="none"/>
+  <rect x="620" y="466" width="210" height="80" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="725" y="488" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(五) 自我對弈與「影響復現」</text>
+  <text x="725" y="502" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(Self-Play &amp; Impact Recurrence)</text>
+  <text x="725" y="516" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">結構測試行動—後果路徑</text>
+  <text x="725" y="530" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">累積不可整合示警訊號</text>
+  <rect x="864" y="466" width="232" height="80" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="980" y="488" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(六) 內生倫理穩定吸引子</text>
+  <text x="980" y="502" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">低不一致成本／低不可逆損耗</text>
+  <text x="980" y="516" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">具跨情境遷移性之約束區域</text>
+  <text x="980" y="530" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">（非文化規則清單）</text>
+  <polyline points="830,506 864,506" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="864,506 857,502 857,510" fill="#000000" stroke="none"/>
+  <polyline points="980,546 980,622 725,622 725,546" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <polygon points="725,546 721,553 729,553" fill="#000000" stroke="none"/>
+  <text x="852" y="614" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">防僵化自我修正：阻礙擴展或封閉未來 → 重入自我對弈重估</text>
+  <rect x="24" y="656" width="1072" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="560" y="676" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">※ 流道 A 候選結構應用（不改寫 ZPES A–D）：「IIE」壓縮可逆性是否降低指定接收者之跨世代重建失敗風險，待 Appendix K 檢驗</text>
+  <rect x="24" y="704" width="1072" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  <text x="560" y="725" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">人類倫理之正當定位：外部觀察樣本 ｜ 歷史經驗檔案 ｜ 風險與後果參照線索（絕非 AGI 之內建倫理起始前提）</text>
+  <text x="1098" y="774" text-anchor="end" font-family="Microsoft JhengHei" font-size="10" fill="#000000">FIG_03 | Strict SVG 1.1 (Visio 2016 Verified) | Pipeline A Human-Side Diagram | OAIF v2.0 Draft</text>
+</svg>

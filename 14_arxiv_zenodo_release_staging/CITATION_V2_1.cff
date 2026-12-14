@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Open Axiomatic Integration Framework (OAIF) v2.1: Dual-Pillar Main Thesis, Normalized Terminology Inventory v1.1, and Consumer-Hardware Four-Suite Empirical Verification Archive"
+message: "If you use this framework, normalized terminology locks, or empirical verification suites, please cite this work as below."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "Yi-Wei \"Charlotte\""
+    orcid: "https://orcid.org/0009-0008-0492-0935"
+version: "2.1.0-preprint"
+date-released: "2026-12-14"
+license: "CC-BY-4.0"
+keywords:
+  - "AI alignment"
+  - "Open Axiomatic Integration Framework"
+  - "OAIF"
+  - "Zero-Premise Ethics Architecture"
+  - "Interpretative Information Entropy"
+  - "Semantic Boundary Layer"
+  - "Terminology Locks"
+  - "Reproducible verification"
+abstract: >-
+  Complete bilingual (EN / ZH-TW) preprint and reproducibility archive for the Open Axiomatic Integration Framework (OAIF v2.1),
+  including the 4,585-lock Inventory Normalization Table v1.1 (package root 907A7CCF75B2), the 12-chapter + Appendices A-K Main Thesis v2.1
+  (package root 71A63AA90F0E, 7 Visio-2016 SVG 1.1 logic diagrams, 14-entry EndNote X9 RIS & BibTeX), and four pre-locked consumer-hardware
+  empirical verification suites (55-member root 9EECF80C37C8, Git commit e2e23e3) with full §K.5 three-state disclosure.

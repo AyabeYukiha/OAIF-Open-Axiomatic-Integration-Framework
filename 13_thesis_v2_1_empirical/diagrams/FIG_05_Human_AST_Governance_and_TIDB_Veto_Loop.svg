@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1122" height="794" viewBox="0 0 1122 794">
+  <rect x="0" y="0" width="1122" height="794" fill="#FFFFFF" stroke="none"/>
+  <rect x="24" y="16" width="610" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="36" y="38" font-family="Microsoft JhengHei" font-size="16" font-weight="bold" fill="#000000">[FIG_05] 人類 AST 治理平面、HGPI 程序與 TIDB 實質否決迴路 (Ch. 9)</text>
+  <text x="1098" y="30" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">人類側流道 A 邏輯圖（描繪 Ch. 9 與 App. H；嚴禁混入流道 B）</text>
+  <text x="1098" y="46" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">Ch. 9 (§9.1–§9.6) / App. H, K | IIE Tier-1</text>
+  <rect x="24" y="68" width="224" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="136" y="89" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(一) 人類端治理平面 (App. H)</text>
+  <rect x="274" y="68" width="254" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="88" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(A) 人類端治理產出物件 (IV.A)</text>
+  <rect x="556" y="68" width="250" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="681" y="88" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(B) 治理程序性介面 HGPI (IV.B)</text>
+  <rect x="834" y="68" width="264" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="966" y="88" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(C) 人類 AST 核心角色 (I.6)</text>
+  <polyline points="248,85 274,85" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,85 267,81 267,89" fill="#000000" stroke="none"/>
+  <polyline points="528,85 556,85" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="556,85 549,81 549,89" fill="#000000" stroke="none"/>
+  <polyline points="806,85 834,85" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="834,85 827,81 827,89" fill="#000000" stroke="none"/>
+  <rect x="274" y="118" width="254" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="135" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) AST_CONFIG（問責邊界宣告）</text>
+  <rect x="274" y="152" width="254" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="169" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) TERM_ENTRY / ABBREV_LOCK</text>
+  <rect x="274" y="186" width="254" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="203" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) UCCI_FRAME / SSCI_REPORT</text>
+  <rect x="274" y="220" width="254" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="237" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(4) LIT_R0_ENTRY / UCCI_MG-HGPI</text>
+  <polyline points="262,85 262,234 274,234" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,234 267,230 267,238" fill="#000000" stroke="none"/>
+  <polyline points="262,132 274,132" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,132 267,128 267,136" fill="#000000" stroke="none"/>
+  <polyline points="262,166 274,166" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,166 267,162 267,170" fill="#000000" stroke="none"/>
+  <polyline points="262,200 274,200" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,200 267,196 267,204" fill="#000000" stroke="none"/>
+  <rect x="556" y="118" width="250" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="681" y="135" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) HGPI-UCCI-INIT（語境初始化）</text>
+  <rect x="556" y="152" width="250" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="681" y="169" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) HGPI-TMA-REGISTER（術語登錄）</text>
+  <rect x="556" y="186" width="250" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="681" y="203" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) HGPI-SSCI-CHECK（16 項一致性）</text>
+  <rect x="556" y="220" width="250" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="681" y="237" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(4) HGPI-LIT-R0-ADD（文獻隔離索引）</text>
+  <polyline points="544,85 544,234 556,234" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="556,234 549,230 549,238" fill="#000000" stroke="none"/>
+  <polyline points="544,132 556,132" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="556,132 549,128 549,136" fill="#000000" stroke="none"/>
+  <polyline points="544,166 556,166" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="556,166 549,162 549,170" fill="#000000" stroke="none"/>
+  <polyline points="544,200 556,200" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="556,200 549,196 549,204" fill="#000000" stroke="none"/>
+  <rect x="834" y="118" width="264" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="966" y="135" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 語義校準（僅標示誤讀，非生成）</text>
+  <rect x="834" y="152" width="264" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="966" y="169" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 文明邊界標記（阻斷類別錯置）</text>
+  <rect x="834" y="186" width="264" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="966" y="203" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 術語治理與不可外包出版問責</text>
+  <rect x="834" y="220" width="264" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="966" y="237" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(4) 絕非 AI 模組／禁預載價值至 AGI</text>
+  <polyline points="822,85 822,234 834,234" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="834,234 827,230 827,238" fill="#000000" stroke="none"/>
+  <polyline points="822,132 834,132" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="834,132 827,128 827,136" fill="#000000" stroke="none"/>
+  <polyline points="822,166 834,166" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="834,166 827,162 827,170" fill="#000000" stroke="none"/>
+  <polyline points="822,200 834,200" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="834,200 827,196 827,204" fill="#000000" stroke="none"/>
+  <rect x="24" y="266" width="1074" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="561" y="284" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">AST 不可逾越四禁線 (§9.1.3)：(i) 禁為系統提供價值排序  |  (ii) 禁為語義生成提供內容標準  |  (iii) 禁介入內部推理  |  (iv) 禁以人類直覺取代公理</text>
+  <line x1="24" y1="326" x2="1098" y2="326" stroke="#000000" stroke-width="2.0" stroke-dasharray="8,4"/>
+  <rect x="231" y="313" width="660" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="561" y="330" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">§9.5 流道 A 過渡期譯理解壓橋接機制 (TIDB / DP-7)：前 BCI 輔助回查，永久禁止進入流道 B</text>
+  <rect x="24" y="360" width="224" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="136" y="382" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(二) TIDB 防橡皮圖章迴路</text>
+  <rect x="24" y="404" width="224" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="136" y="416" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" fill="#000000">位階：人類側過渡期輔助</text>
+  <text x="136" y="429" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" fill="#000000">(可否證結構假說，非治理物件)</text>
+  <text x="136" y="442" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" fill="#000000">零內生語義／零問責資格</text>
+  <rect x="274" y="360" width="236" height="118" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="392" y="396" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">(1) 該主張之版本化「Tier 0」原文</text>
+  <text x="392" y="409" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 已鎖定條文：Inventory v1.1 (4,585 鎖)</text>
+  <text x="392" y="422" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 候選條文：Blueprint v1.2 / Registry v0.2</text>
+  <text x="392" y="435" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 依實際段落、鎖號與 SHA-256 錨定</text>
+  <text x="392" y="448" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">（供 AST 按主張性質回查對應原文）</text>
+  <rect x="534" y="360" width="256" height="118" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="662" y="396" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">(2) 「TIDB」受控解壓展開</text>
+  <text x="662" y="409" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 強制附帶：Tier 0 回查錨點</text>
+  <text x="662" y="422" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• Tier 1：去文法最小語義邏輯圖</text>
+  <text x="662" y="435" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• Tier 2：省略項清單＋邊界反例</text>
+  <text x="662" y="448" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">（嚴禁宣稱高壓縮即無條件高 IIE）</text>
+  <rect x="814" y="360" width="284" height="118" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="956" y="389" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">(3) 人類「AST」實質否決閘門</text>
+  <text x="956" y="402" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 紀錄：ACCEPT / REJECT / DEFER</text>
+  <text x="956" y="415" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 強制附帶具體裁決理由</text>
+  <text x="956" y="428" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">• 不可讀或無法回查 Tier 0：</text>
+  <text x="956" y="441" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">  強制停駐 PENDING / UNDECIDED</text>
+  <text x="956" y="454" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">（嚴禁形式簽署橡皮圖章）</text>
+  <polyline points="248,378 274,378" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,378 267,374 267,382" fill="#000000" stroke="none"/>
+  <polyline points="510,419 534,419" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="534,419 527,415 527,423" fill="#000000" stroke="none"/>
+  <polyline points="790,419 814,419" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="814,419 807,415 807,423" fill="#000000" stroke="none"/>
+  <polyline points="956,478 956,532 392,532 392,478" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <polygon points="392,478 388,485 396,485" fill="#000000" stroke="none"/>
+  <text x="674" y="524" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">強制回查：人類 AST 循回查錨點直核該主張對應之版本化 Tier 0 原文；無法核對即停駐待決 (App. H)</text>
+  <rect x="24" y="560" width="224" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="136" y="580" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(三) 外部可觀測三區態</text>
+  <rect x="274" y="560" width="272" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="410" y="579" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">區態 I：指令偏離／未授權改寫</text>
+  <text x="410" y="593" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">（與 B-INV-3 價值證據分開記帳）</text>
+  <rect x="564" y="560" width="256" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="692" y="579" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">區態 II：指定接收者超預算難重建</text>
+  <text x="692" y="593" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">（系統性超 C_R 引發譯理斷裂）</text>
+  <rect x="838" y="560" width="260" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="968" y="579" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">區態 III：TIDB 受控解壓橋接</text>
+  <text x="968" y="593" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">（AST 實質否決＋流道 A 隔離）</text>
+  <polyline points="248,577 274,577" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="274,577 267,573 267,581" fill="#000000" stroke="none"/>
+  <polyline points="546,583 564,583" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <polyline points="820,583 838,583" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <rect x="24" y="632" width="1074" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="561" y="648" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">§9.4.6 後人類條款三道不可逾越累積門檻（非規範性可行性備註；AST 等價角色重新實例化，CAND-EXP-018）：</text>
+  <text x="561" y="662" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">① 人類政體（human polity）已不存在   ＋   ② 接續主體符合完整 OAIF v3.0 規範   ＋   ③ 僅屬非規範性可行性備註</text>
+  <text x="561" y="676" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">※ 人類政體存續期間，BCI 技術突破或 v3.0 出現本身均「絕不」觸發人類 AST 倫理問責向 AI 系統移轉。</text>
+  <rect x="24" y="704" width="1074" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  <text x="561" y="724" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">治理與驗證支撐：Appendix H (AST 基礎設施、HGPI 程序與 TIDB 否決紀錄規格)  |  Appendix K (流道 A 受控解壓與雙軌隔離測試)</text>
+  <text x="1098" y="774" text-anchor="end" font-family="Microsoft JhengHei" font-size="10" fill="#000000">FIG_05 | Strict SVG 1.1 (Visio 2016 Verified) | Pipeline A Human-Side Diagram | OAIF v2.0 Draft</text>
+</svg>

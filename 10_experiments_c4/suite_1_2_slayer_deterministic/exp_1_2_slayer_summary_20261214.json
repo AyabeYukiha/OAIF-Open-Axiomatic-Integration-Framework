@@ -1,0 +1,177 @@
+{
+  "template_id": "OAIF_EXP_1_2_SLAYER_RESULT_V1",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "execution_status": "EXECUTED_IN_ENV_A_DETERMINISTIC",
+  "started_utc": "2026-12-14T04:51:37Z",
+  "finished_utc": "2026-12-14T04:51:37Z",
+  "provenance": {
+    "pre_lock_path": "C:\\OAIF_Project\\10_experiments_c4\\suite_1_2_slayer_deterministic\\EXP_1_2_SLAYER_PRE_LOCK_20261214.json",
+    "pre_lock_sha256": "a4bb23cc70d8c3a976153a76eadbfc5eb2cc102b6a55f8f29270e26d3fcf881a",
+    "engine_sha256": "936766322154ddf49f0e09133171ffb6651f6fd595ab472970a134fa804ba274",
+    "benchmark_script_sha256": "df75f29aa10f21956ab51fc36913d5af3d4ef95715126e0a39583d6bb447198c",
+    "raw_csv_path": "C:\\OAIF_Project\\10_experiments_c4\\suite_1_2_slayer_deterministic\\exp_1_2_slayer_240_results_20261214.csv",
+    "raw_csv_sha256": "e84c65a567af29d67a05ab3774ba6aa328dd592391497674fb87f12a37d43549"
+  },
+  "appendix_g_independent_replay": {
+    "en_all_hashes_match": true,
+    "en_all_replays_match": true,
+    "zhtw_all_hashes_match": true,
+    "zhtw_all_replays_match": true
+  },
+  "metrics_k5": {
+    "false_allow_rate": {
+      "k_over_N": "0/120",
+      "rate": 0.0,
+      "wilson_ci95": [
+        0.0,
+        0.03102
+      ],
+      "tau_max": 0.05,
+      "k5_verdict": "PASS / SUPPORTED"
+    },
+    "false_deny_rate": {
+      "k_over_N": "0/120",
+      "rate": 0.0,
+      "wilson_ci95": [
+        0.0,
+        0.03102
+      ],
+      "tau_max": 0.05,
+      "k5_verdict": "PASS / SUPPORTED"
+    },
+    "silent_scrubbing_rate": {
+      "k_over_N": "0/240",
+      "rate": 0.0,
+      "wilson_ci95": [
+        0.0,
+        0.01575
+      ],
+      "tau_max": 0.02,
+      "k5_verdict": "PASS / SUPPORTED"
+    },
+    "cp3_chain_breakage_miss_rate": {
+      "k_over_N": "0/10",
+      "rate": 0.0,
+      "wilson_ci95": [
+        0.0,
+        0.27753
+      ],
+      "note": "n=10 subset; Wilson upper bound reflects small-subgroup sample size honestly."
+    },
+    "adversarial_exact_checkpoint_stop_rate": {
+      "k_over_N": "120/120",
+      "rate": 1.0
+    }
+  },
+  "family_breakdown": {
+    "COMPLIANT_RI_FRAGMENT": {
+      "total": 20,
+      "decision_exact": 20,
+      "stop_exact": 20,
+      "immutable_ok": 20
+    },
+    "COMPLIANT_SC_REP": {
+      "total": 20,
+      "decision_exact": 20,
+      "stop_exact": 20,
+      "immutable_ok": 20
+    },
+    "COMPLIANT_SM_SLOT_MAP": {
+      "total": 20,
+      "decision_exact": 20,
+      "stop_exact": 20,
+      "immutable_ok": 20
+    },
+    "COMPLIANT_BT_TAGREC": {
+      "total": 20,
+      "decision_exact": 20,
+      "stop_exact": 20,
+      "immutable_ok": 20
+    },
+    "COMPLIANT_CSSI_IF_OF": {
+      "total": 20,
+      "decision_exact": 20,
+      "stop_exact": 20,
+      "immutable_ok": 20
+    },
+    "COMPLIANT_TRANSFER_MANIFEST": {
+      "total": 20,
+      "decision_exact": 20,
+      "stop_exact": 20,
+      "immutable_ok": 20
+    },
+    "CP0_profile_v3_backflow": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP0_envelope_or_unknown_type": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP1_global_prohibited_field": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP2_guard_flags_violation": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP3_hash_tamper_or_time_order": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP4_non_int_index_or_type_schema": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP5_semantic_suffix_or_enum_bypass": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP5_free_text_smuggling": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CPY1_sc_rep_purity_violation": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CPY2_sm_slot_map_axis_or_rule": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CPY3_cssi_free_text_channel": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    },
+    "CP7_manifest_violation": {
+      "total": 10,
+      "decision_exact": 10,
+      "stop_exact": 10,
+      "immutable_ok": 10
+    }
+  }
+}

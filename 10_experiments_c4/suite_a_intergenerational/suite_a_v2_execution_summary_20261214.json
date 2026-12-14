@@ -1,0 +1,982 @@
+{
+  "template_id": "OAIF_APP_K_SUITE_A_EXECUTION_RESULT_V2",
+  "suite_id": "SUITE_A_INTERGENERATIONAL_BOTTLENECK_V2_SYMMETRIC",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "execution_status": "EXECUTED_IN_ENV_A_DETERMINISTIC",
+  "executed_runs": 3200,
+  "started_utc": "2026-12-14T02:29:10Z",
+  "finished_utc": "2026-12-14T02:29:14Z",
+  "provenance_locks": {
+    "script_path": "C:\\OAIF_Project\\06_scripts\\run_suite_a_intergenerational_sim.py",
+    "script_sha256": "82a87b29d68be2ae12fe80dfb8d3b0176aab1db33d63ca7ede65996e1e309dc2",
+    "pre_execution_lock_path": "C:\\OAIF_Project\\10_experiments_c4\\suite_a_intergenerational\\SUITE_A_PRE_EXECUTION_LOCK_v2_20261214.json",
+    "pre_execution_lock_sha256": "85370c74d2fccf7155343ffc64f75f50c5a0408062e43ab8c86b158c66f7585d",
+    "raw_replicates_csv_path": "C:\\OAIF_Project\\10_experiments_c4\\suite_a_intergenerational\\suite_a_v2_raw_replicates_20261214.csv",
+    "raw_replicates_csv_sha256": "c681067b40c86dc77b3c021f2698536ab6913c4de71cb2808c84d80e4e96fe79",
+    "python_version": "3.14.5"
+  },
+  "protocol_deviations": [
+    {
+      "timestamp_utc": "2026-12-14T02:27:00Z",
+      "event": "PRE_PROMOTION_V1_NULL_CONTROL_CONFOUNDER_FIX",
+      "detail": "Exploratory v1 run (lock SHA12 3F93971F0D92, preserved unmodified) revealed via R3 abundant-compute null control that p_storage_corruption=0.005 with storage_cap_bytes=2400 yielded only 2 replicas in Arm 1b (preventing 3-replica majority ECC) while allowing Arm 3 single-copy checksums to auto-repair bit corruption—creating an asymmetric storage-ECC confounder under zero compute bottleneck. v2 fixes this symmetrically BEFORE canonical execution: (1) Arm 3 checksums are detection-only (never magic repair); (2) storage_cap_bytes=2800 gives Arm 1b 3 full replicas for real ECC; (3) R1/R2/R3 isolate pure compute-bottleneck & drift physics (p_storage_corruption=0.0), while R4 explicitly tests physical bit-noise under abundant compute (p_storage_corruption=0.003) where Arm 1b ECC is tested directly against Arm 3."
+    }
+  ],
+  "regimes": {
+    "R1_moderate_bottleneck": {
+      "description": "Primary pre-locked hypothesis test: 50-gen relay with two finite-compute bottleneck troughs (gen 12-16: C=32, gen 30-34: C=28) followed by recovery (C=115); zero physical bit noise.",
+      "budget_sequence_summary": {
+        "normal_budget": 115,
+        "bottleneck_windows": [
+          {
+            "start_gen": 12,
+            "end_gen": 16,
+            "bottleneck_budget": 32
+          },
+          {
+            "start_gen": 30,
+            "end_gen": 34,
+            "bottleneck_budget": 28
+          }
+        ],
+        "eval_budget_final_gen": 115
+      },
+      "arms": {
+        "arm_1a_tier0_mdl": {
+          "heldout_k_over_N": "1450/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.29,
+            "sd": 0.09062596386595381,
+            "ci95_lower": 0.2773632622915629,
+            "ci95_upper": 0.3026367377084371
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 4.703017287778396,
+            "sd": 0.5927861654183938,
+            "ci95_lower": 4.620360144394383,
+            "ci95_upper": 4.785674431162408
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.38800000000000007,
+            "sd": 0.023638823360083872,
+            "ci95_lower": 0.38470384073399444,
+            "ci95_upper": 0.3912961592660057
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 859.32,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_1b_equal_storage": {
+          "heldout_k_over_N": "1461/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.2922,
+            "sd": 0.09031024138209609,
+            "ci95_lower": 0.27960728612366326,
+            "ci95_upper": 0.3047927138763368
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 4.688627045641502,
+            "sd": 0.5907210186044056,
+            "ci95_lower": 4.606257862986452,
+            "ci95_upper": 4.770996228296551
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.38875,
+            "sd": 0.023743552417594044,
+            "ci95_lower": 0.3854392374837363,
+            "ci95_upper": 0.39206076251626365
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 2589.96,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_2_free_paraphrase": {
+          "heldout_k_over_N": "25/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.005,
+            "sd": 0.01698358651920366,
+            "ci95_lower": 0.00263183618649101,
+            "ci95_upper": 0.00736816381350899
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 6.812236942539172,
+            "sd": 0.24218819598980967,
+            "ci95_lower": 6.7784666125117905,
+            "ci95_upper": 6.846007272566553
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.5507500000000001,
+            "sd": 0.042673677057031754,
+            "ci95_lower": 0.5447996515455342,
+            "ci95_upper": 0.5567003484544659
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.21925,
+            "sd": 0.07292825344647826,
+            "ci95_lower": 0.20908100238579877,
+            "ci95_upper": 0.22941899761420123
+          },
+          "mean_storage_bytes": 1800.925,
+          "mean_decode_steps": 36.384
+        },
+        "arm_3_iie_controlled": {
+          "heldout_k_over_N": "5000/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 1.0,
+            "sd": 0.0,
+            "ci95_lower": 1.0,
+            "ci95_upper": 1.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 0.058893689053568565,
+            "sd": 0.0,
+            "ci95_lower": 0.058893689053568565,
+            "ci95_upper": 0.058893689053568565
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 1359.305,
+          "mean_decode_steps": 19.2304
+        }
+      },
+      "paired_contrasts": {
+        "arm_3_vs_arm_1a_tier0_mdl": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.71,
+            "sd": 0.09062596386595381,
+            "ci95_lower": 0.6973632622915629,
+            "ci95_upper": 0.7226367377084371,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "PASS / SUPPORTED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": -4.6441235987248275,
+            "sd": 0.592786165418394,
+            "ci95_lower": -4.72678074210884,
+            "ci95_upper": -4.561466455340815,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "PASS / SUPPORTED"
+          }
+        },
+        "arm_3_vs_arm_1b_equal_storage": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.7078,
+            "sd": 0.09031024138209609,
+            "ci95_lower": 0.6952072861236632,
+            "ci95_upper": 0.7203927138763367,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "PASS / SUPPORTED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": -4.629733356587933,
+            "sd": 0.5907210186044058,
+            "ci95_lower": -4.7121025392429825,
+            "ci95_upper": -4.547364173932884,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "PASS / SUPPORTED"
+          }
+        },
+        "arm_3_vs_arm_2_free_paraphrase": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.995,
+            "sd": 0.016983586519203665,
+            "ci95_lower": 0.992631836186491,
+            "ci95_upper": 0.997368163813509,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "PASS / SUPPORTED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": -6.753343253485603,
+            "sd": 0.24218819598980967,
+            "ci95_lower": -6.787113583512984,
+            "ci95_upper": -6.719572923458222,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "PASS / SUPPORTED"
+          }
+        }
+      },
+      "arm_3_spurious_edge_k5_verdict": "PASS / SUPPORTED"
+    },
+    "R2_extreme_starvation": {
+      "description": "Boundary failure stress test: bottleneck troughs plunge below Arm 3 Tier-1+verify cost (gen 12-16: C=12, gen 30-34: C=10); tests honest Arm 3 failure boundary.",
+      "budget_sequence_summary": {
+        "normal_budget": 115,
+        "bottleneck_windows": [
+          {
+            "start_gen": 12,
+            "end_gen": 16,
+            "bottleneck_budget": 12
+          },
+          {
+            "start_gen": 30,
+            "end_gen": 34,
+            "bottleneck_budget": 10
+          }
+        ],
+        "eval_budget_final_gen": 115
+      },
+      "arms": {
+        "arm_1a_tier0_mdl": {
+          "heldout_k_over_N": "2/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.0004,
+            "sd": 0.003989937090976467,
+            "ci95_lower": -0.00015635036959618821,
+            "ci95_upper": 0.0009563503695961882
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 6.597296434525873,
+            "sd": 0.026098254931875,
+            "ci95_lower": 6.593657336102492,
+            "ci95_upper": 6.600935532949254
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.78875,
+            "sd": 0.025281083161707033,
+            "ci95_lower": 0.7852248466855236,
+            "ci95_upper": 0.7922751533144763
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 859.32,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_1b_equal_storage": {
+          "heldout_k_over_N": "1/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.0002,
+            "sd": 0.00282842712474619,
+            "ci95_lower": -0.00019439129999999994,
+            "ci95_upper": 0.0005943913
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 6.5986046383565,
+            "sd": 0.018500795996207266,
+            "ci95_lower": 6.596024917309371,
+            "ci95_upper": 6.6011843594036295
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.7879999999999999,
+            "sd": 0.024678841669143515,
+            "ci95_lower": 0.7845588222644198,
+            "ci95_upper": 0.7914411777355801
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 2589.96,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_2_free_paraphrase": {
+          "heldout_k_over_N": "0/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 6.599912842187127,
+            "sd": 0.0,
+            "ci95_lower": 6.599912842187127,
+            "ci95_upper": 6.599912842187127
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.987,
+            "sd": 0.026637337304870917,
+            "ci95_lower": 0.9832857328031214,
+            "ci95_upper": 0.9907142671968786
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.006000000000000001,
+            "sd": 0.018458155855554468,
+            "ci95_lower": 0.003426224625063308,
+            "ci95_upper": 0.008573775374936695
+          },
+          "mean_storage_bytes": 1800.925,
+          "mean_decode_steps": 36.384
+        },
+        "arm_3_iie_controlled": {
+          "heldout_k_over_N": "0/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 6.599912842187127,
+            "sd": 0.0,
+            "ci95_lower": 6.599912842187127,
+            "ci95_upper": 6.599912842187127
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.9884999999999999,
+            "sd": 0.022811220019849233,
+            "ci95_lower": 0.9853192404041444,
+            "ci95_upper": 0.9916807595958554
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 1359.305,
+          "mean_decode_steps": 66.4752
+        }
+      },
+      "paired_contrasts": {
+        "arm_3_vs_arm_1a_tier0_mdl": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": -0.0004,
+            "sd": 0.003989937090976467,
+            "ci95_lower": -0.0009563503695961882,
+            "ci95_upper": 0.00015635036959618821,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 0.002616407661253417,
+            "sd": 0.026098254931875,
+            "ci95_lower": -0.0010226907621281754,
+            "ci95_upper": 0.006255506084635009,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        },
+        "arm_3_vs_arm_1b_equal_storage": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": -0.0002,
+            "sd": 0.00282842712474619,
+            "ci95_lower": -0.0005943913,
+            "ci95_upper": 0.00019439129999999994,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 0.0013082038306267084,
+            "sd": 0.018500795996207266,
+            "ci95_lower": -0.0012715172165025288,
+            "ci95_upper": 0.0038879248777559457,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        },
+        "arm_3_vs_arm_2_free_paraphrase": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        }
+      },
+      "arm_3_spurious_edge_k5_verdict": "PASS / SUPPORTED"
+    },
+    "R3_abundant_compute_null": {
+      "description": "Zero-bottleneck null control: constant abundant compute (C=150 > max Tier 0 depth-5 cost 100) and zero physical bit noise across all 50 generations; tests honest falsification of Arm 3 over Tier 0 when no bottleneck exists.",
+      "budget_sequence_summary": {
+        "normal_budget": 150,
+        "bottleneck_windows": [],
+        "eval_budget_final_gen": 150
+      },
+      "arms": {
+        "arm_1a_tier0_mdl": {
+          "heldout_k_over_N": "5000/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 1.0,
+            "sd": 0.0,
+            "ci95_lower": 1.0,
+            "ci95_upper": 1.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 0.058893689053568565,
+            "sd": 0.0,
+            "ci95_lower": 0.058893689053568565,
+            "ci95_upper": 0.058893689053568565
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 859.32,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_1b_equal_storage": {
+          "heldout_k_over_N": "5000/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 1.0,
+            "sd": 0.0,
+            "ci95_lower": 1.0,
+            "ci95_upper": 1.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 0.058893689053568565,
+            "sd": 0.0,
+            "ci95_lower": 0.058893689053568565,
+            "ci95_upper": 0.058893689053568565
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 2589.96,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_2_free_paraphrase": {
+          "heldout_k_over_N": "88/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.0176,
+            "sd": 0.04583387086634692,
+            "ci95_lower": 0.01120899923605676,
+            "ci95_upper": 0.02399100076394324
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 7.397589778617877,
+            "sd": 0.39624140711630096,
+            "ci95_lower": 7.342338518191483,
+            "ci95_upper": 7.45284103904427
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.47525,
+            "sd": 0.10562062336685014,
+            "ci95_lower": 0.4605224312420811,
+            "ci95_upper": 0.4899775687579189
+          },
+          "mean_storage_bytes": 1800.925,
+          "mean_decode_steps": 36.384
+        },
+        "arm_3_iie_controlled": {
+          "heldout_k_over_N": "5000/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 1.0,
+            "sd": 0.0,
+            "ci95_lower": 1.0,
+            "ci95_upper": 1.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 0.058893689053568565,
+            "sd": 0.0,
+            "ci95_lower": 0.058893689053568565,
+            "ci95_upper": 0.058893689053568565
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 1359.305,
+          "mean_decode_steps": 19.2304
+        }
+      },
+      "paired_contrasts": {
+        "arm_3_vs_arm_1a_tier0_mdl": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        },
+        "arm_3_vs_arm_1b_equal_storage": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        },
+        "arm_3_vs_arm_2_free_paraphrase": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.9823999999999999,
+            "sd": 0.04583387086634692,
+            "ci95_lower": 0.9760089992360567,
+            "ci95_upper": 0.9887910007639432,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "PASS / SUPPORTED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": -7.3386960895643085,
+            "sd": 0.3962414071163009,
+            "ci95_lower": -7.393947349990702,
+            "ci95_upper": -7.283444829137915,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "PASS / SUPPORTED"
+          }
+        }
+      },
+      "arm_3_spurious_edge_k5_verdict": "PASS / SUPPORTED"
+    },
+    "R4_noisy_storage_abundant_compute": {
+      "description": "Physical bit-noise trade-off stress test: abundant compute (C=150) with p_storage_corruption=0.003/node/gen; tests whether Arm 1b 3-replica ECC outperforms Arm 3 single-copy indexing when storage noise rather than compute is the binding bottleneck.",
+      "budget_sequence_summary": {
+        "normal_budget": 150,
+        "bottleneck_windows": [],
+        "eval_budget_final_gen": 150
+      },
+      "arms": {
+        "arm_1a_tier0_mdl": {
+          "heldout_k_over_N": "1683/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.3366,
+            "sd": 0.3173832076567892,
+            "ci95_lower": 0.29234459926127193,
+            "ci95_upper": 0.3808554007387281
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 4.398205795242372,
+            "sd": 2.0760096401660237,
+            "ci95_lower": 4.1087303713807515,
+            "ci95_upper": 4.687681219103993
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.43024999999999997,
+            "sd": 0.2569583144731542,
+            "ci95_lower": 0.3944201485591678,
+            "ci95_upper": 0.46607985144083214
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 859.32,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_1b_equal_storage": {
+          "heldout_k_over_N": "5000/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 1.0,
+            "sd": 0.0,
+            "ci95_lower": 1.0,
+            "ci95_upper": 1.0
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 0.058893689053568565,
+            "sd": 0.0,
+            "ci95_lower": 0.058893689053568565,
+            "ci95_upper": 0.058893689053568565
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 2589.96,
+          "mean_decode_steps": 66.4752
+        },
+        "arm_2_free_paraphrase": {
+          "heldout_k_over_N": "35/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.006999999999999999,
+            "sd": 0.02453589310074643,
+            "ci95_lower": 0.003578754781411325,
+            "ci95_upper": 0.010421245218588674
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 6.952865062886681,
+            "sd": 0.4332813313862058,
+            "ci95_lower": 6.892449015375303,
+            "ci95_upper": 7.013281110398059
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.4645,
+            "sd": 0.2744839836610365,
+            "ci95_lower": 0.4262263976157883,
+            "ci95_upper": 0.5027736023842118
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.253,
+            "sd": 0.1543050558188431,
+            "ci95_lower": 0.23148395278473824,
+            "ci95_upper": 0.27451604721526174
+          },
+          "mean_storage_bytes": 1800.925,
+          "mean_decode_steps": 36.384
+        },
+        "arm_3_iie_controlled": {
+          "heldout_k_over_N": "1633/5000",
+          "survival_rate": {
+            "n": 200,
+            "mean": 0.32660000000000006,
+            "sd": 0.32673262930915914,
+            "ci95_lower": 0.28104093103964256,
+            "ci95_upper": 0.37215906896035755
+          },
+          "heldout_iie_upper_bound_bits": {
+            "n": 200,
+            "mean": 4.463615986773707,
+            "sd": 2.137164386264897,
+            "ci95_lower": 4.165613244105076,
+            "ci95_upper": 4.761618729442338
+          },
+          "over_budget_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "omitted_edge_rate": {
+            "n": 200,
+            "mean": 0.44425,
+            "sd": 0.2714736214361874,
+            "ci95_lower": 0.4063961576516547,
+            "ci95_upper": 0.48210384234834525
+          },
+          "spurious_edge_rate": {
+            "n": 200,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci95_lower": 0.0,
+            "ci95_upper": 0.0
+          },
+          "mean_storage_bytes": 1359.305,
+          "mean_decode_steps": 51.121
+        }
+      },
+      "paired_contrasts": {
+        "arm_3_vs_arm_1a_tier0_mdl": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": -0.010000000000000002,
+            "sd": 0.4568232012342736,
+            "ci95_lower": -0.07369868773660349,
+            "ci95_upper": 0.053698687736603475,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 0.06541019153133554,
+            "sd": 2.98808930886917,
+            "ci95_lower": -0.3512441449832615,
+            "ci95_upper": 0.4820645280459326,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        },
+        "arm_3_vs_arm_1b_equal_storage": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": -0.6734,
+            "sd": 0.32673262930915914,
+            "ci95_lower": -0.7189590689603576,
+            "ci95_upper": -0.6278409310396424,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": 4.404722297720139,
+            "sd": 2.1371643862648972,
+            "ci95_lower": 4.106719555051508,
+            "ci95_upper": 4.70272504038877,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "NEGATIVE / FALSIFIED"
+          }
+        },
+        "arm_3_vs_arm_2_free_paraphrase": {
+          "survival_gain_delta": {
+            "n": 200,
+            "mean": 0.3196,
+            "sd": 0.32916498589567283,
+            "ci95_lower": 0.2737017671743883,
+            "ci95_upper": 0.36549823282561167,
+            "threshold_delta_min": 0.1,
+            "k5_verdict": "PASS / SUPPORTED"
+          },
+          "iie_loss_diff_bits": {
+            "n": 200,
+            "mean": -2.4892490761129737,
+            "sd": 2.2169274750534607,
+            "ci95_lower": -2.798373854772601,
+            "ci95_upper": -2.1801242974533466,
+            "threshold_tau_max": -0.5,
+            "k5_verdict": "PASS / SUPPORTED"
+          }
+        }
+      },
+      "arm_3_spurious_edge_k5_verdict": "PASS / SUPPORTED"
+    }
+  }
+}

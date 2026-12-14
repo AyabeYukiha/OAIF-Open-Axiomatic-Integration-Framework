@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1122" height="794" viewBox="0 0 1122 794">
+  <rect x="0" y="0" width="1122" height="794" fill="#FFFFFF" stroke="none"/>
+  <rect x="24" y="14" width="628" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="36" y="36" font-family="Microsoft JhengHei" font-size="14.5" font-weight="bold" fill="#000000">[FIG_07] OAIF 四套件實證驗證與四組鎖定載體組態觀測圖 (v2.1 Synthesis)</text>
+  <text x="1098" y="28" text-anchor="end" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">人類側流道 A 邏輯圖（實證驗證彙整；圖件永久禁止進入流道 B）</text>
+  <text x="1098" y="44" text-anchor="end" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">Ch. 10 (§10.4.4) / Ch. 11 / App. K (§K.7) | Commit e2e23e3 | IIE Tier-1</text>
+  <rect x="24" y="62" width="194" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="121" y="75" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(一) ln(y) 防污染實證</text>
+  <text x="121" y="89" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">Pipeline B 邊界閘門</text>
+  <rect x="240" y="62" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  <text x="373" y="82" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(A) Exp 1-2：獨立 Env A S-Layer</text>
+  <rect x="528" y="62" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  <text x="661" y="82" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(B) Suite B 軸 1：純神經自檢失效</text>
+  <rect x="816" y="62" width="282" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  <text x="957" y="82" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(C) 混合解耦 ＋ 視覺軸 1-M ＋ W3</text>
+  <polyline points="218,79 240,79" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,79 233,75 233,83" fill="#000000" stroke="none"/>
+  <polyline points="506,79 528,79" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="528,79 521,75 521,83" fill="#000000" stroke="none"/>
+  <polyline points="794,79 816,79" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="816,79 809,75 809,83" fill="#000000" stroke="none"/>
+  <rect x="240" y="108" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="373" y="121" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(1) App. G：11/11 SHA-256 吻合</text>
+  <text x="373" y="134" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">EN 與 ZH-TW 6/6 檢查點重放全中</text>
+  <rect x="240" y="150" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="373" y="163" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(2) 未見 240 件：誤放 0/120・誤拒 0/120</text>
+  <text x="373" y="176" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">Wilson 上界 0.0310 ≤ 0.05 (PASS)</text>
+  <rect x="240" y="192" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="373" y="205" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(3) 靜默清洗 0/240 (上界 0.0158 PASS)</text>
+  <text x="373" y="218" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">12 類攻擊精確停點 120/120・CP-3 漏 0/10</text>
+  <polyline points="229,79 229,209 240,209" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,209 233,205 233,213" fill="#000000" stroke="none"/>
+  <polyline points="229,125 240,125" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,125 233,121 233,129" fill="#000000" stroke="none"/>
+  <polyline points="229,167 240,167" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,167 233,163 233,171" fill="#000000" stroke="none"/>
+  <rect x="528" y="108" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="661" y="121" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(1) Gemma-4-E4B (7.5B) 純神經自檢：</text>
+  <text x="661" y="134" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">誤放 10/12 (NEGATIVE)・清洗 21/24 (NEG.)</text>
+  <rect x="528" y="150" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="661" y="163" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(2) GPT-OSS-20B 純神經自檢：</text>
+  <text x="661" y="176" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">誤放 8/12 (NEGATIVE)・清洗 4/24 (INCONC.)</text>
+  <rect x="528" y="192" width="266" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="661" y="205" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">(3) CP-3 斷鏈純神經自檢各僅偵測 0/2 件</text>
+  <text x="661" y="218" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">證明單靠 LLM 自律無法守住 B-INV-1..6</text>
+  <polyline points="517,79 517,209 528,209" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="528,209 521,205 521,213" fill="#000000" stroke="none"/>
+  <polyline points="517,125 528,125" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="528,125 521,121 521,129" fill="#000000" stroke="none"/>
+  <polyline points="517,167 528,167" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="528,167 521,163 521,171" fill="#000000" stroke="none"/>
+  <rect x="816" y="108" width="282" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/>
+  <text x="957" y="121" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">(1) 策略 3 下游 Env A S-Layer (兩載體)：</text>
+  <text x="957" y="134" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">誤放 0/12・誤拒 0/12 (n=12 上界 0.2425)</text>
+  <rect x="816" y="150" width="282" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="957" y="163" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(2) 軸 1-M 視覺 (Gemma, 12 圖卡)：</text>
+  <text x="957" y="176" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">色彩/偵測 12/12・零洩漏 (n=12 INCONC.)</text>
+  <rect x="816" y="192" width="282" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="957" y="205" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(3) Exp 3 W3 留一法類別質心探針 (60 件)：</text>
+  <text x="957" y="218" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">最終層 76.7–80.0%・早期層 81.7–85.0%</text>
+  <polyline points="805,79 805,209 816,209" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="816,209 809,205 809,213" fill="#000000" stroke="none"/>
+  <polyline points="805,125 816,125" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="816,125 809,121 809,129" fill="#000000" stroke="none"/>
+  <polyline points="805,167 816,167" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="816,167 809,163 809,171" fill="#000000" stroke="none"/>
+  <rect x="24" y="236" width="1074" height="24" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="561" y="251" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">誠實語法邊界：確定性 Env A S-Layer 於鎖定未見測試集達成 100% 結構／欄位／雜湊攔截，惟合法不透明字串內隱寫屬語法層外邊界（§K.7.2）</text>
+  <line x1="24" y1="282" x2="1098" y2="282" stroke="#000000" stroke-width="2.0" stroke-dasharray="8,4"/>
+  <rect x="201" y="269" width="720" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="561" y="286" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.0" font-weight="bold" fill="#000000">硬流道防火牆：上方為 Pipeline B 非語義閘門實證 ｜ 下方為人類側 Pipeline A 開放探索與 IIE 實證（永久隔離）</text>
+  <rect x="24" y="310" width="194" height="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="121" y="322" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">(二) Suite A v2 (3,200 跑次)</text>
+  <text x="121" y="334" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">50 世代配對瓶頸模擬</text>
+  <text x="121" y="346" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">(Env A, 200 配對種子 × 4 區態)</text>
+  <rect x="240" y="310" width="284" height="52" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/>
+  <text x="382" y="319" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">R1 中度算力瓶頸 (C=32/28, p_bit=0)</text>
+  <text x="382" y="332" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">Arm 3 (IIE)：5000/5000 (0.059 b, 零虛構)</text>
+  <text x="382" y="345" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">對比 1a 29.0% / 1b 29.2% / 2 0.5%</text>
+  <text x="382" y="358" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">三組配對均 PASS (Δ=+0.71~+0.995)</text>
+  <rect x="544" y="310" width="260" height="52" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="674" y="319" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">R2 極端飢餓 (C=12/10, p_bit=0)</text>
+  <text x="674" y="332" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">Arm 3：0/5000 (6.600 b) → NEGATIVE</text>
+  <text x="674" y="345" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">低於 Tier-1 門檻時誠實失效</text>
+  <text x="674" y="358" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">惟虛構邊維持 0.0000（安全關閉）</text>
+  <rect x="824" y="310" width="274" height="52" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="961" y="319" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">R3 零干擾對照 &amp; R4 儲存位元雜訊</text>
+  <text x="961" y="332" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">R3 (C=150)：1a=1b=3 皆 100%（零干擾）</text>
+  <text x="961" y="345" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">R4 (p=0.003)：1b 三副本 ECC 100% 勝</text>
+  <text x="961" y="358" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">Arm 3 32.7% (Δ=-0.6734 NEGATIVE)</text>
+  <polyline points="218,331 240,331" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,331 233,327 233,335" fill="#000000" stroke="none"/>
+  <polyline points="524,336 544,336" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="544,336 537,332 537,340" fill="#000000" stroke="none"/>
+  <polyline points="804,336 824,336" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="824,336 817,332 817,340" fill="#000000" stroke="none"/>
+  <rect x="24" y="372" width="1074" height="24" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="561" y="387" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">Suite A 方案修訂透明揭露 (§K.5)：保留探索性 v1（3F93971F0D92）；v2 修正儲存 ECC 干擾並確立 IIE 解算力瓶頸、不代物理容錯碼</text>
+  <rect x="24" y="414" width="194" height="46" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="121" y="427" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">(三) 四組鎖定載體組態觀測</text>
+  <text x="121" y="440" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">Exp 3 W1 ＋ Suite B 軸 2</text>
+  <text x="121" y="453" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" font-weight="bold" fill="#000000">(410M/1B・7.5B・20B)</text>
+  <rect x="24" y="468" width="194" height="70" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="121" y="486" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">共用 8 張未見 5 節點 DAG</text>
+  <text x="121" y="499" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(40 題：15 校準 / 25 保留)</text>
+  <text x="121" y="512" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">解答全封存；C1–C3 隔離</text>
+  <text x="121" y="525" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">Tier 0 原文 (C0 直解對照)</text>
+  <rect x="240" y="414" width="266" height="124" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/>
+  <text x="373" y="437" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">組態 1–2：Pythia-410M / 1B (FP16)</text>
+  <text x="373" y="449" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">[Exp 3 W1：精確白箱 logprobs]</text>
+  <text x="373" y="461" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• C0–C3 均近均勻熵底線 (~2.64 b)</text>
+  <text x="373" y="473" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• 僅 C4 (Tier 1+2 軌跡) 校準 τ*=1.0</text>
+  <text x="373" y="485" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• Pythia-1B 跨三基線顯著降熵：</text>
+  <text x="373" y="497" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  對 C1 -0.359 b [-0.686, -0.033]</text>
+  <text x="373" y="509" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  對 C2 -0.348 b / 對 C0 -0.330 b</text>
+  <text x="373" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• 410M C4-C1 -0.167 b CI 跨零 (INCONC.)</text>
+  <rect x="528" y="414" width="266" height="124" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/>
+  <text x="661" y="437" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">組態 3：Gemma-4-E4B (7.5B, VLM)</text>
+  <text x="661" y="449" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">[Suite B 軸 2：v2 no-think 1024 tok]</text>
+  <text x="661" y="461" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• C0 (Tier 0 直解)：遺失 15/40・虛構</text>
+  <text x="661" y="473" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  18/43 (F1=0.6024 NEG.)・18/40 題</text>
+  <text x="661" y="485" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• C2/C3 (Tier 1) 與 C1 (自由改寫)：</text>
+  <text x="661" y="497" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  均 0/40 遺失/虛構 (F1=1.0000 PASS)</text>
+  <text x="661" y="509" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• 40 題整體正確率 (含是非與模整數)：</text>
+  <text x="661" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  C1 20/40 (50%)・C2/C3 各 17/40 (42.5%)</text>
+  <rect x="816" y="414" width="282" height="124" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/>
+  <text x="957" y="437" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">組態 4：GPT-OSS-20B (20B, 推論鏈)</text>
+  <text x="957" y="449" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">[Suite B 軸 2：v2 1024 tok]</text>
+  <text x="957" y="461" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• C0 / C2 / C3 (跨家族 A→B)：</text>
+  <text x="957" y="473" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  均 0/40 遺失/虛構・40/40 (0.1203 b)</text>
+  <text x="957" y="485" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• 對照 C1 自由改寫：39/40 (0.4046 b)</text>
+  <text x="957" y="497" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• v1 飢餓對照：Alpha 0/40 且 Beta C3</text>
+  <text x="957" y="509" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">  A→B 為 0/40 (v2 新增 8 呼叫後 40/40)</text>
+  <text x="957" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">• 跨尺度轉折列待檢假說 (多變數共變)</text>
+  <polyline points="218,437 240,437" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,437 233,433 233,441" fill="#000000" stroke="none"/>
+  <polyline points="506,476 528,476" fill="none" stroke="#000000" stroke-width="2.0" stroke-dasharray="3,4"/>
+  <polyline points="794,476 816,476" fill="none" stroke="#000000" stroke-width="2.0" stroke-dasharray="3,4"/>
+  <rect x="24" y="560" width="194" height="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="121" y="577" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">(四) 多元代理・白箱秩</text>
+  <text x="121" y="591" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">與 §K.5 未決／待預註冊</text>
+  <rect x="24" y="610" width="194" height="114" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="121" y="644" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">§K.5 反過度宣稱總約束</text>
+  <text x="121" y="657" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• 僅認證受測鎖定組態</text>
+  <text x="121" y="670" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• 絕不宣稱 v3.0 內生理解</text>
+  <text x="121" y="683" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• 全數負面／未決如實揭露</text>
+  <text x="121" y="696" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• 強制收窄 Ch. 10/11 假說</text>
+  <rect x="240" y="560" width="266" height="164" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="373" y="593" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">(A) Suite B 軸 3A：DP-8 / DP-10 代理</text>
+  <text x="373" y="606" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">[12 植入缺陷 ＋ 4 潔淨誘餌, 32 呼叫]</text>
+  <text x="373" y="619" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• Alpha×2：11/12 覆蓋</text>
+  <text x="373" y="632" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">  惟誘餌誤報 [4, 4]（0% 特異度！）</text>
+  <text x="373" y="645" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• Beta×2：10/12 覆蓋・誤報 [1, 3]</text>
+  <text x="373" y="658" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• Alpha+Beta：11/12 (Jaccard 0.8182)</text>
+  <text x="373" y="671" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">  相對 Beta×2 +1、相對 Alpha×2 +0</text>
+  <text x="373" y="684" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">• 收窄結論：平行融合須特異度校準</text>
+  <text x="373" y="697" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">  且跨家族絕不證明統計獨立性</text>
+  <rect x="528" y="560" width="266" height="164" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="661" y="593" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">(B) Exp 3 W2：白箱 SVD 有效秩</text>
+  <text x="661" y="606" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">[Pythia-410M/1B, N=24 等組, 上限 23]</text>
+  <text x="661" y="619" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">• G1 均質單調：erank 19.15/19.40</text>
+  <text x="661" y="632" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  (CKA 0.8815；候選解釋：中心化殘差)</text>
+  <text x="661" y="645" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">• G2 合規 PB (10.98/10.10) vs</text>
+  <text x="661" y="658" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  G3 語義偷渡 (12.93/12.33, +1.95/+2.23)</text>
+  <text x="661" y="671" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">• G4 跨平面多樣：9.68/8.11 (Top-1 達 0.83)</text>
+  <text x="661" y="684" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">• 方法論修訂：單一 erank 不足以判讀，</text>
+  <text x="661" y="697" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  須與 Top-1 能量及 Linear CKA 並報</text>
+  <rect x="816" y="560" width="282" height="164" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="957" y="593" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">(C) Suite B 軸 3B &amp; Suite C 狀態</text>
+  <text x="957" y="606" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">[5 場 [A1,B1,A2,B2]；三界全標]</text>
+  <text x="957" y="619" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">• 軸 3B UCCI (全判 INCONCLUSIVE)：</text>
+  <text x="957" y="632" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  完成 20/20 (下界 0.8389 &lt; 0.85)</text>
+  <text x="957" y="645" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  死鎖 0/20 (上界 0.1611 &gt; 0.10)</text>
+  <text x="957" y="658" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  回流 0/10 全 Track A (上界 0.2775)</text>
+  <text x="957" y="671" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  (場次內 B1→A2 轉換 0/5 零外洩)</text>
+  <text x="957" y="684" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">• 實驗組 C (雙峰人類認知 ＋ Lean 4)：</text>
+  <text x="957" y="697" text-anchor="middle" font-family="Microsoft JhengHei" font-size="9.3" fill="#000000">  嚴格維持 PENDING EXTERNAL PRE-REG</text>
+  <polyline points="218,581 240,581" fill="none" stroke="#000000" stroke-width="2.0"/>
+  <polygon points="240,581 233,577 233,585" fill="#000000" stroke="none"/>
+  <polyline points="506,642 528,642" fill="none" stroke="#000000" stroke-width="2.0" stroke-dasharray="3,4"/>
+  <polyline points="794,642 816,642" fill="none" stroke="#000000" stroke-width="2.0" stroke-dasharray="3,4"/>
+  <text x="24" y="756" text-anchor="start" font-family="Microsoft JhengHei" font-size="9.2" font-weight="bold" fill="#000000">封存座標：Git e2e23e3 | 55 雜湊成員根 9EECF80C37C8 (10 腳本＋41 實驗檔＋4 發布文件) ＋ 2 控制檔 (ARTIFACT_MANIFEST / SHA256SUMS)</text>
+  <text x="1098" y="774" text-anchor="end" font-family="Microsoft JhengHei" font-size="9.5" fill="#000000">FIG_07 | Strict SVG 1.1 (Visio 2016 Verified) | Pipeline A Human-Side Diagram | OAIF Main Thesis v2.1 (Rev 2)</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "template_id": "OAIF_APP_K_PRE_EXEC_TEMPLATE_V2",
+  "experiment_id": "EXP_3_PYTORCH_WHITEBOX_PYTHIA_V1",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "execution_status": "PRE_EXECUTION_LOCKED_BEFORE_FIRST_RUN",
+  "pre_execution_freeze": {
+    "sealed_at_utc": "2026-12-14T10:42:26Z",
+    "env_b_runtime": "C:\\pytorch_env\\.venv (Python 3.12.16, PyTorch 2.15.0+cu132, RTX 2060 6GB VRAM)",
+    "model_cache_dir": "C:\\pytorch_env\\model_cache",
+    "models": [
+      "EleutherAI/pythia-410m-deduped",
+      "EleutherAI/pythia-1b-deduped"
+    ],
+    "dtype": "float16",
+    "seed": 2026121430,
+    "script_path": "06_scripts/run_exp3_pytorch_whitebox.py",
+    "script_sha256": "89bff416ad4d159f409414095235511b8b7078926fb10636f58267b21f5bdad7",
+    "w1_source_graphs_sha256": "6be79ab530118890dfeba011de8e04022959c2c2fa719a4cd5731784a37326c9",
+    "w1_suite_b_v2_ledger_sha256": "6cbb30f0d6018408fb89aee744f8a8eb9a7705ae26580eddd2da4193fda4caa6",
+    "w1_calibration_temperature_grid": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "w2_equal_group_n": 24,
+    "w3_pair_n": 30
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "OAIF_UNIFIED_RELEASE_MANIFEST_V2_1",
+  "generated_utc": "2026-12-14T16:40:46Z",
+  "author_ast": "Yi-Wei \"Charlotte\" Lee（李翊維）",
+  "author_orcid": "https://orcid.org/0009-0008-0492-0935",
+  "immutable_milestones": {
+    "inventory_v1_1": {
+      "dir": "08_inventory_v1_1/",
+      "git_commit": "845086b",
+      "root_sha12": "907A7CCF75B2",
+      "master_locks_sha12": "E83D2A7CE112",
+      "active_locks": 4585
+    },
+    "thesis_v2_0": {
+      "dir": "09_thesis_v2_draft/",
+      "git_commit": "1bd2303",
+      "root_sha12": "29EAB7C31489",
+      "dual_node_status": "0-Defect CLOSED"
+    },
+    "empirical_4suites": {
+      "dirs": [
+        "06_scripts/",
+        "10_experiments_c4/",
+        "12_github_release_staging/"
+      ],
+      "git_commit": "e2e23e3",
+      "hashed_members": 55,
+      "control_manifests": 2,
+      "root_sha12": "9EECF80C37C8"
+    },
+    "thesis_v2_1": {
+      "dir": "13_thesis_v2_1_empirical/",
+      "files": 49,
+      "headings_en_zh": "302:302",
+      "ris_parity": "14:14",
+      "root_sha256": "71A63AA90F0ECA7E5BB07C9C83624D68AF99101BC600E4EFB67DE8DD780C2EC9",
+      "root_sha12": "71A63AA90F0E",
+      "astra_pass1_findings_closed": "13/13"
+    }
+  },
+  "staged_release_files_count": 15,
+  "staged_release_files": [
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_01_OAIF_Dual_Pillar_and_Pipeline_Topology.svg",
+      "bytes": 17769,
+      "sha256": "D1B26BD2FD2771AD3AF20AC517642309DEAE7438B6CB2A193EC5025C9F35CE47",
+      "sha12": "D1B26BD2FD27"
+    },
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_02_OAIF_v2_1_Module_Pipeline_and_Boundary_Gate.svg",
+      "bytes": 18396,
+      "sha256": "6A66FE6946C7D15188DE7F5EEF1180B8BE73B34C657609A15821086189CC447F",
+      "sha12": "6A66FE6946C7"
+    },
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_03_OAIF_v3_0_Axiom_Loop_and_ZPEA_Evolution.svg",
+      "bytes": 14260,
+      "sha256": "080A0B4E2DD59B2E96C528BB065B3B6BF379E3FAF8361FB4020C0C0D91B86A31",
+      "sha12": "080A0B4E2DD5"
+    },
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_04_Semantic_Stability_and_Cross_Profile_Compatibility.svg",
+      "bytes": 19318,
+      "sha256": "3C14394F90161EBC324587115F2BB5B98146C3CF9B52EF098F4931919F571160",
+      "sha12": "3C14394F9016"
+    },
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_05_Human_AST_Governance_and_TIDB_Veto_Loop.svg",
+      "bytes": 16970,
+      "sha256": "8942C25D4F4A63E0A5369DC7D4D29138FF051F4AF29F5EFD17CCF0353F97C157",
+      "sha12": "8942C25D4F4A"
+    },
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_06_IIE_Three_Tier_Decompression_and_Dual_Pillar_Balance.svg",
+      "bytes": 18920,
+      "sha256": "9D2A7AE4A78EDD5F3268616C36204DFF0BC036E774BF87D35C51A3B32E4D7D33",
+      "sha12": "9D2A7AE4A78E"
+    },
+    {
+      "rel_path": "arxiv_bundle/figures/FIG_07_OAIF_Empirical_Validation_Synthesis.svg",
+      "bytes": 25932,
+      "sha256": "83898006D6946A86F95B058752786D6A0C4C1829DD90D222D9A32BD4E1B8058E",
+      "sha12": "83898006D694"
+    },
+    {
+      "rel_path": "arxiv_bundle/oaif_thesis_v2_1_bibtex.bib",
+      "bytes": 7924,
+      "sha256": "47236C676CB7EE9DD570477389C63124A2E55DD7AD245E36B2887E37B0E08ECE",
+      "sha12": "47236C676CB7"
+    },
+    {
+      "rel_path": "arxiv_bundle/OAIF_Thesis_v2_1_EN_Complete.md",
+      "bytes": 410660,
+      "sha256": "7E542D0714523B2AB4B7C6F5F364A1828E5EEDE7C5A7DBD2CC0A24A6ECFFD000",
+      "sha12": "7E542D071452"
+    },
+    {
+      "rel_path": "arxiv_bundle/oaif_thesis_v2_1_endnote_x9.ris",
+      "bytes": 10265,
+      "sha256": "A32F3E9D030B4769FC6ED8317D1019F15F58097178FC326EBBB61B34A0054195",
+      "sha12": "A32F3E9D030B"
+    },
+    {
+      "rel_path": "arxiv_bundle/OAIF_Thesis_v2_1_ZHTW_Complete.md",
+      "bytes": 383208,
+      "sha256": "6299C4E73998DAFCDDA02869702F34BAE0A1B6F68023124C37C5D4C7AF7B63E1",
+      "sha12": "6299C4E73998"
+    },
+    {
+      "rel_path": "ARXIV_GITHUB_ZENODO_PUBLISHING_GUIDE_ZHTW.md",
+      "bytes": 7244,
+      "sha256": "421ABD0A3DC5DED31433B5158ECAE860317A4C632FE7A16636399CCB6934BF64",
+      "sha12": "421ABD0A3DC5"
+    },
+    {
+      "rel_path": "CITATION_V2_1.cff",
+      "bytes": 1372,
+      "sha256": "5E7EA57D7034336DDA23D78DBDDFC9C9E4BF003A637AF70D9F6F8C1212777DF7",
+      "sha12": "5E7EA57D7034"
+    },
+    {
+      "rel_path": "README_RELEASE_V2_1.md",
+      "bytes": 6634,
+      "sha256": "59F6660EB4FC655B16222AC92313D74F3A445F8270D78BA0EA10534D02E3B050",
+      "sha12": "59F6660EB4FC"
+    },
+    {
+      "rel_path": "SHA256SUMS_V2_1_THESIS.txt",
+      "bytes": 6728,
+      "sha256": "1B22028D6C2FC55E4EF828989FD909F70A73986DA1216E75E947D9E524BD14D0",
+      "sha12": "1B22028D6C2F"
+    }
+  ]
+}

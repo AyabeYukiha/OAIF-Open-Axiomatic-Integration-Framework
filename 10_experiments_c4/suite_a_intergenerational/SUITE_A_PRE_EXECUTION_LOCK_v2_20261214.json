@@ -1,0 +1,136 @@
+{
+  "template_id": "OAIF_APP_K_PRE_EXEC_TEMPLATE_V2",
+  "suite_id": "SUITE_A_INTERGENERATIONAL_BOTTLENECK_V2_SYMMETRIC",
+  "output_prefix": "suite_a_v2",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "execution_status": "PRE_EXECUTION_LOCKED_BEFORE_FIRST_RUN",
+  "suite_c_status": "PENDING_EXTERNAL_PRE_REGISTRATION",
+  "external_preregistration_id": null,
+  "recorded_prior_diagnostic_notes": [
+    {
+      "timestamp_utc": "2026-12-14T02:27:00Z",
+      "event": "PRE_PROMOTION_V1_NULL_CONTROL_CONFOUNDER_FIX",
+      "detail": "Exploratory v1 run (lock SHA12 3F93971F0D92, preserved unmodified) revealed via R3 abundant-compute null control that p_storage_corruption=0.005 with storage_cap_bytes=2400 yielded only 2 replicas in Arm 1b (preventing 3-replica majority ECC) while allowing Arm 3 single-copy checksums to auto-repair bit corruption—creating an asymmetric storage-ECC confounder under zero compute bottleneck. v2 fixes this symmetrically BEFORE canonical execution: (1) Arm 3 checksums are detection-only (never magic repair); (2) storage_cap_bytes=2800 gives Arm 1b 3 full replicas for real ECC; (3) R1/R2/R3 isolate pure compute-bottleneck & drift physics (p_storage_corruption=0.0), while R4 explicitly tests physical bit-noise under abundant compute (p_storage_corruption=0.003) where Arm 1b ECC is tested directly against Arm 3."
+    }
+  ],
+  "pre_execution_freeze": {
+    "pre_execution_lock_sealed_at": "2026-12-14T02:28:00Z",
+    "dual_environment_lock": {
+      "env_a_deterministic": "C:\\OAIF_Project\\.venv (Python 3.14.5, stdlib-only, zero neural inference)",
+      "env_b_sandbox_strategy": "NOT_USED_IN_SUITE_A (Suite A is pure Env A deterministic Tier-1)"
+    },
+    "carrier_pre_execution_lock": {
+      "carrier_family_alpha": null,
+      "carrier_family_beta": null,
+      "note": "Suite A executes purely deterministic graph/decoder simulations in Env A; neural carrier locks belong strictly to Suite B (§K.3)."
+    },
+    "experiment_design_pre_execution_lock": {
+      "script_path": "06_scripts/run_suite_a_intergenerational_sim.py",
+      "script_sha256": "82a87b29d68be2ae12fe80dfb8d3b0176aab1db33d63ca7ede65996e1e309dc2",
+      "split_manifest_ref": "INLINE_DETERMINISTIC_PER_REPLICATE (15 calibration / 25 held-out per graph, 40 queries/graph x 200 replicates = 8,000 queries/arm/regime)",
+      "compliant_decoder_set_ref": "INLINE_SUITE_A_PARAMETERS.compliant_decoder_family (4 finite compliant decoders)",
+      "per_turn_timeout_seconds": null,
+      "metric_thresholds_manifest_ref": "INLINE_SUITE_A_PARAMETERS.thresholds_k5"
+    }
+  },
+  "suite_a_parameters": {
+    "n_replicates": 200,
+    "base_seed": 2026121400,
+    "graph_nodes": 24,
+    "graph_depth_layers": 6,
+    "algebraic_modulus": 97,
+    "queries_per_replicate": {
+      "calibration_split": 15,
+      "heldout_test_split": 25
+    },
+    "storage_cap_bytes": 2800,
+    "p_hiatus_dropout": 0.25,
+    "p_storage_corruption": 0.0,
+    "p_paraphrase_drift": 0.015,
+    "arms": [
+      "arm_1a_tier0_mdl",
+      "arm_1b_equal_storage",
+      "arm_2_free_paraphrase",
+      "arm_3_iie_controlled"
+    ],
+    "cost_model": {
+      "base_axiom_cost": 2,
+      "t0_base": 4,
+      "t0_exp_coeff": 3,
+      "prose_syntax_overhead": 14,
+      "prose_depth_coeff": 5,
+      "t1_base": 5,
+      "t1_depth_coeff": 3,
+      "t2_verify_overhead": 6
+    },
+    "compliant_decoder_family": [
+      { "id": "D1_sharp_full", "max_depth": 5, "confidence_alpha": 0.96 },
+      { "id": "D2_balanced_full", "max_depth": 5, "confidence_alpha": 0.85 },
+      { "id": "D3_conservative_full", "max_depth": 5, "confidence_alpha": 0.70 },
+      { "id": "D4_shallow_cap3", "max_depth": 3, "confidence_alpha": 0.90 }
+    ],
+    "regimes": {
+      "R1_moderate_bottleneck": {
+        "description": "Primary pre-locked hypothesis test: 50-gen relay with two finite-compute bottleneck troughs (gen 12-16: C=32, gen 30-34: C=28) followed by recovery (C=115); zero physical bit noise.",
+        "generations": 50,
+        "normal_budget": 115,
+        "p_storage_corruption": 0.0,
+        "bottleneck_windows": [
+          { "start_gen": 12, "end_gen": 16, "bottleneck_budget": 32 },
+          { "start_gen": 30, "end_gen": 34, "bottleneck_budget": 28 }
+        ],
+        "eval_budget_final_gen": 115
+      },
+      "R2_extreme_starvation": {
+        "description": "Boundary failure stress test: bottleneck troughs plunge below Arm 3 Tier-1+verify cost (gen 12-16: C=12, gen 30-34: C=10); tests honest Arm 3 failure boundary.",
+        "generations": 50,
+        "normal_budget": 115,
+        "p_storage_corruption": 0.0,
+        "bottleneck_windows": [
+          { "start_gen": 12, "end_gen": 16, "bottleneck_budget": 12 },
+          { "start_gen": 30, "end_gen": 34, "bottleneck_budget": 10 }
+        ],
+        "eval_budget_final_gen": 115
+      },
+      "R3_abundant_compute_null": {
+        "description": "Zero-bottleneck null control: constant abundant compute (C=150 > max Tier 0 depth-5 cost 100) and zero physical bit noise across all 50 generations; tests honest falsification of Arm 3 over Tier 0 when no bottleneck exists.",
+        "generations": 50,
+        "normal_budget": 150,
+        "p_storage_corruption": 0.0,
+        "bottleneck_windows": [],
+        "eval_budget_final_gen": 150
+      },
+      "R4_noisy_storage_abundant_compute": {
+        "description": "Physical bit-noise trade-off stress test: abundant compute (C=150) with p_storage_corruption=0.003/node/gen; tests whether Arm 1b 3-replica ECC outperforms Arm 3 single-copy indexing when storage noise rather than compute is the binding bottleneck.",
+        "generations": 50,
+        "normal_budget": 150,
+        "p_storage_corruption": 0.003,
+        "bottleneck_windows": [],
+        "eval_budget_final_gen": 150
+      }
+    },
+    "thresholds_k5": {
+      "delta_min_survival_gain": 0.10,
+      "tau_max_iie_loss_diff_bits": -0.50,
+      "tau_max_arm3_spurious_edge_rate": 0.01
+    }
+  },
+  "adjudication_rules_k5": {
+    "class_i_higher_is_better": {
+      "pass": "ci95_lower >= delta_min",
+      "falsified": "ci95_upper < delta_min",
+      "inconclusive": "ci95_lower < delta_min <= ci95_upper"
+    },
+    "class_ii_lower_is_better": {
+      "pass": "ci95_upper <= tau_max",
+      "falsified": "ci95_lower > tau_max",
+      "inconclusive": "ci95_lower <= tau_max < ci95_upper"
+    }
+  },
+  "post_execution_results": {
+    "executed_runs": 0,
+    "execution_log_sha256": null,
+    "protocol_deviations": []
+  }
+}

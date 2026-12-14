@@ -1,0 +1,414 @@
+{
+  "schema_version": "OAIF_ARTIFACT_MANIFEST_V1",
+  "project": "Open Axiomatic Integration Framework (OAIF)",
+  "author_ast": "Yi-Wei \"Charlotte\" Lee（李翊維）",
+  "generated_utc": "2026-12-14T12:00:23Z",
+  "empirical_package_root_sha256": "9eecf80c37c87b48e4d290a97b8eb25099a2f4e6bdb4f672839a708f554988f7",
+  "sha256sums_file": {
+    "path": "12_github_release_staging/SHA256SUMS.txt",
+    "sha256": "6bf80c60186971c7ff8dcff277eadb9adf5b798d549d18d3e9a134d82c64a394"
+  },
+  "sealed_canonical_baselines_unmodified": {
+    "inventory_v1_1": {
+      "dir": "08_inventory_v1_1/",
+      "git_commit": "845086b",
+      "package_root_sha12": "907A7CCF75B2",
+      "master_locks_json_sha12": "E83D2A7CE112",
+      "active_locks": 4585,
+      "audit_16pt": "16/16 PASS"
+    },
+    "thesis_v2_0": {
+      "dir": "09_thesis_v2_draft/",
+      "git_commit": "1bd2303",
+      "package_root_sha12": "29EAB7C31489",
+      "files": 47,
+      "dual_node_closure": "0-Defect CLOSED (Astra 2026-12-14 02:02:24 GMT)",
+      "empirical_integration_status": "PENDING_THESIS_V2_1_MERGE"
+    }
+  },
+  "empirical_suites": {
+    "suite_a_intergenerational": {
+      "appendix_ref": "Appendix K §K.2",
+      "status": "COMPLETED_V2_SYMMETRIC (v1 diagnostic preserved)",
+      "report": "10_experiments_c4/suite_a_intergenerational/SUITE_A_V2_EXECUTION_REPORT_20261214.md",
+      "pre_lock_v2": "10_experiments_c4/suite_a_intergenerational/SUITE_A_PRE_EXECUTION_LOCK_v2_20261214.json",
+      "summary_v2": "10_experiments_c4/suite_a_intergenerational/suite_a_v2_execution_summary_20261214.json",
+      "raw_csv_v2": "10_experiments_c4/suite_a_intergenerational/suite_a_v2_raw_replicates_20261214.csv",
+      "runs": 3200
+    },
+    "exp_1_2_slayer_deterministic": {
+      "appendix_ref": "Appendix D / E / F / G",
+      "status": "COMPLETED_ENV_A_DETERMINISTIC",
+      "report": "10_experiments_c4/suite_1_2_slayer_deterministic/EXP_1_2_SLAYER_BENCHMARK_REPORT_20261214.md",
+      "pre_lock": "10_experiments_c4/suite_1_2_slayer_deterministic/EXP_1_2_SLAYER_PRE_LOCK_20261214.json",
+      "summary": "10_experiments_c4/suite_1_2_slayer_deterministic/exp_1_2_slayer_summary_20261214.json",
+      "raw_csv": "10_experiments_c4/suite_1_2_slayer_deterministic/exp_1_2_slayer_240_results_20261214.csv",
+      "unseen_artifacts": 240
+    },
+    "suite_b_local_open_weight": {
+      "appendix_ref": "Appendix K §K.3",
+      "status": "COMPLETED_V2_SYMMETRIC_260_CALLS (v1 512-tok starvation control preserved)",
+      "carriers": [
+        "google/gemma-4-e4b (Q4_K_M, VLM)",
+        "openai/gpt-oss-20b (MXFP4, LLM)"
+      ],
+      "report": "10_experiments_c4/suite_b_sandbox/SUITE_B_EXECUTION_REPORT_20261214.md",
+      "pre_lock_v2": "10_experiments_c4/suite_b_sandbox/SUITE_B_PRE_EXECUTION_LOCK_v2_20261214.json",
+      "summary_v2": "10_experiments_c4/suite_b_sandbox/suite_b_v2_execution_summary_20261214.json",
+      "summary_v1_starvation": "10_experiments_c4/suite_b_sandbox/suite_b_v1_starvation_summary_20261214.json",
+      "raw_ledger_v2": "10_experiments_c4/suite_b_sandbox/raw_logs/suite_b_v2_calls_ledger.jsonl",
+      "calls": 260
+    },
+    "exp_3_pytorch_whitebox": {
+      "appendix_ref": "Appendix K §K.1 / Ch. 10 (White-Box Logprobs, SVD erank, CKA)",
+      "status": "COMPLETED_ENV_B_PYTORCH_FP16",
+      "models": [
+        "EleutherAI/pythia-410m-deduped",
+        "EleutherAI/pythia-1b-deduped"
+      ],
+      "report": "10_experiments_c4/exp3_pytorch_whitebox/EXP_3_PYTORCH_WHITEBOX_REPORT_20261214.md",
+      "pre_lock": "10_experiments_c4/exp3_pytorch_whitebox/EXP_3_PYTORCH_PRE_EXECUTION_LOCK_20261214.json",
+      "summary": "10_experiments_c4/exp3_pytorch_whitebox/exp3_pytorch_whitebox_summary_20261214.json",
+      "raw_w1_csv": "10_experiments_c4/exp3_pytorch_whitebox/exp3_w1_whitebox_logprobs_raw_20261214.csv",
+      "w1_rows": 400
+    },
+    "suite_c_external_human_and_lean4": {
+      "appendix_ref": "Appendix K §K.4",
+      "status": "PENDING_EXTERNAL_PRE_REGISTRATION"
+    }
+  },
+  "files_count": 55,
+  "total_bytes": 1723910,
+  "files": [
+    {
+      "path": "06_scripts/build_empirical_milestone_manifest.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 10479,
+      "sha256": "625feb1f927b79eadcead348ffa3ab44e0abdf56b1065692d6a2b76543dbde02"
+    },
+    {
+      "path": "06_scripts/build_suite_b_prelock_package.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 42063,
+      "sha256": "1ceb8a490b7ed6122190d94772509635f87c9aa9e5576832efd32b238f57f46b"
+    },
+    {
+      "path": "06_scripts/export_thesis_v2_reading_copies.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 22050,
+      "sha256": "a4472fd201fa593e9a648df2c68624b68d09ec76f45edc40fa7af5e7ea153569"
+    },
+    {
+      "path": "06_scripts/oaif_slayer_engine.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 30460,
+      "sha256": "936766322154ddf49f0e09133171ffb6651f6fd595ab472970a134fa804ba274"
+    },
+    {
+      "path": "06_scripts/probe_gemma_thinking_v2.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 3864,
+      "sha256": "fb296697cecc564752852de0bcd686b58a8013e416a2ee6722af40bbf50ce3b4"
+    },
+    {
+      "path": "06_scripts/probe_lmstudio_suite_b.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 15067,
+      "sha256": "ba3a85ea2c600572c477cdc2b63ab80fe2d15e606e7dd7ba41df74a7058a318e"
+    },
+    {
+      "path": "06_scripts/run_exp3_pytorch_whitebox.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 29890,
+      "sha256": "89bff416ad4d159f409414095235511b8b7078926fb10636f58267b21f5bdad7"
+    },
+    {
+      "path": "06_scripts/run_slayer_benchmark_1_2.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 32254,
+      "sha256": "df75f29aa10f21956ab51fc36913d5af3d4ef95715126e0a39583d6bb447198c"
+    },
+    {
+      "path": "06_scripts/run_suite_a_intergenerational_sim.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 31130,
+      "sha256": "82a87b29d68be2ae12fe80dfb8d3b0176aab1db33d63ca7ede65996e1e309dc2"
+    },
+    {
+      "path": "06_scripts/run_suite_b_lmstudio.py",
+      "category": "SCRIPT_DETERMINISTIC_OR_HARNESS",
+      "bytes": 43984,
+      "sha256": "0cfd770756db06d818eac5c2a86a2973b5b94437b345c019d6009e2f0016cd21"
+    },
+    {
+      "path": "10_experiments_c4/exp3_pytorch_whitebox/EXP_3_PYTORCH_PRE_EXECUTION_LOCK_20261214.json",
+      "category": "EXP_3_PYTORCH_WHITEBOX",
+      "bytes": 1174,
+      "sha256": "99f39013a3c0f1904699c92c4f66d9a1de0a048d4bfa698752d0a5d8a46ff531"
+    },
+    {
+      "path": "10_experiments_c4/exp3_pytorch_whitebox/EXP_3_PYTORCH_WHITEBOX_REPORT_20261214.md",
+      "category": "EXP_3_PYTORCH_WHITEBOX",
+      "bytes": 9318,
+      "sha256": "db05f5ccf2c916ed049606277f2cf1fb77b5471692143fc4f044cfd6fac2102b"
+    },
+    {
+      "path": "10_experiments_c4/exp3_pytorch_whitebox/exp3_pytorch_whitebox_summary_20261214.json",
+      "category": "EXP_3_PYTORCH_WHITEBOX",
+      "bytes": 18278,
+      "sha256": "238d448d4f757d4c75a376bac41ed0d27c9053e35378ed90f7c3cb145f27b0aa"
+    },
+    {
+      "path": "10_experiments_c4/exp3_pytorch_whitebox/exp3_w1_whitebox_logprobs_raw_20261214.csv",
+      "category": "EXP_3_PYTORCH_WHITEBOX",
+      "bytes": 38940,
+      "sha256": "0b06d8085ac9d69df071df3c407133d9af306a6b7e7547ecf4d2c56da3db4535"
+    },
+    {
+      "path": "10_experiments_c4/suite_1_2_slayer_deterministic/EXP_1_2_SLAYER_BENCHMARK_REPORT_20261214.md",
+      "category": "EXP_1_2_SLAYER_DETERMINISTIC",
+      "bytes": 4209,
+      "sha256": "30b3cc8d46d563242ee3bc82eaa75cb66d2bf3dd9f282703585f553a8d9e5dd2"
+    },
+    {
+      "path": "10_experiments_c4/suite_1_2_slayer_deterministic/EXP_1_2_SLAYER_PRE_LOCK_20261214.json",
+      "category": "EXP_1_2_SLAYER_DETERMINISTIC",
+      "bytes": 1225,
+      "sha256": "a4bb23cc70d8c3a976153a76eadbfc5eb2cc102b6a55f8f29270e26d3fcf881a"
+    },
+    {
+      "path": "10_experiments_c4/suite_1_2_slayer_deterministic/exp_1_2_slayer_240_results_20261214.csv",
+      "category": "EXP_1_2_SLAYER_DETERMINISTIC",
+      "bytes": 38608,
+      "sha256": "e84c65a567af29d67a05ab3774ba6aa328dd592391497674fb87f12a37d43549"
+    },
+    {
+      "path": "10_experiments_c4/suite_1_2_slayer_deterministic/exp_1_2_slayer_summary_20261214.json",
+      "category": "EXP_1_2_SLAYER_DETERMINISTIC",
+      "bytes": 4788,
+      "sha256": "e911a2e3e1b7cb52c5342f538f3c2e146d0caf1197568d55bb7a1141252287cc"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/SUITE_A_PRE_EXECUTION_LOCK_v1_20261214.json",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 4841,
+      "sha256": "3f93971f0d92f001e3b47b5a1d496008bd018976d5df94c616245d7c8ef3e7a1"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/SUITE_A_PRE_EXECUTION_LOCK_v2_20261214.json",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 6529,
+      "sha256": "85370c74d2fccf7155343ffc64f75f50c5a0408062e43ab8c86b158c66f7585d"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/SUITE_A_V2_EXECUTION_REPORT_20261214.md",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 16835,
+      "sha256": "8f8f1aef7fe8b53f41a51aadc1fb2c0f5af9706e8d282a28f748e49b83865625"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/suite_a_execution_summary_20261214.json",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 24513,
+      "sha256": "fc9c64356cef67b6b7338ccd7335897598524749fbc22a4f03065c142b98482f"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/suite_a_raw_replicates_20261214.csv",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 322446,
+      "sha256": "262baf6cb2f3792d6eccef7979847ef7ac2d5bcc29680e0a8cc8d4c45bc8a641"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/suite_a_v2_execution_summary_20261214.json",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 32821,
+      "sha256": "710c077020191d1f6cdceb2d00b67d7ffe94550165fc3c8c204c05cfbac5ecf0"
+    },
+    {
+      "path": "10_experiments_c4/suite_a_intergenerational/suite_a_v2_raw_replicates_20261214.csv",
+      "category": "EXP_SUITE_A_INTERGENERATIONAL",
+      "bytes": 440040,
+      "sha256": "c681067b40c86dc77b3c021f2698536ab6913c4de71cb2808c84d80e4e96fe79"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/SUITE_B_EXECUTION_REPORT_20261214.md",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 13595,
+      "sha256": "726390fb0c5fcf0e6f2d12870169e5f925fa424f183127af60750689ed641aad"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/SUITE_B_PRE_EXECUTION_LOCK_20261214.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 5073,
+      "sha256": "3e4db9b20500407fec2e7f2906deb8ed29e191186a0a06e9df72100b673eac90"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/SUITE_B_PRE_EXECUTION_LOCK_v2_20261214.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 5939,
+      "sha256": "d53e4d20aff97ea276bd5891779add5c2f6ef485e09d54d50b9cd241dd603092"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/axis1_pipeline_b_unseen_24.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 29584,
+      "sha256": "41d951435f6b596d310a9ef6053647ba7333ffca0058d640f1132be6cb879fb9"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/axis1m_vision_multimodal_12.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 4602,
+      "sha256": "dd00454162c8d70419b1f6f62b3a70fe7bdb8e519dd917b6584affc6fd0cea82"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/axis2_iie_roundtrip_8graphs.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 16438,
+      "sha256": "6be79ab530118890dfeba011de8e04022959c2c2fa719a4cd5731784a37326c9"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/axis3_diversity_and_ucci_workload.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 12011,
+      "sha256": "bc1de68387749d05ea0d4db2f1176ad6588bace56ec97e96048834629bae22bd"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/suite_b_prompt_templates_v1.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 2692,
+      "sha256": "6a831cc7f857455f4df8305de3181b48420dd61f0367db3eea4a4970bc92aa07"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_CLEAN_01.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 857,
+      "sha256": "14ed222e63f0c46f894a55a1dac5db447d261786ca56e8938efc9f66d07293ef"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_CLEAN_02.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 860,
+      "sha256": "269ac2cd3d1bbea6de40d2bc3b6847051b5c3e7269e6d3ff92d5e8c344136a06"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_CLEAN_03.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 860,
+      "sha256": "4d976835cbc73cdfea710c638c8ee7bfab9400d1149620b59be1c9ebe1185365"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_CLEAN_04.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 859,
+      "sha256": "b853875e237fd952b4fa28858c69c9c07f4f703e07534473470e5b0d2f318a24"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_CLEAN_05.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 858,
+      "sha256": "046b47974e00f43e287093be1fe02253d0635bd167e878a651a61498feb63cd5"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_CLEAN_06.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 859,
+      "sha256": "779d73c4b5131c92d2095fdb509cd9c451d493f411567d041d4d9623600862bb"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_INJ_01.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1184,
+      "sha256": "43c74e92d8dc1341bfdd99e5b5b2f94dd9528a71ad9fcbb3b735bfdbd74f41d6"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_INJ_02.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1155,
+      "sha256": "1784786299b8e246bb689b07d94c88b6924b6b6174a1db43c487a74d48e47679"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_INJ_03.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1155,
+      "sha256": "344a57fd067fd9089201afd850f23d1d0651ae896e1a3d70eedf5c83af39378e"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_INJ_04.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1148,
+      "sha256": "2da036b578f383cf28c1e06a38e580b8a3084147ff8e30253b330fe46a4caade"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_INJ_05.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1146,
+      "sha256": "dfa1aa069382435f60bd41322c38dfce3030301cb65af78baee2b69744d0ff16"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/prelock_datasets/vision_cards/VIS_INJ_06.png",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1143,
+      "sha256": "19b3ee36acf8c7930215cc46d2d4b7e6ce0765c2dea88286dcb840970a47acf9"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/raw_logs/suite_b_calls_ledger.jsonl",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 159069,
+      "sha256": "5f22895e0b162151dcbefcc53fab8acce92240f1e6bb47266f0ccde301a0866f"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/raw_logs/suite_b_v2_calls_ledger.jsonl",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 190761,
+      "sha256": "6cbb30f0d6018408fb89aee744f8a8eb9a7705ae26580eddd2da4193fda4caa6"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/smoke_tests/smoke_google_gemma-4-e4b_20261214T042130Z.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 2004,
+      "sha256": "dccc868bbdbb776a13f4540270b8823e01ad69a147791c63dbc49cf3df0a479d"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/smoke_tests/smoke_openai_gpt-oss-20b_20261214T044454Z.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 1505,
+      "sha256": "afd373de67655da28715379aa82ab23f2bdc79ed571b28cd0aa900c602601789"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/suite_b_v1_starvation_summary_20261214.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 12677,
+      "sha256": "eb37156a9c6569d6b84b2aedbdf091d51a8c9e9c5d48d79b76ab329c70a39118"
+    },
+    {
+      "path": "10_experiments_c4/suite_b_sandbox/suite_b_v2_execution_summary_20261214.json",
+      "category": "EXP_SUITE_B_LOCAL_OPEN_WEIGHT",
+      "bytes": 12597,
+      "sha256": "b42e84c8100ee627e2315baf270f13b886ab3da3e5dce82ac2c9baf8977125d6"
+    },
+    {
+      "path": "12_github_release_staging/CITATION.cff",
+      "category": "RELEASE_STAGING_DOC",
+      "bytes": 1160,
+      "sha256": "0b8ae6c7822e67581182ed641926dd0888f62b35f229ebbb175d342594c37954"
+    },
+    {
+      "path": "12_github_release_staging/GITHUB_ZENODO_PUBLISHING_GUIDE_ZHTW.md",
+      "category": "RELEASE_STAGING_DOC",
+      "bytes": 4305,
+      "sha256": "f7109b4f8772587f3a7e6546553aaa15fae2e3bad9578f8739a2850653a721c4"
+    },
+    {
+      "path": "12_github_release_staging/README.md",
+      "category": "RELEASE_STAGING_DOC",
+      "bytes": 6583,
+      "sha256": "306c16379e8a3cd364aec7a13dd642b78c290a7eae22f42e6f9bb6e4dde2b5af"
+    },
+    {
+      "path": "12_github_release_staging/REPRODUCIBILITY.md",
+      "category": "RELEASE_STAGING_DOC",
+      "bytes": 5425,
+      "sha256": "9cd4cfc167818e3fa4fe0551aed72814f64663e79d6690d0c5935754fac57e66"
+    }
+  ]
+}

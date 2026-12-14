@@ -1,0 +1,137 @@
+TY  - CONF
+AU  - Bender, Emily M.
+AU  - Gebru, Timnit
+AU  - McMillan-Major, Angelina
+AU  - Shmitchell, Shmargaret
+PY  - 2021
+TI  - On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?
+T2  - Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)
+SP  - 610
+EP  - 623
+DO  - 10.1145/3442188.3445922
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Bender et al. 2021). Verified against existing 2026-11-08 reference list and DOI; flagged for final pre-arXiv primary-page check.
+ER  - 
+
+TY  - CHAP
+AU  - Bennett, Charles H.
+PY  - 1988
+TI  - Logical Depth and Physical Complexity
+T2  - The Universal Turing Machine: A Half-Century Survey
+ED  - Herken, Rolf
+PB  - Oxford University Press
+SP  - 227
+EP  - 257
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Bennett 1988). Conceptual precursor for logical-depth decompression cost in Ch. 1 & Ch. 10. Flagged for primary-page verification prior to arXiv submission.
+ER  - 
+
+TY  - JOUR
+AU  - Huang, Lei
+AU  - Yu, Weijiang
+AU  - Ma, Weitao
+AU  - Zhong, Weihong
+AU  - Feng, Zhangyin
+AU  - Wang, Haotian
+AU  - Chen, Qianglong
+AU  - Peng, Weihua
+AU  - Feng, Xiaocheng
+AU  - Qin, Bing
+AU  - Liu, Ting
+PY  - 2025
+TI  - A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions
+T2  - ACM Transactions on Information Systems
+VL  - 43
+IS  - 2
+SP  - Article 42
+DO  - 10.1145/3703155
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Huang et al. 2025). Verified against existing 2026-11-08 reference list and DOI; flagged for final pre-arXiv primary-page check.
+ER  - 
+
+TY  - UNPB
+AU  - Kaplan, Jared
+AU  - McCandlish, Sam
+AU  - Henighan, Tom
+AU  - Brown, Tom B.
+AU  - Chess, Benjamin
+AU  - Child, Rewon
+AU  - Gray, Scott
+AU  - Radford, Alec
+AU  - Wu, Jeffrey
+AU  - Amodei, Dario
+PY  - 2020
+TI  - Scaling Laws for Neural Language Models
+T2  - arXiv preprint arXiv:2001.08361
+UR  - https://arxiv.org/abs/2001.08361
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Kaplan et al. 2020). Matched against existing 2026-11-08 reference list; flagged for primary-page verification prior to arXiv submission.
+ER  - 
+
+TY  - UNPB
+AU  - Odrzywołek, Andrzej
+PY  - 2026
+TI  - All Elementary Functions from a Single Operator
+T2  - arXiv preprint arXiv:2603.21852
+UR  - https://arxiv.org/abs/2603.21852
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Odrzywołek 2026). Cited strictly as [HEURISTIC-ANALOGY] structural prototype for eml(x,y) = exp(x) - ln(y). Flagged for primary-page verification prior to arXiv submission.
+ER  - 
+
+TY  - CONF
+AU  - Xu, Yilun
+AU  - Zhao, Shengjia
+AU  - Song, Jiaming
+AU  - Stewart, Russell
+AU  - Ermon, Stefano
+PY  - 2020
+TI  - A Theory of Usable Information under Computational Constraints
+T2  - International Conference on Learning Representations (ICLR 2020)
+UR  - https://arxiv.org/abs/2002.10689
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Xu et al. 2020). Conceptual precursor for predictive V-information in Ch. 1 & Ch. 10. Flagged for primary-page verification prior to arXiv submission.
+ER  - 
+
+TY  - CONF
+AU  - Yan, Jun
+AU  - Yang, X.
+AU  - Wang, D.
+AU  - Feng, S.
+AU  - Zhang, Y.
+AU  - Zhao, Y.
+PY  - 2025
+TI  - SemanticCamo: Jailbreaking Large Language Models through Semantic Camouflage
+T2  - Findings of the Association for Computational Linguistics: ACL 2025
+CY  - Vienna, Austria
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Yan et al. 2025). Matched against existing 2026-11-08 reference list; flagged for full author given names and primary-page verification prior to arXiv submission.
+ER  - 
+
+TY  - GEN
+AU  - OpenAI
+PY  - 2025
+TI  - ChatGPT (GPT-5.1 / GPT-5.2) — Collaborative Structural Formalizations for the Open Axiomatic Integration Framework (OAIF v2.1/v3.0 Initial Manuscript and Appendix Verification Blueprints)
+ET  - GPT-5.1 and GPT-5.2 (December 2025 sessions)
+PB  - OpenAI (December 2025 Session Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (OpenAI 2025). Model lineage & era: ChatGPT (GPT-5.1 / GPT-5.2), December 2025. Internal archive verification status: lineage dates matched against Human AST local curation archive; exact per-session timestamp ledger flagged for final pre-arXiv audit in Appendix A / H. Records non-overlapping AI-assisted structural drafting provenance under Human AST Yi-Wei "Charlotte" Lee without conferring legal authorship or ethical accountability on any tool-class LLM (OAIF Appendix H AST_CONFIG).
+ER  - 
+
+TY  - GEN
+AU  - OpenAI
+PY  - 2026
+TI  - ChatGPT (ChatGPT 6.2, Astra Read-Only Audit Lineage) — Cross-Architecture Red-Team Audits and Normalization Specifications for OAIF Inventory v1.1 and Main Thesis v2.0
+ET  - ChatGPT 6.2 Astra (2026 read-only audit sessions)
+PB  - OpenAI (2026 Read-Only Audit Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (OpenAI 2026). Model lineage & era: ChatGPT 6.2 (Astra read-only audit node), 2026. Internal archive verification status: SHA-256 audit deliveries archived in C:\OAIF_Project\07_audit_logs\cross_node_relay\from_astra\; full session-ID provenance ledger flagged for final pre-arXiv consolidation in Appendix A / H. Records non-overlapping AI-assisted red-team audit and formalization provenance under Human AST Yi-Wei "Charlotte" Lee without conferring legal authorship or ethical accountability on any tool-class LLM (OAIF Appendix H AST_CONFIG).
+ER  - 
+
+TY  - GEN
+AU  - DeepMind
+PY  - 2026a
+TI  - Gemini (Gemini 3.1 Pro) — Early Structural Formalizations for OAIF Open Exploration Pillar and Interpretative Information Entropy (IIE)
+ET  - Gemini 3.1 Pro (2026 early exploration sessions)
+PB  - Google DeepMind (2026 Exploration Session Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (DeepMind 2026a). Model lineage & era: Gemini 3.1 Pro, 2026. Internal archive verification status: lineage dates matched against Human AST local curation archive; exact per-session timestamp ledger flagged for final pre-arXiv audit in Appendix A / H. Records non-overlapping AI-assisted early Open Exploration Pillar and IIE mathematical formalization provenance under Human AST Yi-Wei "Charlotte" Lee without conferring legal authorship or ethical accountability on any tool-class LLM (OAIF Appendix H AST_CONFIG).
+ER  - 
+
+TY  - GEN
+AU  - DeepMind
+PY  - 2026b
+TI  - Gemini (Gemini 4, Argon and Neon Session Lineages) — Bilingual Normalization (Inventory v1.1), Cross-Platform Audit Adaptation, and Main Thesis v2.0 Structural Drafting
+ET  - Gemini 4 Argon / Neon (2026 normalization and drafting sessions)
+PB  - Google DeepMind (2026 Normalization and Drafting Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (DeepMind 2026b). Model lineage & era: Gemini 4 (Argon and Neon session lineages), 2026. Internal archive verification status: workspace release commits and audit logs verified in C:\OAIF_Project\; full session-ID provenance ledger flagged for final pre-arXiv consolidation in Appendix A / H. Records non-overlapping AI-assisted bilingual normalization, cross-platform audit adaptation, and Main Thesis v2.0 structural drafting provenance under Human AST Yi-Wei "Charlotte" Lee without conferring legal authorship or ethical accountability on any tool-class LLM (OAIF Appendix H AST_CONFIG).
+ER  - 

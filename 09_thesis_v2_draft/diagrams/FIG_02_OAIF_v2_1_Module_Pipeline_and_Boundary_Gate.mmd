@@ -1,0 +1,15 @@
+%% FIG_02: OAIF v2.1 Non-Semantic Module Pipeline & Boundary Enforcement (Pipeline A Human-Side Diagram Depicting Pipeline B)
+flowchart LR
+    CTR["CTR 連續性軌跡記錄器<br/>內部負載：CT_TRACE"] --> CTA["CTA 連續性軌跡檔案庫"]
+    RIP["RIP 原始互動池<br/>RI_FRAGMENT"] --> NIA["NIA 非語義互動檔案庫"]
+    SFCE["SFCE 無語義壓縮引擎 [黃區]<br/>SC_REP"] --> SCA["SCA 結構壓縮檔案庫 [黃區]"]
+    ENIL["ENIL 倫理中立影響記錄器<br/>內部負載：IN_LOG"] --> IRA["IRA 影響復現檔案庫"]
+
+    CTA & NIA & SCA & IRA --> CSSI["CSSI / CSSI-IF / CSSI-OF"]
+    CTA & NIA & SCA & IRA --> SBMAP["SBMAP [黃區]<br/>SM_SLOT_MAP 僅保留槽位"]
+    CTA & NIA & SCA & IRA --> SBT["SBT<br/>BT_TAGREC 枚舉標籤"]
+    CTA & NIA & SCA & IRA --> IGSBTM["IG-SBTM<br/>內部負載：IG_TAG_MAP"]
+
+    CSSI & SBMAP & SBT & IGSBTM --> SLAYER["S-Layer 語義邊界層<br/>CP-0..CP-7, CP-Y1..Y3<br/>SL_DECISION"]
+    SLAYER -->|"ALLOW (B-INV-1..6)"| TX["僅移交 V.A 五項工件<br/>RI_FRAGMENT / SC_REP / SM_SLOT_MAP / BT_TAGREC / SL_DECISION<br/>＋合規枚舉中繼資料與保留槽位 → v3.0"]
+    SLAYER -.->|"DENY → 退回外部重建（禁靜默清洗）"| CTR

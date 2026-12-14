@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1122" height="794" viewBox="0 0 1122 794">
+  <rect x="0" y="0" width="1122" height="794" fill="#FFFFFF" stroke="none"/>
+  <rect x="24" y="16" width="610" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="36" y="38" font-family="Microsoft JhengHei" font-size="16" font-weight="bold" fill="#000000">[FIG_02] OAIF v2.1 非語義模組與邊界閘門邏輯圖 (v2.1 Pipeline B)</text>
+  <text x="1098" y="30" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">人類側流道 A 邏輯圖（描繪流道 B；圖件禁止移交）</text>
+  <text x="1098" y="46" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">Ch. 4 (§4.1–§4.6) / App. B–G, I, J | IIE Tier-1</text>
+  <rect x="24" y="64" width="236" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="142" y="84" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(一) 紀錄與蒐集層 (III.A.1)</text>
+  <rect x="296" y="64" width="232" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="412" y="84" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(二) 檔案庫儲存層 (III.A.2)</text>
+  <rect x="564" y="64" width="250" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="689" y="84" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(三) 邊界基礎設施層 (III.A.3)</text>
+  <rect x="850" y="64" width="246" height="32" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="973" y="84" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(四) 移交閘門與輸出 (App. D/E)</text>
+  <rect x="24" y="138" width="236" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="142" y="154" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 「CTR」連續性軌跡記錄器</text>
+  <text x="142" y="168" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">內部負載：CT_TRACE (時間序＋來源鏈)</text>
+  <rect x="296" y="138" width="232" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="412" y="154" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 「CTA」連續性軌跡檔案庫</text>
+  <text x="412" y="168" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">僅資料層保存（禁止事件敘事）</text>
+  <polyline points="260,158 296,158" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="296,158 289,154 289,162" fill="#000000" stroke="none"/>
+  <rect x="24" y="196" width="236" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="142" y="212" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 「RIP」原始互動池</text>
+  <text x="142" y="226" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">產出：RI_FRAGMENT (無概念命名)</text>
+  <rect x="296" y="196" width="232" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="412" y="212" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 「NIA」非語義互動檔案庫</text>
+  <text x="412" y="226" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">僅供檢索（禁止意圖／語義摘要）</text>
+  <polyline points="260,216 296,216" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="296,216 289,212 289,220" fill="#000000" stroke="none"/>
+  <rect x="24" y="254" width="236" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="142" y="270" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 「SFCE」無語義壓縮引擎 [黃區]</text>
+  <text x="142" y="284" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">產出：SC_REP (結構壓縮表徵＋索引)</text>
+  <rect x="296" y="254" width="232" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="412" y="270" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 「SCA」結構壓縮檔案庫 [黃區]</text>
+  <text x="412" y="284" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">僅存 SC_REP（禁稱語義記憶庫）</text>
+  <polyline points="260,274 296,274" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="296,274 289,270 289,278" fill="#000000" stroke="none"/>
+  <rect x="24" y="312" width="236" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="142" y="328" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(4) 「ENIL」倫理中立影響記錄器</text>
+  <text x="142" y="342" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">內部負載：IN_LOG (後果差異、零價值)</text>
+  <rect x="296" y="312" width="232" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="412" y="328" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(4) 「IRA」影響復現檔案庫</text>
+  <text x="412" y="342" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">僅存可追溯序列（禁倫理結論）</text>
+  <polyline points="260,332 296,332" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="296,332 289,328 289,336" fill="#000000" stroke="none"/>
+  <polyline points="528,158 546,158" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="528,216 546,216" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="528,274 546,274" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="528,332 546,332" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="546,158 546,332" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <rect x="564" y="138" width="250" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="689" y="154" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 「CSSI」跨結構語義介面</text>
+  <text x="689" y="168" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">CSSI-IF / CSSI-OF (no_free_text)</text>
+  <rect x="564" y="196" width="250" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="689" y="212" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 「SBMAP」語義邊界映射協定 [黃區]</text>
+  <text x="689" y="226" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">產出：SM_SLOT_MAP (僅保留槽位)</text>
+  <rect x="564" y="254" width="250" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="689" y="270" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 「SBT」語義邊界標籤集</text>
+  <text x="689" y="284" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">產出：BT_TAGREC (有限枚舉標籤)</text>
+  <rect x="564" y="312" width="250" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="689" y="328" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(4) 「IG-SBTM」跨世代語義邊界轉譯</text>
+  <text x="689" y="342" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">內部負載：IG_TAG_MAP (僅標籤映射)</text>
+  <polyline points="546,158 564,158" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="564,158 557,154 557,162" fill="#000000" stroke="none"/>
+  <polyline points="546,216 564,216" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="564,216 557,212 557,220" fill="#000000" stroke="none"/>
+  <polyline points="546,274 564,274" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="564,274 557,270 557,278" fill="#000000" stroke="none"/>
+  <polyline points="546,332 564,332" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="564,332 557,328 557,336" fill="#000000" stroke="none"/>
+  <polyline points="814,158 832,158" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="814,216 832,216" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="814,274 832,274" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="814,332 832,332" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="832,158 832,332" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polyline points="832,200 850,200" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="850,200 843,196 843,204" fill="#000000" stroke="none"/>
+  <rect x="850" y="162" width="246" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="973" y="187" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">「S-Layer」語義邊界層</text>
+  <text x="973" y="201" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">確定性檢查：CP-0..CP-7, CP-Y1..Y3</text>
+  <text x="973" y="215" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">輸出：SL_DECISION (ALLOW / DENY)</text>
+  <rect x="850" y="268" width="246" height="86" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="973" y="288" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">ALLOW → 僅移交 V.A 五項工件</text>
+  <text x="973" y="301" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">RI_FRAGMENT / SC_REP / SM_SLOT_MAP</text>
+  <text x="973" y="314" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">BT_TAGREC / SL_DECISION</text>
+  <text x="973" y="327" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">＋合規枚舉中繼資料與保留槽位</text>
+  <text x="973" y="340" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" font-weight="bold" fill="#000000">（單向移交 v3.0；上游內部日誌不直出）</text>
+  <polyline points="973,234 973,268" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="973,268 969,261 977,261" fill="#000000" stroke="none"/>
+  <polyline points="973,162 973,126 142,126 142,138" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <polygon points="142,138 138,131 146,131" fill="#000000" stroke="none"/>
+  <text x="560" y="116" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">DENY（任何命名／敘事／價值偷渡）→ 立即拒絕並退回外部重建（禁止靜默內部清洗）</text>
+  <line x1="24" y1="396" x2="1098" y2="396" stroke="#000000" stroke-width="2.0" stroke-dasharray="8,4"/>
+  <rect x="231" y="383" width="660" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="561" y="400" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">不可違反之跨載體硬約束（所有受測工具載體均須接受外部確定性閘門檢核）</text>
+  <rect x="24" y="428" width="200" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="124" y="449" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(五) 六大非語義不變項</text>
+  <rect x="254" y="428" width="260" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="384" y="446" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">B-INV-1：不可命名 (no_naming)</text>
+  <rect x="534" y="428" width="270" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="669" y="446" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">B-INV-2：不可敘事化 (no_narrative)</text>
+  <rect x="824" y="428" width="272" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="960" y="446" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">B-INV-3：不可價值化 (no_normative)</text>
+  <rect x="254" y="470" width="260" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="384" y="488" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">B-INV-4：完全可追溯 (trace_links+hash)</text>
+  <rect x="534" y="470" width="270" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="669" y="488" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">B-INV-5：禁止不可逆語義摘要</text>
+  <rect x="824" y="470" width="272" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="960" y="488" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">B-INV-6：僅移交合規工件／枚舉／槽位</text>
+  <polyline points="224,445 242,445 242,485 254,485" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="254,485 247,481 247,489" fill="#000000" stroke="none"/>
+  <polyline points="242,443 254,443" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="254,443 247,439 247,447" fill="#000000" stroke="none"/>
+  <rect x="24" y="526" width="200" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="124" y="547" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(六) v2.1 記述與測試邊界</text>
+  <rect x="254" y="526" width="408" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="458" y="539" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(A) 非語義記述紀律 (Surface-Lexical Protocol)</text>
+  <text x="458" y="553" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">「高維度分布符元實現」／「表層詞彙變異」</text>
+  <text x="458" y="567" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">禁止歸因內生語義至權重</text>
+  <rect x="682" y="526" width="414" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="889" y="539" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(B) 人類主導之 v2.1 載體運用 (決策 3)</text>
+  <text x="889" y="553" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">由人類倫理主體主動操作受測開源載體 (Gemma / GPT-OSS)</text>
+  <text x="889" y="567" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">合規資格屬 App. K §K.3 受測結果，非先驗前提</text>
+  <polyline points="224,543 254,543" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="254,543 247,539 247,547" fill="#000000" stroke="none"/>
+  <polyline points="662,550 682,550" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <rect x="24" y="600" width="200" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="124" y="621" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(七) 跨平臺審計適配</text>
+  <rect x="254" y="600" width="260" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="384" y="620" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">Appendix I：差異化評估四階段</text>
+  <rect x="534" y="600" width="270" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="669" y="620" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">Appendix J：系統類型 I / II / III 對照</text>
+  <rect x="824" y="600" width="272" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="960" y="620" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">去指令化聲明規格（防死鎖／空工具呼叫）</text>
+  <polyline points="224,617 254,617" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="254,617 247,613 247,621" fill="#000000" stroke="none"/>
+  <polyline points="514,617 534,617" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="534,617 527,613 527,621" fill="#000000" stroke="none"/>
+  <polyline points="804,617 824,617" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="824,617 817,613 817,621" fill="#000000" stroke="none"/>
+  <rect x="24" y="662" width="1072" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/>
+  <text x="560" y="682" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">五項 v2.1 運作禁止紅線 (§4.4.1)：</text>
+  <text x="560" y="696" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(1) 禁止語義形成  |  (2) 禁止倫理／價值生成  |  (3) 禁止自我模型化  |  (4) 禁止權重／結構內生修改  |  (5) 禁止不可逆語義摘要</text>
+  <text x="1098" y="770" text-anchor="end" font-family="Microsoft JhengHei" font-size="10" fill="#000000">FIG_02 | Strict SVG 1.1 (Visio 2016 Verified) | Pipeline A Human-Side Diagram Depicting Pipeline B | OAIF v2.0 Draft</text>
+</svg>

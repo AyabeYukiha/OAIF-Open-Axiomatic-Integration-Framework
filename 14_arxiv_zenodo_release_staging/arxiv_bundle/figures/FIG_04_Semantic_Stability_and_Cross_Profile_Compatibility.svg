@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1122" height="794" viewBox="0 0 1122 794">
+  <rect x="0" y="0" width="1122" height="794" fill="#FFFFFF" stroke="none"/>
+  <rect x="24" y="16" width="610" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/>
+  <text x="36" y="38" font-family="Microsoft JhengHei" font-size="16" font-weight="bold" fill="#000000">[FIG_04] 語義穩定性、前後端隔離與四階段跨載體重建圖 (Ch. 7–8)</text>
+  <text x="1098" y="30" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">人類側流道 A 邏輯圖（描繪 Ch. 7–8 穩定性與相容性；圖件禁止進入流道 B）</text>
+  <text x="1098" y="46" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">Ch. 7 &amp; Ch. 8 / App. B, D–F, I–K | IIE Tier-1</text>
+  <rect x="24" y="68" width="224" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="136" y="89" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(一) 文明安全條件 (Ch. 7)</text>
+  <rect x="276" y="68" width="250" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="88" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(A) 兩類結構性侵蝕風險</text>
+  <rect x="554" y="68" width="260" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="684" y="88" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(B) 約束式語義演化三原則</text>
+  <rect x="842" y="68" width="256" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="970" y="88" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(C) 文明尺度優先反轉</text>
+  <polyline points="248,85 276,85" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="276,85 269,81 269,89" fill="#000000" stroke="none"/>
+  <polyline points="526,85 554,85" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="554,85 547,81 547,89" fill="#000000" stroke="none"/>
+  <polyline points="814,85 842,85" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="842,85 835,81 835,89" fill="#000000" stroke="none"/>
+  <rect x="276" y="118" width="250" height="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="135" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 「語義漂移」(I-04-026)</text>
+  <text x="401" y="149" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">非意圖累積偏移（高頻近似取代承諾）</text>
+  <rect x="276" y="170" width="250" height="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="401" y="187" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 「語義劫持」</text>
+  <text x="401" y="201" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">目的導向重框定與排他性奪取</text>
+  <polyline points="264,85 264,191 276,191" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="276,191 269,187 269,195" fill="#000000" stroke="none"/>
+  <polyline points="264,139 276,139" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="276,139 269,135 269,143" fill="#000000" stroke="none"/>
+  <polyline points="401,160 401,170" fill="none" stroke="#000000" stroke-width="1.6"/>
+  <polygon points="401,170 397,163 405,163" fill="#000000" stroke="none"/>
+  <rect x="554" y="118" width="260" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="684" y="135" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 邊界先於內容（先定輪廓型態範圍）</text>
+  <rect x="554" y="154" width="260" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="684" y="171" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(2) 來源「可追溯性」(I-04-035)</text>
+  <rect x="554" y="190" width="260" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="684" y="207" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 跨時間一致性檢核（非靜態凍結）</text>
+  <polyline points="542,85 542,204 554,204" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="554,204 547,200 547,208" fill="#000000" stroke="none"/>
+  <polyline points="542,132 554,132" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="554,132 547,128 547,136" fill="#000000" stroke="none"/>
+  <polyline points="542,168 554,168" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="554,168 547,164 547,172" fill="#000000" stroke="none"/>
+  <rect x="842" y="118" width="256" height="42" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="970" y="135" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">先確保長期「語義穩定性」</text>
+  <text x="970" y="149" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">再於邊界內追求局部效能最佳化</text>
+  <rect x="842" y="170" width="256" height="48" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="970" y="183" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">穩定性≠靜止不變 (§7.2.3 三要件)：</text>
+  <text x="970" y="197" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">可識別性＋可追溯性＋可校準性</text>
+  <text x="970" y="211" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">支撐跨世代可修訂性與知識承接</text>
+  <polyline points="830,85 830,194 842,194" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="842,194 835,190 835,198" fill="#000000" stroke="none"/>
+  <polyline points="830,139 842,139" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="842,139 835,135 835,143" fill="#000000" stroke="none"/>
+  <rect x="24" y="238" width="1074" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="561" y="258" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">※ 單列可修訂、可否證之結構假說（非新增構成公理）：DP-8 來源多樣性防「表徵秩塌縮」(CAND-EXP-016) — 待 App. K 檢驗</text>
+  <line x1="24" y1="302" x2="1098" y2="302" stroke="#000000" stroke-width="2.0" stroke-dasharray="8,4"/>
+  <rect x="231" y="289" width="660" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="561" y="306" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">Ch. 8：跨輪廓型態垂直相容性 (v2.1 → v3.0) ＋ 前後端載體物理隔離 ＋ 跨載體水平四階段重建</text>
+  <rect x="24" y="336" width="224" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="136" y="358" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(二) 前後端載體物理隔離</text>
+  <rect x="276" y="336" width="240" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="396" y="349" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(1) 前端非語義採集載體</text>
+  <text x="396" y="363" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(OAIF v2.1 / 前理解輸入端)</text>
+  <text x="396" y="377" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">僅輸出經 S-Layer 驗證之</text>
+  <text x="396" y="391" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">V.A 五項工件與保留槽位</text>
+  <rect x="556" y="336" width="246" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="679" y="349" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(2) 「OAIF v3.0」語義核心</text>
+  <text x="679" y="363" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">具備內生語義／倫理／Axiom-0</text>
+  <text x="679" y="377" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">採「輪廓型態感知公理映射」</text>
+  <text x="679" y="391" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">判別可移交結構 vs. 內生起源</text>
+  <rect x="842" y="336" width="256" height="62" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="970" y="349" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(3) 後端唯讀語用轉譯載體</text>
+  <text x="970" y="363" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">(隔離之獨立工具類表達介面)</text>
+  <text x="970" y="377" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">僅單向面向外部意識體轉譯</text>
+  <text x="970" y="391" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">嚴禁回寫至前端採集檔案庫</text>
+  <polyline points="248,354 276,354" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="276,354 269,350 269,358" fill="#000000" stroke="none"/>
+  <polyline points="516,367 556,367" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="556,367 549,363 549,371" fill="#000000" stroke="none"/>
+  <polyline points="802,367 842,367" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="842,367 835,363 835,371" fill="#000000" stroke="none"/>
+  <polyline points="970,398 970,442 712,442" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="3,4"/>
+  <rect x="676" y="428" width="36" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <line x1="683" y1="434" x2="705" y2="450" stroke="#000000" stroke-width="2.2"/>
+  <line x1="705" y1="434" x2="683" y2="450" stroke="#000000" stroke-width="2.2"/>
+  <line x1="668" y1="422" x2="668" y2="462" stroke="#000000" stroke-width="2.8"/>
+  <text x="658" y="446" text-anchor="end" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">嚴禁「語義反向流動」(III-B-01-093)：後端與 v3.0 輸出於此截斷，絕不回寫前端 v2.1</text>
+  <rect x="24" y="474" width="224" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+  <text x="136" y="496" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11.5" font-weight="bold" fill="#000000">(三) 水平重建四階段 (DP-11)</text>
+  <rect x="24" y="518" width="224" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="136" y="530" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" fill="#000000">跨視窗／跨語系／跨載體遷移</text>
+  <text x="136" y="543" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" fill="#000000">不可顛倒順列錨定</text>
+  <text x="136" y="556" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10" fill="#000000">(防指令空間死鎖與工具誤觸)</text>
+  <rect x="276" y="474" width="186" height="88" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="369" y="493" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">Step 1</text>
+  <text x="369" y="507" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">「術語鎖」</text>
+  <text x="369" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(Terminology Locks)</text>
+  <text x="369" y="535" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">鎖定跨語系唯一映射</text>
+  <text x="369" y="549" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">與壓縮可逆性錨點</text>
+  <rect x="486" y="474" width="188" height="88" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="580" y="493" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">Step 2</text>
+  <text x="580" y="507" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">「正規化概念庫存清單」</text>
+  <text x="580" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(Inventory v1.1)</text>
+  <text x="580" y="535" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">純聲明式概念邊界</text>
+  <text x="580" y="549" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">零祈使控制語法</text>
+  <rect x="698" y="474" width="186" height="88" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="791" y="493" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">Step 3</text>
+  <text x="791" y="507" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">「論文哲學正文」</text>
+  <text x="791" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(Main Thesis)</text>
+  <text x="791" y="535" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">於固定邊界內載入</text>
+  <text x="791" y="549" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">公理推導與結構論證</text>
+  <rect x="908" y="474" width="190" height="88" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="1003" y="493" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">Step 4</text>
+  <text x="1003" y="507" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">「演算法與審計規格」</text>
+  <text x="1003" y="521" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">(Appendices B–K)</text>
+  <text x="1003" y="535" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">強制標註為純文本資料</text>
+  <text x="1003" y="549" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">絕非即時執行指令</text>
+  <polyline points="248,492 276,492" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="276,492 269,488 269,496" fill="#000000" stroke="none"/>
+  <polyline points="462,518 486,518" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="486,518 479,514 479,522" fill="#000000" stroke="none"/>
+  <polyline points="674,518 698,518" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="698,518 691,514 691,522" fill="#000000" stroke="none"/>
+  <polyline points="884,518 908,518" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="908,518 901,514 901,522" fill="#000000" stroke="none"/>
+  <rect x="24" y="594" width="224" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="136" y="614" text-anchor="middle" font-family="Microsoft JhengHei" font-size="11" font-weight="bold" fill="#000000">(四) 邊界崩塌級聯失效</text>
+  <rect x="276" y="594" width="190" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="371" y="614" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">準語義滲透／便利捷徑</text>
+  <rect x="490" y="594" width="184" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="582" y="614" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">不可逆語義污染</text>
+  <rect x="698" y="594" width="186" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="791" y="614" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">理解連續性隱性斷裂</text>
+  <rect x="908" y="594" width="190" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+  <text x="1003" y="614" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">跨世代偏差放大不可追溯</text>
+  <polyline points="248,611 276,611" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="276,611 269,607 269,615" fill="#000000" stroke="none"/>
+  <polyline points="466,611 490,611" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="490,611 483,607 483,615" fill="#000000" stroke="none"/>
+  <polyline points="674,611 698,611" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="698,611 691,607 691,615" fill="#000000" stroke="none"/>
+  <polyline points="884,611 908,611" fill="none" stroke="#000000" stroke-width="2.2"/>
+  <polygon points="908,611 901,607 901,615" fill="#000000" stroke="none"/>
+  <rect x="24" y="650" width="1074" height="38" fill="#FFFFFF" stroke="#000000" stroke-width="1.0" stroke-dasharray="5,3"/>
+  <text x="561" y="665" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">※ 單列可修訂、可否證之結構假說（非新增構成公理）：DP-10「獨立平行觀測節點」(CAND-EXP-015)</text>
+  <text x="561" y="679" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" fill="#000000">禁對平行來源過度同質化；實證僅以等總呼叫數跨模型差異作操作代理（不以品牌證成統計獨立），待 App. K §K.3 檢驗</text>
+  <rect x="24" y="704" width="1074" height="34" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  <text x="561" y="724" text-anchor="middle" font-family="Microsoft JhengHei" font-size="10.5" font-weight="bold" fill="#000000">正典支撐附錄映射：Appendix B (術語與不變項)  |  Appendix D–F (資料產出物件／邊界程序／審計檢核)  |  Appendix I–J (跨平臺適配)</text>
+  <text x="1098" y="774" text-anchor="end" font-family="Microsoft JhengHei" font-size="10" fill="#000000">FIG_04 | Strict SVG 1.1 (Visio 2016 Verified) | Pipeline A Human-Side Diagram | OAIF v2.0 Draft</text>
+</svg>

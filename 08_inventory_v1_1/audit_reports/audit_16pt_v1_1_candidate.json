@@ -1,0 +1,164 @@
+{
+  "schema_version": "oaif_ssci_16pt_audit_v2.1",
+  "generated_at": "2026-12-13 10:51:29",
+  "target_file": "oaif_inventory_v1_1_master_locks.xlsx",
+  "target_path": "C:\\OAIF_Project\\07_audit_logs\\v1_1_release_candidate\\locks_master\\oaif_inventory_v1_1_master_locks.xlsx",
+  "target_sha256_short": "99b346c48cd2",
+  "release_version": "v1.1",
+  "is_master_mode": true,
+  "raw_files_verified": 97,
+  "outline_carrier": {
+    "carrier_type": "v1.1_migration_manifest_json",
+    "carrier_path": "C:\\OAIF_Project\\07_audit_logs\\v1_1_release_candidate\\migration_manifest_v1_0_to_v1_1.json",
+    "carrier_sha256_short": "6f0ba197df36"
+  },
+  "check5_prose_synonym_errata_exemptions_used": 0,
+  "sheet_names": [
+    "Terminology Locks",
+    "Usage Notes",
+    "Template Labels",
+    "Cross-Section Index",
+    "Remediation & Entropy Log"
+  ],
+  "total_data_rows": 4585,
+  "summary": {
+    "pass_count": 16,
+    "warn_count": 0,
+    "fail_count": 0,
+    "overall_verdict": "PASS",
+    "vi3_gate_status": "READY (ALL GATES CLEARED)",
+    "vi3_gate_reason": "Sections I–V 全數收斂且 16 點稽核全數通過，已滿足編撰 Section VI.3 前置門檻！",
+    "sections_i_to_v_covered": 84,
+    "sections_i_to_v_total": 84
+  },
+  "checks": [
+    {
+      "check_no": 1,
+      "name": "Schema completeness",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "9 欄結構完整且具標準工作表 'Terminology Locks'。",
+      "samples": []
+    },
+    {
+      "check_no": 2,
+      "name": "Exact 9-column order",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "欄位順序嚴格符合 v1.2+ 9 欄規範與 Cols 3–5 核心三元組不變量。",
+      "samples": []
+    },
+    {
+      "check_no": 3,
+      "name": "Missing Lock IDs",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "零缺漏 Lock ID。",
+      "samples": []
+    },
+    {
+      "check_no": 4,
+      "name": "Duplicate Lock IDs",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "全部 Lock ID 唯一無重複。",
+      "samples": []
+    },
+    {
+      "check_no": 5,
+      "name": "EN ↔ ZH-TW symmetry",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "正向 EN→ZH 衝突: 0 組；反向 ZH→EN 未決重疊: 0 組（另有 64 組良性單複數 ＋ 21 組 AST 詞性白名單；v1.1 嚴格零修辭豁免模式 [ERR-EN-003..007 豁免數 = 0]）。",
+      "samples": []
+    },
+    {
+      "check_no": 6,
+      "name": "Abbreviation collisions",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "所有非 N/A 縮寫均嚴格遵守 1-to-1 不可變更綁定且章節標題列 Col 4 全為 N/A。",
+      "samples": []
+    },
+    {
+      "check_no": 7,
+      "name": "Synonym drift & forbidden words",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "Col 5 零命中禁用詞（語意/模因組/意識架構譯者/加工資訊）且核心術語錨點 100% 一致。",
+      "samples": []
+    },
+    {
+      "check_no": 8,
+      "name": "Cross-section inconsistency",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "跨章節完全一致，無重複冗餘列且 04_locks_raw\\ 全部 97 個原始檔均已完整追溯納入。",
+      "samples": []
+    },
+    {
+      "check_no": 9,
+      "name": "Native over-translation",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "未偵測到 OAIF 原生版本標記／識別符遭過度意譯或遺失。",
+      "samples": []
+    },
+    {
+      "check_no": 10,
+      "name": "Established under-translation",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "所有 Established terminology 均已提供正式繁中譯名，無翻譯不足。",
+      "samples": []
+    },
+    {
+      "check_no": 11,
+      "name": "Provisional terms falsely marked Confirmed",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "無任何暫定／待審詞條被誤標為 Confirmed。",
+      "samples": []
+    },
+    {
+      "check_no": 12,
+      "name": "Omitted Col 9 notes on boundary/yellow-zone terms",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "所有邊界／黃區／高漂移風險詞條皆已具名 Col 9 防漂移註記。",
+      "samples": []
+    },
+    {
+      "check_no": 13,
+      "name": "Usage Notes rows mixed into Terminology Locks",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "Sheet 1 'Terminology Locks' 未混入任何 Usage Notes 全域規則列。",
+      "samples": []
+    },
+    {
+      "check_no": 14,
+      "name": "Term notes misplaced in Usage Notes",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "Sheet 2 'Usage Notes' 嚴格遵守 2 欄 (Topic | Note) 規範（共 16 條全域規則），無個別詞條混入。",
+      "samples": []
+    },
+    {
+      "check_no": 15,
+      "name": "Non-standard placeholders or blank cells",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "所有儲存格均無空白、無非標準佔位符（如 '-' / 'TBD'）、狀態列舉 100% 合法且 Col 5 無內嵌（暫譯）贅字。",
+      "samples": []
+    },
+    {
+      "check_no": 16,
+      "name": "Legacy v1.1 merged note artifacts",
+      "status": "PASS",
+      "issue_count": 0,
+      "summary": "無任何 v1.1 舊版 8 欄結構或合併註記殘留。",
+      "samples": []
+    }
+  ]
+}

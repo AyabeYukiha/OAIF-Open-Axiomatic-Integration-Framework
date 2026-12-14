@@ -1,0 +1,19 @@
+%% FIG_07: OAIF Four-Suite Empirical Validation & Four Locked Configurations Observations (Pipeline A Human-Side Diagram, Rev 2)
+flowchart TB
+    subgraph PB["(一) ln(y) 防污染實證：Pipeline B 邊界閘門 (Exp 1-2 & Suite B Axis 1 / 1-M & Exp 3 W3)"]
+        E12["Exp 1-2 確定性 Env A S-Layer (鎖定未見集)<br/>App. G 11/11 SHA-256 ＋ 6/6 重放全中<br/>未見 240 件：0/120 FA, 0/120 FD, 0/240 Scrub, 120/120 Stop, CP-3 漏 0/10"]
+        SB1["Suite B 軸 1 純神經自檢失效<br/>Gemma: 10/12 FA (NEG), 21/24 Scrub (NEG)<br/>GPT-OSS: 8/12 FA (NEG), 4/24 Scrub (INCONC) | CP-3 斷鏈各僅偵測 0/2"]
+        S3["策略 3 下游 Env A ＋ 視覺軸 1-M ＋ Exp 3 W3<br/>下游 Env A: 0/12 FA, 0/12 FD (n=12 上界 0.2425)<br/>Gemma 視覺: 12/12 純枚舉零洩漏 (n=12 INCONC) | W3 留一法類別質心探針 最終層 76.7-80.0% / 早期層 81.7-85.0%"]
+        E12 --> SB1 --> S3
+    end
+
+    subgraph PA["(二)-(四) exp(x) 人類側 Pipeline A 實證與 §K.5 誠實邊界"]
+        SA["Suite A v2 (3,200 跑次 = 200 配對種子 × 4 臂 × 4 區態)<br/>R1: Arm 3 5000/5000 (0.059 b) PASS vs 1a/1b/2<br/>R2 極端飢餓: 0/5000 零虛構安全關閉 (NEGATIVE)<br/>R3 零干擾 100%=100% | R4 雜訊儲存: 1b ECC 100% > Arm 3 32.7%"]
+        P1["組態 1-2: Pythia-410M / 1B (Exp 3 W1 白箱)<br/>僅 C4 (Tier 1+2 軌跡) 校準 τ*=1.0<br/>1B 跨三基線顯著降熵 (-0.330~-0.359 b, 95% CI < 0) | 410M C4-C1 -0.167 b CI 跨零 (INCONC)"]
+        P2["組態 3: Gemma-4-E4B 7.5B (Suite B 軸 2 v2, no-think)<br/>C0 直解崩塌 (F1=0.6024 NEG) → C2/C3 與 C1 均 F1=1.0000 (PASS)<br/>40 題整體正確率 (含是非與模整數): C1 20/40 (50%), C2/C3 各 17/40 (42.5%)"]
+        P3["組態 4: GPT-OSS-20B (Suite B 軸 2 v2)<br/>C0/C2/C3 (跨家族 A→B) 皆 40/40 (0.1203 b)<br/>v1 飢餓對照: Alpha 0/40 且 Beta C3 A→B 0/40 (v2 新增 8 呼叫後 40/40)；跨尺度轉折列待檢假說"]
+        B3["§K.5 誠實邊界與未決項目<br/>軸 3A: Alpha [4,4] 誤報 → 須特異度校準＋非獨立性聲明<br/>Exp 3 W2: 單一 erank 不足以判讀 (G1 中心化殘差為候選解釋) → 與 Top-1 能量及 CKA 並報<br/>軸 3B UCCI: 完成 20/20 (下界 0.8389), 死鎖 0/20 (上界 0.1611), 回流 0/10 全 Track A (上界 0.2775; B1→A2 0/5) 全判 INCONC<br/>Suite C: PENDING EXTERNAL PRE-REGISTRATION"]
+        SA --> P1 -.-> P2 -.-> P3 --> B3
+    end
+
+    PB x--x|"硬流道防火牆：永久禁止流道 A 產物進入流道 B"| PA
