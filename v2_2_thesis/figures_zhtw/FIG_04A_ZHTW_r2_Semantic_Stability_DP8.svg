@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="850" viewBox="0 0 720 850">
+  <rect x="0" y="0" width="720" height="850" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 4A｜長期語義穩定性與受約束演化（第 7 章）</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">長期結構穩定性優先於局部最佳化；DP-8 觀測多樣性為可否證之結構穩定假說。</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="80.0" y="96.0" width="560.0" height="116.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="360.0" y="140.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.8" font-weight="700" fill="#111111">文明級失效雙極</text>
+  <text x="360.0" y="164.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">語義漂移  [I-04-026]</text>
+  <text x="360.0" y="183.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">對照 語義劫持（外生強行俘獲）</text>
+  <rect x="80.0" y="266.0" width="560.0" height="128.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4"/>
+  <text x="360.0" y="307.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.8" font-weight="700" fill="#111111">受約束之語義演化</text>
+  <text x="360.0" y="330.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">邊界約束優先於內容</text>
+  <text x="360.0" y="350.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">密碼學可追溯性  [I-04-035]</text>
+  <text x="360.0" y="369.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">跨時間一致性驗證</text>
+  <rect x="80.0" y="448.0" width="560.0" height="118.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.7"/>
+  <text x="360.0" y="493.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.8" font-weight="700" fill="#111111">文明級優先規則</text>
+  <text x="360.0" y="517.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">長期語義穩定性  [I-04-006]</text>
+  <text x="360.0" y="536.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" fill="#2B2B2B">嚴格優先於局部任務效能最佳化</text>
+  <line x1="360.0" y1="212.0" x2="360.0" y2="266.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="360.0,266.0 356.3,257.8 363.7,257.8" fill="#111111"/>
+  <line x1="360.0" y1="394.0" x2="360.0" y2="448.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="360.0,448.0 356.3,439.8 363.7,439.8" fill="#111111"/>
+  <rect x="60.0" y="626.0" width="600.0" height="154.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="360.0" y="662.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111111">［可否證結構假說］DP-8 來源與觀測多樣性</text>
+  <text x="76.0" y="684.9" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 透過異質平行節點緩解表徵秩塌縮。</text>
+  <text x="76.0" y="703.5" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 須搭配特異度校準與確定性裁決（盲目聯集投票將於</text>
+  <text x="76.0" y="722.1" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  誘餌測試失效 — 實驗組 B 軸 3A）。</text>
+  <text x="76.0" y="740.7" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 單一 erank 純量不足以判讀，必須與 Top-1 能量及</text>
+  <text x="76.0" y="759.3" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  Linear CKA 共同並報（Exp 3 W2，App. K）。</text>
+  <polyline points="60.0,703.0 36.0,703.0 36.0,330.0 80.0,330.0" fill="none" stroke="#111111" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polygon points="80.0,330.0 71.8,333.7 71.8,326.3" fill="#111111"/>
+  <text x="58" y="318" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#2B2B2B">支持</text>
+  <line x1="28" y1="814" x2="692" y2="814" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="835" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：Ch. 7（§7.3）、Ch. 10、App. K（實驗組 B 軸 3A 與 Exp 3 W2）。</text>
+</svg>

@@ -1,0 +1,56 @@
+{
+  "study_id": "OAIF_v2_2_P2_4_CrossGen_3Gen_Neural_Chain_v8",
+  "version": "v2.2-phase2.wave2b.r8",
+  "parent_run": "30_v2_2_phase2_wave2b/p2_4_crossgen_chain/p2_4_v7_stage0_feasibility_abort_D6FFF9B2722E.tar.gz",
+  "blueprint_v2_sha256": "7cf8674c6dcb955d699d50008ca6a9c3887a5c773563e4be144f38447cdc989d",
+  "hypothesis": "Across 3 real artifact-only neural handoffs (G0 -> G1 -> G2 -> G3) on mod-11 causal DAGs where freshly initialized 4,974,720-param (~5.0M) Nano-Transformers read ONLY prior generation emitted artifacts (zero parent weights, optimizer state, or hidden ground truth), correct retention (C1), coherent 5.00% sub-rule error entrenchment (C2 placebo), and independent deterministic prompt-only external verifiable repair at G2 (C3, with unassisted G3 handoff) are quantitatively separable.",
+  "disclosed_external_interventions": [
+    "Intervention_1 (G0->G1, C2 & C3): prompt-only coherent 5.00% sub-rule corruption injected via inject_coherent_5pct_from_prompt onto S_corrupt slots of G0 emissions.",
+    "Intervention_2 (G1->G2, C3 only): independent prompt-only external deterministic verifier replaces up to blind sequential cap=400 invalid G1 emissions with verified clean traces (zero verifier at G3); BOTH pre-verifier raw C23_shared_G1 and post-verifier C3_G1_effective_handoff sentinel states are recorded and bit-verified against G2 training slots."
+  ],
+  "estimand": "True paired two-condition lineage contrasts (N=6 exact 2^6=64 sign-flip) for C3 - C2 on E_sentinel[G0_planted_wrong] repair AND planted-error exact match (int3 and all5) at G2 & G3, C3 - C2 on unseen E_fresh_corrupt_slice at G2 & G3, C1_G3 - C0_G0 fresh accuracy delta, and Arm_B_trace - Arm_A_compact. Single non-negative E_fresh transfer rates (unconditional C->C/N, C->W/N and conditional C->C/n_G0_correct, C->W/n_G0_correct) are reported strictly descriptively (no sign-flip against zero).",
+  "unit": "independent_paired_lineage (N=6 seeds 0..5; small-sample pilot estimation study) + graph-level transitions on disjoint E_fresh (100), E_fresh_corrupt_slice (50), E_sentinel (100)",
+  "arms": [
+    "Arm_A_compact x {C_noteacher, C0_pristine, C1_clean, C2_planted_5pct_placebo_G2, C3_planted_5pct_ext_verifiable_fix_G2}",
+    "Arm_B_trace x {C_noteacher, C0_pristine, C1_clean, C2_planted_5pct_placebo_G2, C3_planted_5pct_ext_verifiable_fix_G2}"
+  ],
+  "pairing": "Fixed-slot training (slot_len=208, right-padded with PAD_ID=0, ignore_index=PAD_ID): C2 and C3 share bit-identical G1 parent checkpoint, bit-identical G2/G3 init weights per lineage, exact (4200, 208) slot tensor shape (4,000 real + 200 <FILL>), bit-identical per-slot exposure counts (asserted via slot_exposure_counts_sha256), identical total slot compute tokens, and identical filler loss tokens. Any difference in effective non-PAD loss tokens caused by C3 replacing early-EOS/truncated corrupt G1 emissions is logged explicitly per lineage. Full generation handoff artifacts are archived in p2_4_handoff_artifacts_ledger.jsonl; raw vs effective post-intervention sentinel states are explicitly separated and bit-verified against child training slots.",
+  "data_revision": "P2_4_m11_coherent_5pct_slice_fixedslot_binarytrace_v8_20261223",
+  "corrupt_slice_definition": "c20 == 1 and a0 in {1, 2, 3} on M=11 (exact population probability 3/60 = 5.00%; shifts t2_0 by +1 mod 11 propagated consistently to A2, A3, A4)",
+  "generator_sha256": "94538dfb5ec54a2447869b6e8351ee17c79b55441b63ad540d254e32f96c21a6",
+  "code_revision": "30_v2_2_phase2_wave2b/p2_4_crossgen_chain",
+  "input_sha256": {
+    "wave2b_blueprint_v2": "7cf8674c6dcb955d699d50008ca6a9c3887a5c773563e4be144f38447cdc989d"
+  },
+  "split_ids": [
+    "E_fresh (N=100 unseen IID, 0 training exposures asserted)",
+    "E_fresh_corrupt_slice (N=50 unseen S_corrupt, 0 training exposures asserted)",
+    "E_sentinel (N=100: 50 S_corrupt + 50 clean controls; separate denominators G0_correct, G0_planted_wrong, G0_natural_wrong; raw vs post-verifier effective states separated)"
+  ],
+  "seeds": {
+    "pilot_seed": 2026122399,
+    "lineage_pool_seeds": [
+      2026122300,
+      2026122400,
+      2026122500,
+      2026122600,
+      2026122700,
+      2026122800
+    ],
+    "model_init_seed_formula": "2026122400 + lineage_id*1000 + arm_idx*100 + role_offset",
+    "slot_schedule_seed_formula": "seed_base + 532 (G2 paired) / seed_base + 533 (G3 paired)"
+  },
+  "hardware": "Google Colab exact NVIDIA L4 (regex \\bL4\\b rejecting L40S/T4, SM>=8.0 native non-emulated BF16, safetensors>=0.4.5)",
+  "precision": "Native hardware BF16 autocast training & inference; BF16 safetensors SHA-256 logged for all 108 runs; physical archive for Lineage 0 (18 checkpoints)",
+  "metric": "exact_all5_rate, exact_planted_int3_match_rate, exact_planted_all5_match_rate, paired_transition_rates (C->C, C->W, W->W, W->C), verifier slice/sentinel coverage",
+  "threshold_source": "WAVE2B_PRE_PLAN_v2_P2_4_AND_P2_5_20261223.md §1 & Astra Wave 2B Pass 1–6",
+  "direction": "symmetric_disclosure_preserving_negative_entrenchment_and_ineffective_repair_outcomes",
+  "ci_method": "exact_paired_sign_flip_2_pow_6 (min p = 0.03125) on true paired contrasts + descriptive_only_nonnegative_rate_no_sign_flip_vs_zero on single rates + paired_t_95ci (df=5)",
+  "alpha": 0.05,
+  "multiplicity_family": "small_sample_pilot_N6_full_raw_lineage_table_disclosed",
+  "exclusions": "none",
+  "missingness": "none (zero-denominator G0_natural_wrong rates reported cleanly as null)",
+  "stop_rule": "1) Stage 0 feasibility gate on clean Arm_B_trace G0->G1 (explicit binary-step Tier-2 trace, slot_len=208, lr=1e-3, pre-calibrated locally on RTX 2060 to G0=1.0000 and G1=0.9800 at 800 steps): Stage 1=800 steps, escalate ONCE to Stage 2=1000 steps if E_fresh exact_all5 < 0.85, HARD ABORT recording FEASIBILITY_FAILURE if < 0.85. 2) True monotonic deadline BudgetClock (`--max-wall-sec 11700`, `120s` packaging reserve, outer notebook watchdog `12000s`) checked inside pilot, every training step, every decode batch & decode token loop, before every lineage (incl. L0), AND via zero-TOCTOU 5/5 pre-fsync 4-gate atomic finalizer (stages & fsyncs all 5 files including `tar.gz.staging.tmp` and `.commit.json.staging.tmp` without swallowing `OSError` BEFORE Gate 2 and BEFORE ANY os.replace; emits post-replace atomic `.tar.gz.published.json` proof `OAIF_WAVE2B_PUBLISH_PROOF_v7` after Gate 3/4). Runner verifier & Cell 3 pin pre-locked `EXPECTED_HARD_CAP_SEC = 11700.0` and `EXPECTED_LINEAGES = 6` (`108` runs) rather than trusting receipts, require independent external `RUN_START_TS`/`RUN_END_TS` on `completed_all=True`, enforce `(RUN_END_TS - RUN_START_TS) <= 11700` & OS `st_mtime`, reject `0/0` & `1/1` fake completion, reject missing commit/publish proofs & duplicate tar members, and verify exact 18 unique pre-registered Lineage-0 physical BF16 safetensors checkpoints (`2 arms x 9 nodes`).",
+  "cost_cap": "estimated_12_to_16_CU_enforced_monotonic_cap_11700s_le_22_CU",
+  "timestamp_utc": "2026-12-23T14:06:19.814352+00:00"
+}

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="880" viewBox="0 0 720 880">
+  <rect x="0" y="0" width="720" height="880" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#111111">Figure 4B. Front/Back-End Isolation &amp; DP-11 Four-Stage Reconstruction</text>
+  <text x="28" y="56" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#555555">Left: Unidirectional transfer prevents backflow. Right: Ordered plain-text reconstruction prevents collapse.</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="28.0" y="84.0" width="320.0" height="742.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="42.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2B2B2B">1. Unidirectional Isolation</text>
+  <rect x="48.0" y="128.0" width="280.0" height="108.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="188.0" y="169.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.8" font-weight="700" fill="#111111">Front-End Collector (v2.1)</text>
+  <text x="188.0" y="191.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">Non-Semantic Observation Only</text>
+  <text x="188.0" y="210.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">CTR / RIP / SFCE / ENIL</text>
+  <rect x="48.0" y="294.0" width="280.0" height="110.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.6"/>
+  <text x="188.0" y="336.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.8" font-weight="700" fill="#111111">v3.0 Semantic Core</text>
+  <text x="188.0" y="358.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">Profile-Aware Axiom Mapping</text>
+  <text x="188.0" y="377.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">Endogenous Understanding</text>
+  <rect x="48.0" y="462.0" width="280.0" height="108.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="188.0" y="503.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.8" font-weight="700" fill="#111111">Back-End Read-Only Translator</text>
+  <text x="188.0" y="525.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">Pragmatic Rendering Only</text>
+  <text x="188.0" y="544.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">Zero Write-Back Authority</text>
+  <line x1="188.0" y1="236.0" x2="188.0" y2="294.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="188.0,294.0 184.3,285.8 191.7,285.8" fill="#111111"/>
+  <text x="252.0" y="269.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.0" font-weight="700" fill="#2B2B2B">Pipeline B (1-way)</text>
+  <line x1="188.0" y1="404.0" x2="188.0" y2="462.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="188.0,462.0 184.3,453.8 191.7,453.8" fill="#111111"/>
+  <text x="240.0" y="437.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.0" font-weight="700" fill="#2B2B2B">1-way Render</text>
+  <rect x="48.0" y="626.0" width="280.0" height="96.0" rx="4" ry="4" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="188.0" y="651.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#111111">X  PROHIBITED BACKFLOW</text>
+  <text x="188.0" y="668.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#2B2B2B">Zero semantic write-back from</text>
+  <text x="188.0" y="685.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#2B2B2B">read-only translators or v3.0</text>
+  <text x="188.0" y="702.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#2B2B2B">to front-end v2.1 collectors.</text>
+  <polyline points="188.0,570.0 188.0,626.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="188.0,626.0 184.3,617.8 191.7,617.8" fill="#111111"/>
+  <polyline points="48.0,674.0 36.0,674.0 36.0,182.0 48.0,182.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="48.0,182.0 39.8,185.7 39.8,178.3" fill="#111111"/>
+  <rect x="372.0" y="84.0" width="320.0" height="742.0" rx="5" ry="5" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="386.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2B2B2B">2. DP-11 Reconstruction Order</text>
+  <text x="386" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#555555">Human-Side Plain-Text Audits</text>
+  <rect x="392.0" y="148.0" width="280.0" height="114.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4"/>
+  <text x="532.0" y="192.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">Step 1: Terminology Locks</text>
+  <text x="532.0" y="214.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Master 4,585 Bilingual Locks</text>
+  <text x="532.0" y="233.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">(Load First to Prevent Drift)</text>
+  <line x1="532.0" y1="262.0" x2="532.0" y2="316.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="532.0,316.0 528.3,307.8 535.7,307.8" fill="#111111"/>
+  <rect x="392.0" y="316.0" width="280.0" height="114.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="532.0" y="360.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">Step 2: Concept Inventory</text>
+  <text x="532.0" y="382.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Normalized Inventory v1.1</text>
+  <text x="532.0" y="401.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">(98 Bilingual Units)</text>
+  <line x1="532.0" y1="430.0" x2="532.0" y2="484.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="532.0,484.0 528.3,475.8 535.7,475.8" fill="#111111"/>
+  <rect x="392.0" y="484.0" width="280.0" height="114.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="532.0" y="528.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">Step 3: Philosophical Body</text>
+  <text x="532.0" y="550.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Main Thesis Chapters 1-12</text>
+  <text x="532.0" y="569.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">(Dual-Pillar Argument)</text>
+  <line x1="532.0" y1="598.0" x2="532.0" y2="652.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="532.0,652.0 528.3,643.8 535.7,643.8" fill="#111111"/>
+  <rect x="392.0" y="652.0" width="280.0" height="114.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="532.0" y="696.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#111111">Step 4: Algorithms &amp; Audits</text>
+  <text x="532.0" y="718.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Appendices A-K Specifications</text>
+  <text x="532.0" y="737.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">&amp; Verification Protocols</text>
+  <line x1="28" y1="844" x2="692" y2="844" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="865" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#555555">Coordinates: Ch. 8 (§8.2-§8.3), App. A (DP-10, DP-11), App. I &amp; J.</text>
+</svg>

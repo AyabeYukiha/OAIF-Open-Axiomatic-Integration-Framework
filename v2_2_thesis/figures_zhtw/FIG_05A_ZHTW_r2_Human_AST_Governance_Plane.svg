@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="850" viewBox="0 0 720 850">
+  <rect x="0" y="0" width="720" height="850" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 5A｜人類端治理平面（Section IV 與 Appendix H）</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">人類 AST 嚴格運作於 v2.1 工具類模組外部，獨立承擔 100% 概念著作權與倫理出版問責。</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="76.0" y="96.0" width="568.0" height="186.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="360.0" y="155.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Section IV.A — 治理物件（不可變正典識別碼）</text>
+  <text x="360.0" y="179.5" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.8" fill="#2B2B2B">AST_CONFIG</text>
+  <text x="360.0" y="199.3" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.8" fill="#2B2B2B">TERM_ENTRY   |   ABBREV_LOCK</text>
+  <text x="360.0" y="219.1" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.8" fill="#2B2B2B">UCCI_FRAME   |   SSCI_REPORT</text>
+  <text x="360.0" y="238.9" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.8" fill="#2B2B2B">LIT_R0_ENTRY   |   UCCI_MG-HGPI</text>
+  <rect x="76.0" y="338.0" width="568.0" height="186.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4"/>
+  <text x="360.0" y="398.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Section IV.B — 確定性 HGPI 程序介面  [V11-001]</text>
+  <text x="360.0" y="421.8" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.5" fill="#2B2B2B">HGPI-UCCI-INIT</text>
+  <text x="360.0" y="441.2" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.5" fill="#2B2B2B">HGPI-TMA-REGISTER</text>
+  <text x="360.0" y="460.8" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.5" fill="#2B2B2B">HGPI-SSCI-CHECK（16 項確定性檢核）</text>
+  <text x="360.0" y="480.2" text-anchor="middle" font-family="Consolas, 'Microsoft JhengHei', monospace" font-size="13.5" fill="#2B2B2B">HGPI-LIT-R0-ADD</text>
+  <rect x="76.0" y="580.0" width="568.0" height="204.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.8"/>
+  <text x="360.0" y="649.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#111111">人類 AST — 意識架構校準者  [I-OV-026]</text>
+  <text x="92.0" y="673.1" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" fill="#2B2B2B">• 嚴格屬於人類治理主體（絕非 AI 模組）。</text>
+  <text x="92.0" y="692.3" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" fill="#2B2B2B">• 執行語義校準、術語鎖終簽與文明邊界標記。</text>
+  <text x="92.0" y="711.5" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" fill="#2B2B2B">• 獨立保有 100% 概念著作權、理論裁決權與</text>
+  <text x="92.0" y="730.7" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" fill="#2B2B2B">  倫理出版問責地位（Section VI.1.1；App. H）。</text>
+  <line x1="360.0" y1="282.0" x2="360.0" y2="338.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="360.0,338.0 356.3,329.8 363.7,329.8" fill="#111111"/>
+  <line x1="360.0" y1="524.0" x2="360.0" y2="580.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="360.0,580.0 356.3,571.8 363.7,571.8" fill="#111111"/>
+  <line x1="28" y1="814" x2="692" y2="814" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="835" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：Ch. 9（§9.2）、App. H（§H.1–H.2）。後人類轉換備註（§9.4.6）於 v2.1 下明示為非運作條款。</text>
+</svg>

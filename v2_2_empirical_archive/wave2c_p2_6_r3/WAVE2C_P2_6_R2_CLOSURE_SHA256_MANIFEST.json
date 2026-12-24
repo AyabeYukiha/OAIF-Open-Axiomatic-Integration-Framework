@@ -1,0 +1,60 @@
+{
+  "manifest_id": "OAIF_v2_2_Phase2_Wave2C_P2_6_PostExecution_R2_Documentation_Closure_Manifest",
+  "timestamp_utc": "2026-12-24T04:39:50.713997+00:00",
+  "file_count": 4,
+  "package_root_sha256": "cc3cb5cde69d32c718572fa101fadd4562c6ad7c18ffcb2f237743201092b11f",
+  "frozen_20_baselines_verified": {
+    "27_core": "64/64 (root=F3E01385118F)",
+    "28_wave2a_r2": "13/13 (root=770A68647ED4, manifest=521CBDB4AFF2)",
+    "29_wave2a_r3": "7/7 (root=14292F97D043, manifest=9E4EF7F7AAB1)",
+    "26_errata5_e5": "30C003F33967",
+    "20_pass1": "150/150",
+    "21_hf_staging": {
+      "model_OAIF-Nano-19M-Tier0-Compact": "5/5",
+      "model_OAIF-Nano-19M-Tier12-IIE-Decomp": "5/5",
+      "model_OAIF-Qwen25VL3B-Vision-Boundary-LoRA-v2": "5/5",
+      "dataset_OAIF-Empirical-Bench-v2": "82/82",
+      "space_OAIF-SLayer-Deterministic-Auditor": "5/5"
+    },
+    "30_wave2b_prelock": "9/9 (root=BF0968BDDD24, manifest=4EC2596556CC)",
+    "30_wave2b_pass1_complete": "24/24 (root=70E53FAEB028, manifest=DEFF457B4E5C)",
+    "30_p25_merged_10model": "3/3 (root=B9626A96E769, manifest=8C9473412F19)",
+    "30_wave2b_r2_closure": "4/4 (root=2F466FA345CF, manifest=E2E7B5A8B2ED)",
+    "30_wave2b_r3_closure": "4/4 (root=5CB4EFF1F8A1, manifest=3D7CDB0F3A50)",
+    "31_wave2c_p26_v1_frozen": "16/16 (root=88C2E0580C46, manifest=4D82D9D55E31)",
+    "32_wave2c_p26_v2_frozen": "16/16 (root=5FC52AF007C9, manifest=0A0BD119727B)",
+    "33_wave2c_p26_v3_frozen": "16/16 (root=5F22EC4CC014, manifest=481712D55E8D)",
+    "34_wave2c_p26_v4_frozen": "16/16 (root=600B3DBC01E2, manifest=AF4844745B0C)",
+    "35_wave2c_p26_v5_frozen": "16/16 (root=B9AC26A5A63B, manifest=F73100FE8326)",
+    "36_wave2c_p26_v6_frozen": "16/16 (root=27D47216AAFC, manifest=A75EF637C663)",
+    "37_wave2c_p26_v7_frozen": "16/16 (root=D35421136D1A, manifest=CAB3D3F15D37)",
+    "38_wave2c_p26_v7_errata1_frozen": "16/16 (root=439F0F027236, manifest=3C7DAD6E1EE8)",
+    "39_wave2c_p26_results_pass1_frozen": "28/28 (root=B83689C8A116, manifest=B319980C8D1B)"
+  },
+  "post01_04_and_18row_verification": {
+    "stratum_18_rows_raw_ledger_verified": true,
+    "separated_endpoint_A_and_B_verified": true,
+    "post01_04_documentation_invariants_passed": true
+  },
+  "pyc_count_15_checked_dirs": 0,
+  "raw_forbidden_term_byte_hits_all_files": 0,
+  "zero_0x08_backspace_bytes_all_text_files": 0,
+  "files": {
+    "TO_ASTRA_WAVE2C_P2_6_POSTEXEC_R2_CLOSURE_20261224.md": {
+      "bytes": 6322,
+      "sha256": "fdac4a76b345344ecfb92faf443206c8416db15dae811fd4329e0a7bf3da577b"
+    },
+    "WAVE2C_P2_6_POST_EXECUTION_RESULTS_REPORT_R2_20261224.md": {
+      "bytes": 17918,
+      "sha256": "519e951086aa1910801c7c34cf412ef354c119ceb7ad4c6e98e7d5df7d5e1e45"
+    },
+    "WAVE2C_P2_6_STRATUM_18ROW_SUPPLEMENT_R2.json": {
+      "bytes": 23751,
+      "sha256": "aee17c98e03fc47ad8231933988e7465aa6e646bd5c80ed3380d95a719ed4454"
+    },
+    "verify_and_seal_wave2c_p2_6_r2.py": {
+      "bytes": 19749,
+      "sha256": "b906d987688bfa1b9f98559433bc8dd764f4a582695b21ff5147ab7053519359"
+    }
+  }
+}

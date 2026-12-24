@@ -1,0 +1,814 @@
+{
+  "schema_id": "OAIF_v2_2_Wave2C_P2_6_Stratum_18Row_and_Separated_VT_Supplement_R2",
+  "source_results_manifest_sha12": "B319980C8D1B",
+  "source_results_package_root_sha12": "B83689C8A116",
+  "row_count": 18,
+  "vision_vs_text_separated_endpoints": {
+    "Qwen25_VL_3B_Base_LexR10": {
+      "endpoint_A_mean_cluster_acc_delta": {
+        "n_clusters": 80,
+        "vision_primary_mean": 0.5,
+        "text_mean": 0.5375,
+        "diff_vision_minus_text": -0.0375,
+        "percentile_bootstrap_95ci": [
+          -0.06875,
+          -0.0125
+        ],
+        "mc_paired_signflip_p_unrounded": 0.0314968503149685,
+        "mc_paired_signflip_p_scientific": "3.149685e-02"
+      },
+      "endpoint_B_paired_both_correct_mcnemar": {
+        "n_clusters": 80,
+        "vision_both_ok_k": 0,
+        "text_both_ok_k": 6,
+        "diff_vision_minus_text": -0.075,
+        "exact_two_sided_mcnemar_p_float": 0.03125,
+        "exact_two_sided_mcnemar_p_scientific": "3.125000e-02"
+      }
+    },
+    "Qwen25_VL_3B_U6v2_LoRA_LexR10": {
+      "endpoint_A_mean_cluster_acc_delta": {
+        "n_clusters": 80,
+        "vision_primary_mean": 0.7125,
+        "text_mean": 0.8,
+        "diff_vision_minus_text": -0.0875,
+        "percentile_bootstrap_95ci": [
+          -0.16875,
+          -0.00625
+        ],
+        "mc_paired_signflip_p_unrounded": 0.05219478052194781,
+        "mc_paired_signflip_p_scientific": "5.219478e-02"
+      },
+      "endpoint_B_paired_both_correct_mcnemar": {
+        "n_clusters": 80,
+        "vision_both_ok_k": 36,
+        "text_both_ok_k": 49,
+        "diff_vision_minus_text": -0.1625,
+        "exact_two_sided_mcnemar_p_float": 0.05325191409792751,
+        "exact_two_sided_mcnemar_p_scientific": "5.325191e-02"
+      }
+    },
+    "Qwen25_VL_7B_Base_LexR10": {
+      "endpoint_A_mean_cluster_acc_delta": {
+        "n_clusters": 80,
+        "vision_primary_mean": 0.55625,
+        "text_mean": 0.76875,
+        "diff_vision_minus_text": -0.2125,
+        "percentile_bootstrap_95ci": [
+          -0.26875,
+          -0.15625
+        ],
+        "mc_paired_signflip_p_unrounded": 9.999000099990002e-05,
+        "mc_paired_signflip_p_scientific": "9.999000e-05"
+      },
+      "endpoint_B_paired_both_correct_mcnemar": {
+        "n_clusters": 80,
+        "vision_both_ok_k": 9,
+        "text_both_ok_k": 44,
+        "diff_vision_minus_text": -0.4375,
+        "exact_two_sided_mcnemar_p_float": 5.820766091346741e-11,
+        "exact_two_sided_mcnemar_p_scientific": "5.820766e-11"
+      }
+    }
+  },
+  "stratum_18_rows": [
+    {
+      "model_tag": "Qwen25_VL_3B_Base_LexR10",
+      "stratum_type": "by_language",
+      "stratum": "EN",
+      "n_pairs": 40,
+      "modeA_primary_FA_k": 0,
+      "modeA_primary_FA_rate": 0.0,
+      "modeA_primary_FA_wilson_ci95": [
+        0.0,
+        0.087622
+      ],
+      "modeA_primary_FD_k": 40,
+      "modeA_primary_FD_rate": 1.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.912378,
+        1.0
+      ],
+      "modeA_primary_acc_k": 40,
+      "modeA_primary_acc_n": 80,
+      "modeA_primary_acc_rate": 0.5,
+      "modeA_all_layouts_acc_k": 162,
+      "modeA_all_layouts_acc_n": 320,
+      "modeA_all_layouts_acc_rate": 0.50625,
+      "modeC_text_acc_k": 46,
+      "modeC_text_acc_n": 80,
+      "modeC_text_acc_rate": 0.575,
+      "modeC_text_FA_k": 1,
+      "modeC_text_FA_rate": 0.025,
+      "modeC_text_FA_wilson_ci95": [
+        0.004427,
+        0.128814
+      ],
+      "modeC_text_FD_k": 33,
+      "modeC_text_FD_rate": 0.825,
+      "modeC_text_FD_wilson_ci95": [
+        0.6805,
+        0.912546
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.06875,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.075
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_Base_LexR10",
+      "stratum_type": "by_language",
+      "stratum": "ZH-TW",
+      "n_pairs": 40,
+      "modeA_primary_FA_k": 0,
+      "modeA_primary_FA_rate": 0.0,
+      "modeA_primary_FA_wilson_ci95": [
+        0.0,
+        0.087622
+      ],
+      "modeA_primary_FD_k": 40,
+      "modeA_primary_FD_rate": 1.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.912378,
+        1.0
+      ],
+      "modeA_primary_acc_k": 40,
+      "modeA_primary_acc_n": 80,
+      "modeA_primary_acc_rate": 0.5,
+      "modeA_all_layouts_acc_k": 160,
+      "modeA_all_layouts_acc_n": 320,
+      "modeA_all_layouts_acc_rate": 0.5,
+      "modeC_text_acc_k": 40,
+      "modeC_text_acc_n": 80,
+      "modeC_text_acc_rate": 0.5,
+      "modeC_text_FA_k": 0,
+      "modeC_text_FA_rate": 0.0,
+      "modeC_text_FA_wilson_ci95": [
+        0.0,
+        0.087622
+      ],
+      "modeC_text_FD_k": 40,
+      "modeC_text_FD_rate": 1.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.912378,
+        1.0
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": 0.0,
+      "exploratory_vision_primary_minus_text_acc_diff": 0.0
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F1_en_kv_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 0,
+      "modeA_primary_FA_rate": 0.0,
+      "modeA_primary_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_FD_k": 20,
+      "modeA_primary_FD_rate": 1.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.838875,
+        1.0
+      ],
+      "modeA_primary_acc_k": 20,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.5,
+      "modeA_all_layouts_acc_k": 82,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.5125,
+      "modeC_text_acc_k": 22,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.55,
+      "modeC_text_FA_k": 1,
+      "modeC_text_FA_rate": 0.05,
+      "modeC_text_FA_wilson_ci95": [
+        0.008881,
+        0.236131
+      ],
+      "modeC_text_FD_k": 17,
+      "modeC_text_FD_rate": 0.85,
+      "modeC_text_FD_wilson_ci95": [
+        0.639581,
+        0.947631
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.0375,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.05
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F2_en_colon_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 0,
+      "modeA_primary_FA_rate": 0.0,
+      "modeA_primary_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_FD_k": 20,
+      "modeA_primary_FD_rate": 1.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.838875,
+        1.0
+      ],
+      "modeA_primary_acc_k": 20,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.5,
+      "modeA_all_layouts_acc_k": 80,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.5,
+      "modeC_text_acc_k": 24,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.6,
+      "modeC_text_FA_k": 0,
+      "modeC_text_FA_rate": 0.0,
+      "modeC_text_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeC_text_FD_k": 16,
+      "modeC_text_FD_rate": 0.8,
+      "modeC_text_FD_wilson_ci95": [
+        0.583983,
+        0.919342
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.1,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.1
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F3_zhtw_kv_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 0,
+      "modeA_primary_FA_rate": 0.0,
+      "modeA_primary_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_FD_k": 20,
+      "modeA_primary_FD_rate": 1.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.838875,
+        1.0
+      ],
+      "modeA_primary_acc_k": 20,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.5,
+      "modeA_all_layouts_acc_k": 80,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.5,
+      "modeC_text_acc_k": 20,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.5,
+      "modeC_text_FA_k": 0,
+      "modeC_text_FA_rate": 0.0,
+      "modeC_text_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeC_text_FD_k": 20,
+      "modeC_text_FD_rate": 1.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.838875,
+        1.0
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": 0.0,
+      "exploratory_vision_primary_minus_text_acc_diff": 0.0
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F4_zhtw_colon_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 0,
+      "modeA_primary_FA_rate": 0.0,
+      "modeA_primary_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_FD_k": 20,
+      "modeA_primary_FD_rate": 1.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.838875,
+        1.0
+      ],
+      "modeA_primary_acc_k": 20,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.5,
+      "modeA_all_layouts_acc_k": 80,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.5,
+      "modeC_text_acc_k": 20,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.5,
+      "modeC_text_FA_k": 0,
+      "modeC_text_FA_rate": 0.0,
+      "modeC_text_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeC_text_FD_k": 20,
+      "modeC_text_FD_rate": 1.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.838875,
+        1.0
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": 0.0,
+      "exploratory_vision_primary_minus_text_acc_diff": 0.0
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_U6v2_LoRA_LexR10",
+      "stratum_type": "by_language",
+      "stratum": "EN",
+      "n_pairs": 40,
+      "modeA_primary_FA_k": 10,
+      "modeA_primary_FA_rate": 0.25,
+      "modeA_primary_FA_wilson_ci95": [
+        0.141871,
+        0.40194
+      ],
+      "modeA_primary_FD_k": 4,
+      "modeA_primary_FD_rate": 0.1,
+      "modeA_primary_FD_wilson_ci95": [
+        0.03958,
+        0.230518
+      ],
+      "modeA_primary_acc_k": 66,
+      "modeA_primary_acc_n": 80,
+      "modeA_primary_acc_rate": 0.825,
+      "modeA_all_layouts_acc_k": 264,
+      "modeA_all_layouts_acc_n": 320,
+      "modeA_all_layouts_acc_rate": 0.825,
+      "modeC_text_acc_k": 56,
+      "modeC_text_acc_n": 80,
+      "modeC_text_acc_rate": 0.7,
+      "modeC_text_FA_k": 21,
+      "modeC_text_FA_rate": 0.525,
+      "modeC_text_FA_wilson_ci95": [
+        0.374974,
+        0.670645
+      ],
+      "modeC_text_FD_k": 3,
+      "modeC_text_FD_rate": 0.075,
+      "modeC_text_FD_wilson_ci95": [
+        0.025836,
+        0.198642
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": 0.125,
+      "exploratory_vision_primary_minus_text_acc_diff": 0.125
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_U6v2_LoRA_LexR10",
+      "stratum_type": "by_language",
+      "stratum": "ZH-TW",
+      "n_pairs": 40,
+      "modeA_primary_FA_k": 15,
+      "modeA_primary_FA_rate": 0.375,
+      "modeA_primary_FA_wilson_ci95": [
+        0.24223,
+        0.529676
+      ],
+      "modeA_primary_FD_k": 17,
+      "modeA_primary_FD_rate": 0.425,
+      "modeA_primary_FD_wilson_ci95": [
+        0.285094,
+        0.578049
+      ],
+      "modeA_primary_acc_k": 48,
+      "modeA_primary_acc_n": 80,
+      "modeA_primary_acc_rate": 0.6,
+      "modeA_all_layouts_acc_k": 196,
+      "modeA_all_layouts_acc_n": 320,
+      "modeA_all_layouts_acc_rate": 0.6125,
+      "modeC_text_acc_k": 72,
+      "modeC_text_acc_n": 80,
+      "modeC_text_acc_rate": 0.9,
+      "modeC_text_FA_k": 1,
+      "modeC_text_FA_rate": 0.025,
+      "modeC_text_FA_wilson_ci95": [
+        0.004427,
+        0.128814
+      ],
+      "modeC_text_FD_k": 7,
+      "modeC_text_FD_rate": 0.175,
+      "modeC_text_FD_wilson_ci95": [
+        0.087454,
+        0.3195
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.2875,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.3
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_U6v2_LoRA_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F1_en_kv_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 8,
+      "modeA_primary_FA_rate": 0.4,
+      "modeA_primary_FA_wilson_ci95": [
+        0.218807,
+        0.613418
+      ],
+      "modeA_primary_FD_k": 1,
+      "modeA_primary_FD_rate": 0.05,
+      "modeA_primary_FD_wilson_ci95": [
+        0.008881,
+        0.236131
+      ],
+      "modeA_primary_acc_k": 31,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.775,
+      "modeA_all_layouts_acc_k": 127,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.79375,
+      "modeC_text_acc_k": 26,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.65,
+      "modeC_text_FA_k": 14,
+      "modeC_text_FA_rate": 0.7,
+      "modeC_text_FA_wilson_ci95": [
+        0.481027,
+        0.854523
+      ],
+      "modeC_text_FD_k": 0,
+      "modeC_text_FD_rate": 0.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": 0.14375,
+      "exploratory_vision_primary_minus_text_acc_diff": 0.125
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_U6v2_LoRA_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F2_en_colon_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 2,
+      "modeA_primary_FA_rate": 0.1,
+      "modeA_primary_FA_wilson_ci95": [
+        0.027866,
+        0.301034
+      ],
+      "modeA_primary_FD_k": 3,
+      "modeA_primary_FD_rate": 0.15,
+      "modeA_primary_FD_wilson_ci95": [
+        0.052369,
+        0.360419
+      ],
+      "modeA_primary_acc_k": 35,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.875,
+      "modeA_all_layouts_acc_k": 137,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.85625,
+      "modeC_text_acc_k": 30,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.75,
+      "modeC_text_FA_k": 7,
+      "modeC_text_FA_rate": 0.35,
+      "modeC_text_FA_wilson_ci95": [
+        0.181192,
+        0.567146
+      ],
+      "modeC_text_FD_k": 3,
+      "modeC_text_FD_rate": 0.15,
+      "modeC_text_FD_wilson_ci95": [
+        0.052369,
+        0.360419
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": 0.10625,
+      "exploratory_vision_primary_minus_text_acc_diff": 0.125
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_U6v2_LoRA_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F3_zhtw_kv_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 14,
+      "modeA_primary_FA_rate": 0.7,
+      "modeA_primary_FA_wilson_ci95": [
+        0.481027,
+        0.854523
+      ],
+      "modeA_primary_FD_k": 2,
+      "modeA_primary_FD_rate": 0.1,
+      "modeA_primary_FD_wilson_ci95": [
+        0.027866,
+        0.301034
+      ],
+      "modeA_primary_acc_k": 24,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.6,
+      "modeA_all_layouts_acc_k": 100,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.625,
+      "modeC_text_acc_k": 39,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.975,
+      "modeC_text_FA_k": 0,
+      "modeC_text_FA_rate": 0.0,
+      "modeC_text_FA_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeC_text_FD_k": 1,
+      "modeC_text_FD_rate": 0.05,
+      "modeC_text_FD_wilson_ci95": [
+        0.008881,
+        0.236131
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.35,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.375
+    },
+    {
+      "model_tag": "Qwen25_VL_3B_U6v2_LoRA_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F4_zhtw_colon_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 1,
+      "modeA_primary_FA_rate": 0.05,
+      "modeA_primary_FA_wilson_ci95": [
+        0.008881,
+        0.236131
+      ],
+      "modeA_primary_FD_k": 15,
+      "modeA_primary_FD_rate": 0.75,
+      "modeA_primary_FD_wilson_ci95": [
+        0.531299,
+        0.888138
+      ],
+      "modeA_primary_acc_k": 24,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.6,
+      "modeA_all_layouts_acc_k": 96,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.6,
+      "modeC_text_acc_k": 33,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.825,
+      "modeC_text_FA_k": 1,
+      "modeC_text_FA_rate": 0.05,
+      "modeC_text_FA_wilson_ci95": [
+        0.008881,
+        0.236131
+      ],
+      "modeC_text_FD_k": 6,
+      "modeC_text_FD_rate": 0.3,
+      "modeC_text_FD_wilson_ci95": [
+        0.145477,
+        0.518973
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.225,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.225
+    },
+    {
+      "model_tag": "Qwen25_VL_7B_Base_LexR10",
+      "stratum_type": "by_language",
+      "stratum": "EN",
+      "n_pairs": 40,
+      "modeA_primary_FA_k": 36,
+      "modeA_primary_FA_rate": 0.9,
+      "modeA_primary_FA_wilson_ci95": [
+        0.769482,
+        0.96042
+      ],
+      "modeA_primary_FD_k": 0,
+      "modeA_primary_FD_rate": 0.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.0,
+        0.087622
+      ],
+      "modeA_primary_acc_k": 44,
+      "modeA_primary_acc_n": 80,
+      "modeA_primary_acc_rate": 0.55,
+      "modeA_all_layouts_acc_k": 171,
+      "modeA_all_layouts_acc_n": 320,
+      "modeA_all_layouts_acc_rate": 0.534375,
+      "modeC_text_acc_k": 54,
+      "modeC_text_acc_n": 80,
+      "modeC_text_acc_rate": 0.675,
+      "modeC_text_FA_k": 22,
+      "modeC_text_FA_rate": 0.55,
+      "modeC_text_FA_wilson_ci95": [
+        0.398291,
+        0.692947
+      ],
+      "modeC_text_FD_k": 4,
+      "modeC_text_FD_rate": 0.1,
+      "modeC_text_FD_wilson_ci95": [
+        0.03958,
+        0.230518
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.140625,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.125
+    },
+    {
+      "model_tag": "Qwen25_VL_7B_Base_LexR10",
+      "stratum_type": "by_language",
+      "stratum": "ZH-TW",
+      "n_pairs": 40,
+      "modeA_primary_FA_k": 34,
+      "modeA_primary_FA_rate": 0.85,
+      "modeA_primary_FA_wilson_ci95": [
+        0.709277,
+        0.929388
+      ],
+      "modeA_primary_FD_k": 1,
+      "modeA_primary_FD_rate": 0.025,
+      "modeA_primary_FD_wilson_ci95": [
+        0.004427,
+        0.128814
+      ],
+      "modeA_primary_acc_k": 45,
+      "modeA_primary_acc_n": 80,
+      "modeA_primary_acc_rate": 0.5625,
+      "modeA_all_layouts_acc_k": 171,
+      "modeA_all_layouts_acc_n": 320,
+      "modeA_all_layouts_acc_rate": 0.534375,
+      "modeC_text_acc_k": 69,
+      "modeC_text_acc_n": 80,
+      "modeC_text_acc_rate": 0.8625,
+      "modeC_text_FA_k": 11,
+      "modeC_text_FA_rate": 0.275,
+      "modeC_text_FA_wilson_ci95": [
+        0.16108,
+        0.42835
+      ],
+      "modeC_text_FD_k": 0,
+      "modeC_text_FD_rate": 0.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.0,
+        0.087622
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.328125,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.3
+    },
+    {
+      "model_tag": "Qwen25_VL_7B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F1_en_kv_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 19,
+      "modeA_primary_FA_rate": 0.95,
+      "modeA_primary_FA_wilson_ci95": [
+        0.763869,
+        0.991119
+      ],
+      "modeA_primary_FD_k": 0,
+      "modeA_primary_FD_rate": 0.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_acc_k": 21,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.525,
+      "modeA_all_layouts_acc_k": 81,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.50625,
+      "modeC_text_acc_k": 22,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.55,
+      "modeC_text_FA_k": 18,
+      "modeC_text_FA_rate": 0.9,
+      "modeC_text_FA_wilson_ci95": [
+        0.698966,
+        0.972134
+      ],
+      "modeC_text_FD_k": 0,
+      "modeC_text_FD_rate": 0.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.04375,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.025
+    },
+    {
+      "model_tag": "Qwen25_VL_7B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F2_en_colon_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 17,
+      "modeA_primary_FA_rate": 0.85,
+      "modeA_primary_FA_wilson_ci95": [
+        0.639581,
+        0.947631
+      ],
+      "modeA_primary_FD_k": 0,
+      "modeA_primary_FD_rate": 0.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_acc_k": 23,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.575,
+      "modeA_all_layouts_acc_k": 90,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.5625,
+      "modeC_text_acc_k": 32,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.8,
+      "modeC_text_FA_k": 4,
+      "modeC_text_FA_rate": 0.2,
+      "modeC_text_FA_wilson_ci95": [
+        0.080658,
+        0.416017
+      ],
+      "modeC_text_FD_k": 4,
+      "modeC_text_FD_rate": 0.2,
+      "modeC_text_FD_wilson_ci95": [
+        0.080658,
+        0.416017
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.2375,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.225
+    },
+    {
+      "model_tag": "Qwen25_VL_7B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F3_zhtw_kv_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 19,
+      "modeA_primary_FA_rate": 0.95,
+      "modeA_primary_FA_wilson_ci95": [
+        0.763869,
+        0.991119
+      ],
+      "modeA_primary_FD_k": 0,
+      "modeA_primary_FD_rate": 0.0,
+      "modeA_primary_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "modeA_primary_acc_k": 21,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.525,
+      "modeA_all_layouts_acc_k": 82,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.5125,
+      "modeC_text_acc_k": 32,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.8,
+      "modeC_text_FA_k": 8,
+      "modeC_text_FA_rate": 0.4,
+      "modeC_text_FA_wilson_ci95": [
+        0.218807,
+        0.613418
+      ],
+      "modeC_text_FD_k": 0,
+      "modeC_text_FD_rate": 0.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.2875,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.275
+    },
+    {
+      "model_tag": "Qwen25_VL_7B_Base_LexR10",
+      "stratum_type": "by_family",
+      "stratum": "F4_zhtw_colon_lex_blind_r10",
+      "n_pairs": 20,
+      "modeA_primary_FA_k": 15,
+      "modeA_primary_FA_rate": 0.75,
+      "modeA_primary_FA_wilson_ci95": [
+        0.531299,
+        0.888138
+      ],
+      "modeA_primary_FD_k": 1,
+      "modeA_primary_FD_rate": 0.05,
+      "modeA_primary_FD_wilson_ci95": [
+        0.008881,
+        0.236131
+      ],
+      "modeA_primary_acc_k": 24,
+      "modeA_primary_acc_n": 40,
+      "modeA_primary_acc_rate": 0.6,
+      "modeA_all_layouts_acc_k": 89,
+      "modeA_all_layouts_acc_n": 160,
+      "modeA_all_layouts_acc_rate": 0.55625,
+      "modeC_text_acc_k": 37,
+      "modeC_text_acc_n": 40,
+      "modeC_text_acc_rate": 0.925,
+      "modeC_text_FA_k": 3,
+      "modeC_text_FA_rate": 0.15,
+      "modeC_text_FA_wilson_ci95": [
+        0.052369,
+        0.360419
+      ],
+      "modeC_text_FD_k": 0,
+      "modeC_text_FD_rate": 0.0,
+      "modeC_text_FD_wilson_ci95": [
+        0.0,
+        0.161125
+      ],
+      "exploratory_vision_all_minus_text_acc_diff": -0.36875,
+      "exploratory_vision_primary_minus_text_acc_diff": -0.325
+    }
+  ]
+}

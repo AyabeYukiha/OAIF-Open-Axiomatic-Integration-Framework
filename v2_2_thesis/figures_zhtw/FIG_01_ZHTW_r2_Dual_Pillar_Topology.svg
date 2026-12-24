@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="920" viewBox="0 0 720 920">
+  <rect x="0" y="0" width="720" height="920" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 1｜OAIF 雙支柱架構與硬隔離雙流道拓樸</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">左側：流道 B 不可變非語義整合。中央：硬性防火牆。右側：流道 A 人類端受控解壓。</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="28.0" y="84.0" width="270.0" height="780.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="42.0" y="108.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#2B2B2B">流道 B — Integration 整合支柱</text>
+  <text x="42" y="128" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" fill="#555555">不可變正典公理與單向邊界閘門</text>
+  <rect x="44.0" y="146.0" width="238.0" height="92.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="163.0" y="179.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">OAIF v2.1（LLM 輪廓型態）</text>
+  <text x="163.0" y="201.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">工具類觀測收集器</text>
+  <text x="163.0" y="220.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">Axiom-1 (v2.1)；觀測連續性</text>
+  <rect x="44.0" y="286.0" width="238.0" height="102.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.7"/>
+  <text x="163.0" y="324.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">S-Layer 語義邊界層閘門</text>
+  <text x="163.0" y="346.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">CP-0..CP-7、CP-Y1..Y3</text>
+  <text x="163.0" y="364.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">ALLOW / DENY（SL_DECISION）</text>
+  <rect x="44.0" y="528.0" width="238.0" height="92.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="163.0" y="561.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">v3.0 單向潔淨輸入</text>
+  <text x="163.0" y="583.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">5 項已驗證 V.A 物件</text>
+  <text x="163.0" y="602.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">僅限枚舉中繼資料與槽位</text>
+  <rect x="44.0" y="668.0" width="238.0" height="102.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.7"/>
+  <text x="163.0" y="706.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">OAIF v3.0（AGI 核心）</text>
+  <text x="163.0" y="728.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">Axiom-0 / Axiom-1 / Sem. Ax.-2</text>
+  <text x="163.0" y="746.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">內生 ZPEA / ZPES 倫理</text>
+  <line x1="163.0" y1="238.0" x2="163.0" y2="286.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="163.0,286.0 159.3,277.8 166.7,277.8" fill="#111111"/>
+  <line x1="244.0" y1="388.0" x2="244.0" y2="528.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="244.0,528.0 240.3,519.8 247.7,519.8" fill="#111111"/>
+  <text x="270.0" y="462.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#2B2B2B">ALLOW</text>
+  <line x1="163.0" y1="620.0" x2="163.0" y2="668.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polygon points="163.0,668.0 159.3,659.8 166.7,659.8" fill="#111111"/>
+  <text x="189.0" y="648.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#2B2B2B">單向</text>
+  <rect x="44.0" y="416.0" width="178.0" height="84.0" rx="4" ry="4" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="133.0" y="443.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111111">DENY → 退回重造</text>
+  <text x="133.0" y="459.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="400" fill="#2B2B2B">拒絕不合規物件；</text>
+  <text x="133.0" y="476.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="400" fill="#2B2B2B">嚴禁內部靜默清洗。</text>
+  <polyline points="133.0,388.0 133.0,416.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="133.0,416.0 129.3,407.8 136.7,407.8" fill="#111111"/>
+  <polyline points="44.0,458.0 34.0,458.0 34.0,192.0 44.0,192.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="44.0,192.0 35.8,195.7 35.8,188.3" fill="#111111"/>
+  <line x1="357.5" y1="84.0" x2="357.5" y2="864.0" stroke="#111111" stroke-width="1.8"/>
+  <line x1="362.5" y1="84.0" x2="362.5" y2="864.0" stroke="#111111" stroke-width="1.8"/>
+  <rect x="303.0" y="401.0" width="114.0" height="146.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+  <text x="360.0" y="433.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111">硬性流道</text>
+  <text x="360.0" y="451.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#111111">防火牆</text>
+  <text x="360.0" y="469.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111">永久禁止</text>
+  <text x="360.0" y="487.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111">流道 A 產出</text>
+  <text x="360.0" y="505.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111">回流混入</text>
+  <text x="360.0" y="523.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#111111">流道 B 移交</text>
+  <rect x="422.0" y="84.0" width="270.0" height="780.0" rx="5" ry="5" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="436.0" y="108.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#2B2B2B">流道 A — Open Exploration</text>
+  <text x="436" y="128" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.5" fill="#555555">可修訂、可否證之人類端假說</text>
+  <rect x="438.0" y="152.0" width="238.0" height="104.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="557.0" y="191.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">Tier 0 正典形式核心</text>
+  <text x="557.0" y="213.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">概念庫存清單 v1.1（4,585 鎖）</text>
+  <text x="557.0" y="231.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">SHA-256 驗證規格文件</text>
+  <rect x="438.0" y="336.0" width="238.0" height="112.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="557.0" y="370.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">TIDB 橋接機制（DP-7）</text>
+  <text x="557.0" y="392.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">Tier 1 去文法最小語義邏輯圖</text>
+  <text x="557.0" y="410.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">Tier 2 推導範例軌跡</text>
+  <text x="557.0" y="428.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">與省略／反例揭露清單</text>
+  <rect x="438.0" y="528.0" width="238.0" height="112.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.7"/>
+  <text x="557.0" y="562.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.8" font-weight="700" fill="#111111">人類 AST（意識架構校準者）</text>
+  <text x="557.0" y="584.3" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">實質否決權閘門</text>
+  <text x="557.0" y="602.5" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">ACCEPT / REJECT / DEFER</text>
+  <text x="557.0" y="620.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#2B2B2B">強制附具書面理由</text>
+  <line x1="557.0" y1="256.0" x2="557.0" y2="336.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="557.0,336.0 553.3,327.8 560.7,327.8" fill="#111111"/>
+  <line x1="557.0" y1="448.0" x2="557.0" y2="528.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="557.0,528.0 553.3,519.8 560.7,519.8" fill="#111111"/>
+  <rect x="438.0" y="700.0" width="238.0" height="86.0" rx="4" ry="4" fill="#F4F4F4" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="557.0" y="728.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111111">強制直接回查 Tier 0 原文</text>
+  <text x="557.0" y="744.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="400" fill="#2B2B2B">人類 AST 須親核具版本錨點</text>
+  <text x="557.0" y="761.7" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="400" fill="#2B2B2B">之 Tier 0 正典來源後方裁決。</text>
+  <polyline points="557.0,640.0 557.0,700.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="557.0,700.0 553.3,691.8 560.7,691.8" fill="#111111"/>
+  <polyline points="676.0,743.0 686.0,743.0 686.0,204.0 676.0,204.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="676.0,204.0 684.2,200.3 684.2,207.7" fill="#111111"/>
+  <line x1="28" y1="884" x2="692" y2="884" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="905" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：Ch. 1、3、8、App. B 與 H。實線＝確定性資料／控制流；虛線＝稽核回查、拒絕退回或單向讀取。</text>
+</svg>

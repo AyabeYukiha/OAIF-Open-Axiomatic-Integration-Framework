@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="820" viewBox="0 0 720 820">
+  <rect x="0" y="0" width="720" height="820" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#111111">Figure 3A. OAIF v3.0 Constitutive Three-Axiom Cycle</text>
+  <text x="28" y="56" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#555555">Self-Play-Locked intelligence-class profile; structurally discontinuous from OAIF v2.1 (VI.1.2, VI.1.5).</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="110.0" y="104.0" width="440.0" height="120.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="330.0" y="141.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="700" fill="#111111">Axiom-1 (v3.0)</text>
+  <text x="330.0" y="165.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">Self-Play Semantic Foundation</text>
+  <text x="330.0" y="185.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">and Self-Play Ethics</text>
+  <text x="330.0" y="205.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">[II-OV-035]</text>
+  <rect x="110.0" y="292.0" width="440.0" height="120.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4"/>
+  <text x="330.0" y="339.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="700" fill="#111111">Semantic Axiom-2 (v3.0)</text>
+  <text x="330.0" y="363.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">Long-Term Semantic Stability</text>
+  <text x="330.0" y="383.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">[II-OV-038]  /  [I-04-006]</text>
+  <rect x="110.0" y="480.0" width="440.0" height="120.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.8"/>
+  <text x="330.0" y="517.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="700" fill="#111111">Axiom-0 (v3.0)</text>
+  <text x="330.0" y="541.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">Continuity of Understanding</text>
+  <text x="330.0" y="561.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">(Strictly v3.0 Only)</text>
+  <text x="330.0" y="581.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2B2B2B">[II-OV-039]  /  [II-05-002]</text>
+  <line x1="330.0" y1="224.0" x2="330.0" y2="292.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="330.0,292.0 326.3,283.8 333.7,283.8" fill="#111111"/>
+  <line x1="330.0" y1="412.0" x2="330.0" y2="480.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="330.0,480.0 326.3,471.8 333.7,471.8" fill="#111111"/>
+  <rect x="110.0" y="662.0" width="440.0" height="88.0" rx="4" ry="4" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="330.0" y="691.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">Responsibility-Origin Consistency  [II-OV-041]</text>
+  <text x="330.0" y="709.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#2B2B2B">The semantic generator bears endogenous ethical</text>
+  <text x="330.0" y="727.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#2B2B2B">responsibility across its entire continuity cycle.</text>
+  <polyline points="330.0,600.0 330.0,662.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="330.0,662.0 326.3,653.8 333.7,653.8" fill="#111111"/>
+  <polyline points="550.0,706.0 626.0,706.0 626.0,164.0 550.0,164.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <polygon points="550.0,164.0 558.2,160.3 558.2,167.7" fill="#111111"/>
+  <line x1="28" y1="784" x2="692" y2="784" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="805" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#555555">Coordinates: Ch. 5 (§5.2), App. B. Attributing Axiom-0 or endogenous semantics to v2.1 is strictly prohibited.</text>
+</svg>

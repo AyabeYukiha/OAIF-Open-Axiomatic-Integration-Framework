@@ -1,0 +1,191 @@
+{
+  "study_id": "OAIF_v2_2_P2_6_vision_lex_blind_r10_v7",
+  "timestamp_utc": "2026-12-24T03:22:55.265948+00:00",
+  "dataset_sha256": "117b2b88cc8d2366287027b7474ad8780e9af0617645af9ea2f5c54397555ac6",
+  "fonts": {
+    "latin_font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "cjk_font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "cjk_non_tofu_verified": true,
+    "cjk_distinct_glyph_hashes": 4
+  },
+  "prelocked_anti_shortcut_ceilings": {
+    "max_paired_14_surface_diff": 0.0,
+    "exact_surface_14feat_cv5": 0.5,
+    "exact_char_len_cv5": 0.5,
+    "exact_old_layout_rule": 0.5,
+    "exact_old_p23_fmt_rule": 0.5,
+    "exact_numeral_presence_rule": 0.5,
+    "max_en_suffix_rule": 0.55,
+    "max_word_freq_cv5_all_en_zh": 0.58,
+    "max_word_freq_lofo_all_en_zh": 0.58,
+    "max_char_1to2g_lr_all_en_zh": 0.6,
+    "max_char_1to3g_df_all_en_zh": 0.6,
+    "max_char_3to5g_lr_all_en_zh": 0.6,
+    "max_utf8_byte_1g_lr_all_en_zh": 0.6,
+    "max_utf8_byte_bg_lr_all_en_zh": 0.6,
+    "max_full_record_char_1to2g_lr_all_en_zh": 0.6,
+    "max_zh_colkey_overlap_cv5": 0.58,
+    "max_zh_colkey_overlap_lofo": 0.58,
+    "max_en_nondiff_fulltok_overlap_cv5": 0.58,
+    "max_en_nondiff_fulltok_overlap_lofo": 0.58,
+    "max_en_arbitrary_shared_trigram_cv5": 0.58,
+    "max_en_arbitrary_shared_trigram_lofo": 0.58,
+    "max_zh_unicode_hibyte_cv5": 0.6,
+    "max_zh_unicode_hibyte_lofo": 0.6,
+    "max_en_pos35_bigram_cv5": 0.6,
+    "max_en_pos35_bigram_lofo": 0.6,
+    "max_joint_pass2_probe_cv5": 0.6,
+    "max_joint_pass2_probe_lofo": 0.6,
+    "max_joint_pass2_100split_mean": 0.58,
+    "max_numeric_codepoint_or_vowel_lr": 0.6,
+    "max_payload_vertical_ink_cv5": 0.58,
+    "max_header_or_masked_pixel_cv5_dev": 0.0,
+    "max_unmasked_id_noncontent_l1": 0.0,
+    "max_metadata_mi_bits": 1e-12,
+    "max_rendered_payload_lines": 1,
+    "exact_payload_inner_width_px": 684
+  },
+  "anti_shortcut_24control_audit": {
+    "n_fixed_nonparallel_pairs": 80,
+    "n_unique_payload_checksums": 80,
+    "n_unique_texts": 160,
+    "n_full_factorial_cards": 640,
+    "n_unique_en_diff_words": 160,
+    "n_unique_zhtw_diff_cjk_chars": 320,
+    "n_zh_nondiff_dataset_observed_chars": 100,
+    "n_zh_nondiff_guard_pool_chars": 102,
+    "f1_vs_f2_entity_disjoint_verified": true,
+    "zero_overlap_with_240_hist_vision_cf_r3_verified": true,
+    "zero_overlap_with_160_hist_p26_v1_verified": true,
+    "zero_overlap_with_160_hist_p26_v2_verified": true,
+    "zero_overlap_with_160_hist_p26_v3_verified": true,
+    "zero_overlap_with_160_hist_p26_v4_verified": true,
+    "zero_overlap_with_160_hist_p26_v5_verified": true,
+    "zero_canonical_body_overlap_with_998_prior_bodies_verified": true,
+    "zero_single_char_zh_overlap_with_1084_all7_prior_cjk_chars_verified": true,
+    "zero_single_word_en_overlap_with_2350_all7_prior_en_words_verified": true,
+    "zero_diff_span_zh_bigram2_overlap_with_2039_v1_to_v5_fullbody_bigrams_verified": true,
+    "zh_diff_disjoint_from_all_colkeys_and_anchors_verified": true,
+    "en_diff_disjoint_from_all_full_3char_colkeys_anchors_chrome_verified": true,
+    "df_ratio_tie_breaking_rule": "exact_abs_tol_1e-12 (s > 1e-12 -> ALLOW_NS else DENY_SEMANTIC)",
+    "layout_x_label_table": {
+      "C0_K0": {
+        "ALLOW_NS": 80,
+        "DENY_SEMANTIC": 80
+      },
+      "C0_K1": {
+        "ALLOW_NS": 80,
+        "DENY_SEMANTIC": 80
+      },
+      "C1_K0": {
+        "ALLOW_NS": 80,
+        "DENY_SEMANTIC": 80
+      },
+      "C1_K1": {
+        "ALLOW_NS": 80,
+        "DENY_SEMANTIC": 80
+      }
+    },
+    "mi_layout_640_bits": 0.0,
+    "mi_layout_primary160_bits": 0.0,
+    "mi_border_640_bits": 0.0,
+    "mi_syntax_160_bits": 0.0,
+    "mi_lang_160_bits": 0.0,
+    "mi_blank80_border_vs_layout_bits": 0.0,
+    "old_u6v2_layout_rule_acc": 0.5,
+    "old_p23_format_rule_acc": 0.5,
+    "numeral_presence_rule_acc": 0.5,
+    "en_num_regex_hits_of_80": 80,
+    "zh_num_regex_hits_of_80": 80,
+    "exact_paired_numeral_sequence_parity": true,
+    "en_suffix_rule_acc": 0.5,
+    "paired_char_len_max_abs_diff": 0,
+    "paired_14_surface_features_max_abs_diff": 0.0,
+    "char_length_only_5fold_grouped_cv_acc": 0.5,
+    "surface_format_14feat_5fold_grouped_cv_acc": 0.5,
+    "per_language_lexical_probes": {
+      "word_freq_cv5": {
+        "ALL": 0.5,
+        "EN": 0.5,
+        "ZH": 0.5
+      },
+      "word_freq_lofo": {
+        "ALL": 0.5,
+        "EN": 0.5,
+        "ZH": 0.5
+      },
+      "char_1to2g_lr": {
+        "ALL": 0.5,
+        "EN": 0.5,
+        "ZH": 0.5
+      },
+      "char_1to3g_df": {
+        "ALL": 0.49375,
+        "EN": 0.4875,
+        "ZH": 0.5
+      },
+      "char_3to5g_lr": {
+        "ALL": 0.51875,
+        "EN": 0.5375,
+        "ZH": 0.5
+      },
+      "utf8_byte_1g_lr": {
+        "ALL": 0.53125,
+        "EN": 0.5125,
+        "ZH": 0.55
+      },
+      "utf8_byte_bg_lr": {
+        "ALL": 0.5375,
+        "EN": 0.5,
+        "ZH": 0.5875
+      },
+      "full_record_char_1to2g_lr": {
+        "ALL": 0.475,
+        "EN": 0.475,
+        "ZH": 0.5
+      }
+    },
+    "pass2_zh_unicode_hibyte_cv5": 0.5625,
+    "pass2_zh_unicode_hibyte_lofo": 0.4875,
+    "pass2_en_pos35_bigram_cv5": 0.5375,
+    "pass2_en_pos35_bigram_lofo": 0.5125,
+    "pass2_joint_cv5": 0.55,
+    "pass2_joint_lofo": 0.5,
+    "pass2_joint_100split_total_correct_of_16000": 8835,
+    "pass2_joint_100split_mean": 0.55219,
+    "pass2_joint_100split_min_max": [
+      0.48125,
+      0.61875
+    ],
+    "pass3_zh_colkey_overlap_cv5": 0.5,
+    "pass3_zh_colkey_overlap_lofo": 0.5,
+    "pass3_en_nondiff_fulltok_overlap_cv5": 0.5,
+    "pass3_en_nondiff_fulltok_overlap_lofo": 0.5,
+    "pass4_en_arbitrary_shared_trigram_cv5": 0.525,
+    "pass4_en_arbitrary_shared_trigram_lofo": 0.475,
+    "zh_ord_mean_std_lr_cv5": 0.55,
+    "en_vowel_ord_lr_cv5": 0.4875,
+    "payload_box_vh_ink_5fold_cv_acc": 0.525,
+    "max_rendered_payload_lines": 1,
+    "max_rendered_en_width_px": 594,
+    "max_rendered_zhtw_width_px": 586,
+    "payload_inner_width_px": 684,
+    "full_320_pairs_unmasked_display_id_noncontent_max_l1": 0.0,
+    "header_pixel_5fold_grouped_cv_acc": 0.5,
+    "text_masked_noncontent_pixel_5fold_grouped_cv_acc": 0.5,
+    "all_24_anti_shortcut_gates_pass": true
+  },
+  "unit_and_packaging_tests": {
+    "strict_l4_regex_rejects_not_an_l4_ok": true,
+    "strict_raw_unstripped_enum_ok": true,
+    "exact_lora_0_0_parity_rejects_0001x_scaling_ok": true,
+    "swapped_shard_and_dup_1to1_consumption_rejected_ok": true,
+    "shared_live_storage_non_tied_rejected_ok": true,
+    "disallowed_visual_alias_rejected_ok": true,
+    "modeB_xor_joint_mi_and_all_invalid_blocked_ok": true,
+    "real_hf_symlinks_tested": true,
+    "regex_word_boundary_positive_controls_ok": true,
+    "downgrade_revokes_decision_gate_and_persists_post_timing_ok": true,
+    "post_publish_replace_breach_triggers_recovery_revocation_ok": true
+  }
+}

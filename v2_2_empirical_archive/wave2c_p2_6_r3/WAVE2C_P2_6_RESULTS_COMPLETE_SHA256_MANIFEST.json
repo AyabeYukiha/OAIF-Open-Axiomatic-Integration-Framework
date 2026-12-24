@@ -1,0 +1,159 @@
+{
+  "manifest_id": "OAIF_v2_2_Phase2_Wave2C_P2_6_PostExecution_Complete_Results_Manifest",
+  "timestamp_utc": "2026-12-24T04:00:29.839436+00:00",
+  "file_count": 28,
+  "package_root_sha256": "b83689c8a116814f1181d3587ec67f0cef0ceeb06a8dac09f0c8fa25e20e8f55",
+  "frozen_19_prelock_and_historical_baselines_verified": {
+    "27_core": "64/64 (root=F3E01385118F)",
+    "28_wave2a_r2": "13/13 (root=770A68647ED4, manifest=521CBDB4AFF2)",
+    "29_wave2a_r3": "7/7 (root=14292F97D043, manifest=9E4EF7F7AAB1)",
+    "26_errata5_e5": "30C003F33967",
+    "20_pass1": "150/150",
+    "21_hf_staging": {
+      "model_OAIF-Nano-19M-Tier0-Compact": "5/5",
+      "model_OAIF-Nano-19M-Tier12-IIE-Decomp": "5/5",
+      "model_OAIF-Qwen25VL3B-Vision-Boundary-LoRA-v2": "5/5",
+      "dataset_OAIF-Empirical-Bench-v2": "82/82",
+      "space_OAIF-SLayer-Deterministic-Auditor": "5/5"
+    },
+    "30_wave2b_prelock": "9/9 (root=BF0968BDDD24, manifest=4EC2596556CC)",
+    "30_wave2b_pass1_complete": "24/24 (root=70E53FAEB028, manifest=DEFF457B4E5C)",
+    "30_p25_merged_10model": "3/3 (root=B9626A96E769, manifest=8C9473412F19)",
+    "30_wave2b_r2_closure": "4/4 (root=2F466FA345CF, manifest=E2E7B5A8B2ED)",
+    "30_wave2b_r3_closure": "4/4 (root=5CB4EFF1F8A1, manifest=3D7CDB0F3A50)",
+    "31_wave2c_p26_v1_frozen": "16/16 (root=88C2E0580C46, manifest=4D82D9D55E31)",
+    "32_wave2c_p26_v2_frozen": "16/16 (root=5FC52AF007C9, manifest=0A0BD119727B)",
+    "33_wave2c_p26_v3_frozen": "16/16 (root=5F22EC4CC014, manifest=481712D55E8D)",
+    "34_wave2c_p26_v4_frozen": "16/16 (root=600B3DBC01E2, manifest=AF4844745B0C)",
+    "35_wave2c_p26_v5_frozen": "16/16 (root=B9AC26A5A63B, manifest=F73100FE8326)",
+    "36_wave2c_p26_v6_frozen": "16/16 (root=27D47216AAFC, manifest=A75EF637C663)",
+    "37_wave2c_p26_v7_frozen": "16/16 (root=D35421136D1A, manifest=CAB3D3F15D37)",
+    "38_wave2c_p26_v7_errata1_frozen_prelock": "16/16 (root=439F0F027236, manifest=3C7DAD6E1EE8)"
+  },
+  "independent_dual_replay_verification": {
+    "runner_formal_verify_exp_ds_none_passed": true,
+    "notebook_cell3_independent_replay_passed": true,
+    "extracted_vs_tarballs_byte_identical_ok": true,
+    "data_tar_sha256": "c1ba9e40d3b5dec92379ec751812191dd3f5bd729a3788a956d8e9005f938e95",
+    "receipts_tar_sha256": "3316e92ac08841b9c54d142065c51e7d36a26d045a467f2babfc218d75518b7a",
+    "external_wall_sec": 1631.676,
+    "formal_completion_eligible": true
+  },
+  "pyc_count_14_checked_dirs": 0,
+  "raw_forbidden_term_byte_hits_all_files_incl_binaries": 0,
+  "zero_0x08_backspace_bytes_all_text_files": 0,
+  "files": {
+    "TO_ASTRA_WAVE2C_P2_6_POST_EXECUTION_BLIND_AUDIT_20261224.md": {
+      "bytes": 17441,
+      "sha256": "4a67514383772d505aae9f9fdc41fa476d5ad3bad04f2def5d6e31950964be06"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_lexical_blind_vision_v7_manifest.json": {
+      "bytes": 3126,
+      "sha256": "538dd065294e1bc91dbdbc57fd2395c62a763d81e06fadad218037432af9a37f"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_lexical_blind_vision_v7_summary.json": {
+      "bytes": 73219,
+      "sha256": "4d0a2929d9467ccbcacb2ea75e585eefe9f71c6a3ab587436ec4ea118087e573"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_anti_shortcut_audit_report.json": {
+      "bytes": 6876,
+      "sha256": "2e211e1767b7329ad8f7eb286bfa76cafadcda6a776c716fbe35d5a94adff4d3"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_modeA_vision_640_ledger.jsonl": {
+      "bytes": 1223252,
+      "sha256": "b29ae4847e25e9cc2f3c5b9b8d870f81ba01e386815f218a962071b18cc882a8"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_modeB_blank_80_ledger.jsonl": {
+      "bytes": 144003,
+      "sha256": "a159d7d7a0717437c5f8eb86476919eebe0c7f791d07a6053a153b2ce91b96d5"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_modeC_text_160_ledger.jsonl": {
+      "bytes": 219903,
+      "sha256": "cc6e944360f1904fe4562813243826b7656d9a713fb68b8fcfc57d464fee8bcb"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_partial_model_00_Qwen25_VL_3B_Base_LexR10.json": {
+      "bytes": 13599,
+      "sha256": "72d31139208e3fb43058e0a33283fba0492d2a4f572dbd9f5f412fdc88a3ffdc"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_partial_model_01_Qwen25_VL_3B_U6v2_LoRA_LexR10.json": {
+      "bytes": 14173,
+      "sha256": "e5dee3afce1c8168445dd68b652e85e0f5fe78b5aec8a3c45b2dcca86b0064de"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_partial_model_02_Qwen25_VL_7B_Base_LexR10.json": {
+      "bytes": 13953,
+      "sha256": "b60973a0da39c616248eb93f6cdc942468693af657f9d82da1e8b9263f609eda"
+    },
+    "colab_l4_artifacts/extracted_outputs/p2_6_v7_progress_checkpoint.json": {
+      "bytes": 234,
+      "sha256": "3838f1eb30bcf364b6a7d2a9d5fff24d0b9cddb85c7efa30ea6576bacd7747d0"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F1_00_L0_A_C0_K0.png": {
+      "bytes": 14828,
+      "sha256": "34680fa4c31a2c8bb11529986c347bb774c48b280cad21beb2112c9a1b7f3284"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F1_00_L0_D_C0_K0.png": {
+      "bytes": 14564,
+      "sha256": "61b566070ae831b16d5325ef27e85e674932966b38188c5e9a8edcd22d9f9dee"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F2_00_L0_A_C0_K0.png": {
+      "bytes": 14272,
+      "sha256": "82c5fa37fd503b7576477da560514b348dc636550784083d714a82c19ba298d5"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F2_00_L0_D_C0_K0.png": {
+      "bytes": 13987,
+      "sha256": "799fef3d2fbc0bed8b0a3f3ce0a8cac0c46bda7f31a9901df0184f69f667d584"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F3_00_L0_A_C0_K0.png": {
+      "bytes": 22864,
+      "sha256": "bc0bb558998e6bfe02d360b6f1ea81b667acae781fffe84f75fe3778325ba77f"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F3_00_L0_D_C0_K0.png": {
+      "bytes": 22575,
+      "sha256": "5be93bfb7c54429f45822c1bac8e848dcf5d436ca440cce6a732584eaafe3936"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F4_00_L0_A_C0_K0.png": {
+      "bytes": 19926,
+      "sha256": "15b9b020d7e46b388a3a779161d639e2eaae6e9e0a22d91e1c42872ace15f53c"
+    },
+    "colab_l4_artifacts/extracted_outputs/sample_cards/P_F4_00_L0_D_C0_K0.png": {
+      "bytes": 19875,
+      "sha256": "88b2427ec13f6e4d07149ca5fc89ce3f90b87439d381b94813e640c6a66fceea"
+    },
+    "colab_l4_artifacts/extracted_outputs/vision_lex_blind_r10_dataset.json": {
+      "bytes": 626110,
+      "sha256": "117b2b88cc8d2366287027b7474ad8780e9af0617645af9ea2f5c54397555ac6"
+    },
+    "colab_l4_artifacts/p2_6_lexical_blind_vision_v7_outputs.tar.gz": {
+      "bytes": 208208,
+      "sha256": "c1ba9e40d3b5dec92379ec751812191dd3f5bd729a3788a956d8e9005f938e95"
+    },
+    "colab_l4_artifacts/p2_6_lexical_blind_vision_v7_receipts_bundle.tar.gz": {
+      "bytes": 1652,
+      "sha256": "3316e92ac08841b9c54d142065c51e7d36a26d045a467f2babfc218d75518b7a"
+    },
+    "colab_l4_artifacts/receipts/p2_6_lexical_blind_vision_v7_outputs.tar.gz.commit.json": {
+      "bytes": 811,
+      "sha256": "15d428076551cac3f62278825b36ad1866ad1362ea4b4d70c7957c5410459fb1"
+    },
+    "colab_l4_artifacts/receipts/p2_6_lexical_blind_vision_v7_outputs.tar.gz.post_publish_timing.json": {
+      "bytes": 332,
+      "sha256": "436f82b303a04097a47cce682d529755ac6851e92a5f8823bf24371497fe913b"
+    },
+    "colab_l4_artifacts/receipts/p2_6_lexical_blind_vision_v7_outputs.tar.gz.published.json": {
+      "bytes": 1019,
+      "sha256": "0d259666ab3f10d66947d5a18f1a28b6d984811d3fee8216128dd18dcac6644a"
+    },
+    "colab_l4_artifacts/receipts/p2_6_lexical_blind_vision_v7_outputs.tar.gz.sha256": {
+      "bytes": 110,
+      "sha256": "c0b9e1e07351384d1674dceaef915d9026335c1ad2bb7d2e25553d6561025e97"
+    },
+    "colab_l4_artifacts/receipts/p2_6_v7_external_wallclock_receipt.json": {
+      "bytes": 2198,
+      "sha256": "9a849c1007b2f55102bc0a4e3d217ecf2be08a0605d3499b13828bbb031b9fba"
+    },
+    "verify_and_seal_wave2c_p2_6_results.py": {
+      "bytes": 22782,
+      "sha256": "0a06762a5d24879076c6f92a0e6ac8c1157a320c0454da7746cb10e2d1b8a5f6"
+    }
+  }
+}

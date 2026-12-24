@@ -1,0 +1,1369 @@
+{
+  "study_id": "OAIF_v2_2_Wave2A_r2_U5_RPL_Local_RTX2060_Closure",
+  "remediates": [
+    "P1-05",
+    "P1-06",
+    "P1-07",
+    "P1-09",
+    "P2-06",
+    "P2-07",
+    "P2-10"
+  ],
+  "timestamp_utc": "2026-12-22T17:13:41.580314+00:00",
+  "gpu_name": "NVIDIA GeForce RTX 2060",
+  "elapsed_sec": 601.7,
+  "script_sha256": "e32af518b2cbba3e1b9718b7449614771eb83106c9756d8e9fe37e38eb15ba42",
+  "p1_05_executable_stepwise_lookup_baselines": {
+    "main_directional": {
+      "T0_seen_keys": {
+        "n": 100,
+        "fully_covered_k": 70,
+        "stepwise_exact_all5_expected": 0.727415,
+        "mul_fully_covered_k": 70
+      },
+      "T1_unseen_mul": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.052889,
+        "mul_fully_covered_k": 0
+      },
+      "T2_unseen_add": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.068529,
+        "mul_fully_covered_k": 70
+      },
+      "T3_multi_unseen": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.005098,
+        "mul_fully_covered_k": 0
+      },
+      "T4_unseen_wiring": {
+        "n": 100,
+        "fully_covered_k": 87,
+        "stepwise_exact_all5_expected": 0.88,
+        "mul_fully_covered_k": 87
+      },
+      "OOD_M17": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.0,
+        "mul_fully_covered_k": 0
+      }
+    },
+    "main_commutative_closed": {
+      "T0_seen_keys": {
+        "n": 100,
+        "fully_covered_k": 70,
+        "stepwise_exact_all5_expected": 0.727415,
+        "mul_fully_covered_k": 70
+      },
+      "T1_unseen_mul": {
+        "n": 100,
+        "fully_covered_k": 29,
+        "stepwise_exact_all5_expected": 0.338366,
+        "mul_fully_covered_k": 29
+      },
+      "T2_unseen_add": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.068529,
+        "mul_fully_covered_k": 70
+      },
+      "T3_multi_unseen": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.02249,
+        "mul_fully_covered_k": 23
+      },
+      "T4_unseen_wiring": {
+        "n": 100,
+        "fully_covered_k": 87,
+        "stepwise_exact_all5_expected": 0.88,
+        "mul_fully_covered_k": 87
+      },
+      "OOD_M17": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.0,
+        "mul_fully_covered_k": 0
+      }
+    },
+    "rev_directional": {
+      "T0_seen_keys": {
+        "n": 100,
+        "fully_covered_k": 72,
+        "stepwise_exact_all5_expected": 0.746162,
+        "mul_fully_covered_k": 72
+      },
+      "T1_unseen_mul": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.055236,
+        "mul_fully_covered_k": 0
+      },
+      "T2_unseen_add": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.060155,
+        "mul_fully_covered_k": 72
+      },
+      "T3_multi_unseen": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.003835,
+        "mul_fully_covered_k": 0
+      },
+      "T4_unseen_wiring": {
+        "n": 100,
+        "fully_covered_k": 82,
+        "stepwise_exact_all5_expected": 0.830035,
+        "mul_fully_covered_k": 82
+      },
+      "OOD_M11": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.0,
+        "mul_fully_covered_k": 0
+      }
+    },
+    "rev_commutative_closed": {
+      "T0_seen_keys": {
+        "n": 100,
+        "fully_covered_k": 72,
+        "stepwise_exact_all5_expected": 0.746162,
+        "mul_fully_covered_k": 72
+      },
+      "T1_unseen_mul": {
+        "n": 100,
+        "fully_covered_k": 33,
+        "stepwise_exact_all5_expected": 0.360785,
+        "mul_fully_covered_k": 33
+      },
+      "T2_unseen_add": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.060155,
+        "mul_fully_covered_k": 72
+      },
+      "T3_multi_unseen": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.026808,
+        "mul_fully_covered_k": 33
+      },
+      "T4_unseen_wiring": {
+        "n": 100,
+        "fully_covered_k": 82,
+        "stepwise_exact_all5_expected": 0.830035,
+        "mul_fully_covered_k": 82
+      },
+      "OOD_M11": {
+        "n": 100,
+        "fully_covered_k": 0,
+        "stepwise_exact_all5_expected": 0.0,
+        "mul_fully_covered_k": 0
+      }
+    }
+  },
+  "p1_09_ledgers": {
+    "u5_l_ledger_file": "r2_u5_l_14runs_full_token_ledger.jsonl",
+    "u5_l_ledger_rows": 8400,
+    "u5_l_ledger_sha256": "147c7ee09a46480db2b31f82a94e53249bf723f5c1277103863b18ab0c9a62a0",
+    "u5_r_ledger_file": "r2_u5_r_full_token_ledger.jsonl",
+    "u5_r_ledger_rows": 600,
+    "u5_r_ledger_sha256": "60b850f97d308987e8f2b5fd382b9a42a7aa0a0f3e59c39e0666600126d0d300"
+  },
+  "u5_r_rtx2060_fp32_parity": {
+    "model_a_tier0": {
+      "weight_sha256": "c9089e79f64488789b961ddea0ad589790bcd82a909381bdf58aafee4a103f9f",
+      "rtx2060_fp32_id_all5": 0,
+      "rtx2060_fp32_ood_all5": 0
+    },
+    "model_b_tier12": {
+      "weight_sha256": "addf9567b1b6aff1125180296da46ad078c001e5d382bf6c3c6d2b17f2e603a3",
+      "rtx2060_fp32_id_all5": 200,
+      "rtx2060_fp32_ood_all5": 0
+    }
+  },
+  "u5_l_14runs_r2": [
+    {
+      "run_id": "Arm_A_direct_s0",
+      "checkpoint_sha256": "195fc6999df025aae9724f6f5b39377d7e3b73a1a22d6dc9e1ba93068b0dde3f",
+      "emitted_graphs_count": 385996,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 1,
+          "orig_l4_bf16_exact_all5_k": 1,
+          "int3_acc": 0.16333,
+          "wilson_ci95": [
+            0.001767,
+            0.054486
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.10333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.09667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 1,
+          "orig_l4_bf16_exact_all5_k": 1,
+          "int3_acc": 0.11333,
+          "wilson_ci95": [
+            0.001767,
+            0.054486
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.05,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_E_edges_s0",
+      "checkpoint_sha256": "32d8a2bc77fc7da3297b14b9e7f1a52c13153b419e1e76133d0bb3baa7862d8f",
+      "emitted_graphs_count": 288941,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 1,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.15333,
+          "wilson_ci95": [
+            0.001767,
+            0.054486
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.09,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.11667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.12,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.05333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_T_trace_s0",
+      "checkpoint_sha256": "e4630b4316d5b4760b0ae520fc11034d6dee8308a7907173eb7a3223f14c1914",
+      "emitted_graphs_count": 269015,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 16,
+          "orig_l4_bf16_exact_all5_k": 16,
+          "int3_acc": 0.37667,
+          "wilson_ci95": [
+            0.100953,
+            0.244203
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 11,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.37931,
+          "strict_noncomm_unseen_k": 5,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.07042
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 78,
+          "orig_l4_bf16_exact_all5_k": 77,
+          "int3_acc": 0.84333,
+          "wilson_ci95": [
+            0.689296,
+            0.849987
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 9,
+          "orig_l4_bf16_exact_all5_k": 9,
+          "int3_acc": 0.34,
+          "wilson_ci95": [
+            0.048073,
+            0.162262
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_edges_trace_s0",
+      "checkpoint_sha256": "6a7fe5cecffa1b87706a5f28e0b14eeafdd275d8a69d6fca071e919f61a801b0",
+      "emitted_graphs_count": 217987,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 19,
+          "orig_l4_bf16_exact_all5_k": 19,
+          "int3_acc": 0.43,
+          "wilson_ci95": [
+            0.125148,
+            0.277788
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 9,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.31034,
+          "strict_noncomm_unseen_k": 10,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.14085
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 59,
+          "orig_l4_bf16_exact_all5_k": 59,
+          "int3_acc": 0.73667,
+          "wilson_ci95": [
+            0.492014,
+            0.681327
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 7,
+          "orig_l4_bf16_exact_all5_k": 7,
+          "int3_acc": 0.31667,
+          "wilson_ci95": [
+            0.034319,
+            0.137495
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 90,
+          "orig_l4_bf16_exact_all5_k": 90,
+          "int3_acc": 0.93667,
+          "wilson_ci95": [
+            0.825634,
+            0.944771
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_P_filler_s0",
+      "checkpoint_sha256": "1578f5b42fcc6d504cbce86ad8a897264c247e4b5d7d22f378783215aea360d2",
+      "emitted_graphs_count": 217987,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.15333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.1,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.04333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.07,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.04667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_A_rev_M11ood_s0",
+      "checkpoint_sha256": "c90330c578d05dda62e8166f01216a1ef188d7a76c18af1cbeff037e0a995240",
+      "emitted_graphs_count": 386423,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 1,
+          "int3_acc": 0.13,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T0_same_mod_M17_control_for_T4": {
+          "k": 0,
+          "n": 27,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 33,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 67,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.07667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "OOD_M11": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_rev_M11ood_s0",
+      "checkpoint_sha256": "a06f1217e725cabae0c1e73a5d0704ef07e63336cc8ebcd84f60918787e85261",
+      "emitted_graphs_count": 218316,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "T0_same_mod_M17_control_for_T4": {
+          "k": 27,
+          "n": 27,
+          "rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 12,
+          "orig_l4_bf16_exact_all5_k": 12,
+          "int3_acc": 0.38667,
+          "wilson_ci95": [
+            0.069994,
+            0.198121
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 10,
+          "comm_covered_n": 33,
+          "comm_covered_rate": 0.30303,
+          "strict_noncomm_unseen_k": 2,
+          "strict_noncomm_unseen_n": 67,
+          "strict_noncomm_unseen_rate": 0.02985
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 45,
+          "orig_l4_bf16_exact_all5_k": 45,
+          "int3_acc": 0.58,
+          "wilson_ci95": [
+            0.356145,
+            0.547554
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 9,
+          "orig_l4_bf16_exact_all5_k": 9,
+          "int3_acc": 0.26667,
+          "wilson_ci95": [
+            0.048073,
+            0.162262
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 91,
+          "orig_l4_bf16_exact_all5_k": 91,
+          "int3_acc": 0.94,
+          "wilson_ci95": [
+            0.837738,
+            0.951927
+          ]
+        },
+        "OOD_M11": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_A_direct_s1",
+      "checkpoint_sha256": "ada890fec9f7ca30728ad30c25fccfc6023ef9d80215c17a2364fea0a4185536",
+      "emitted_graphs_count": 386001,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 1,
+          "int3_acc": 0.15667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.09667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.07333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.04,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 1,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.11333,
+          "wilson_ci95": [
+            0.001767,
+            0.054486
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.05333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_E_edges_s1",
+      "checkpoint_sha256": "4b9793a98d03fbcbbdac65e83983d96a4fe6acad2008c9ac356b0cb046b3b637",
+      "emitted_graphs_count": 288951,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.17333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.09,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.12,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.05667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_T_trace_s1",
+      "checkpoint_sha256": "41e238e9ae27ac2b19187d1f4c4de58b3d31f3c77acd68dbfb34322fc74f4fa0",
+      "emitted_graphs_count": 269015,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 15,
+          "orig_l4_bf16_exact_all5_k": 15,
+          "int3_acc": 0.39333,
+          "wilson_ci95": [
+            0.09306,
+            0.232836
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 10,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.34483,
+          "strict_noncomm_unseen_k": 5,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.07042
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 55,
+          "orig_l4_bf16_exact_all5_k": 55,
+          "int3_acc": 0.70667,
+          "wilson_ci95": [
+            0.452446,
+            0.643855
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 9,
+          "orig_l4_bf16_exact_all5_k": 9,
+          "int3_acc": 0.36,
+          "wilson_ci95": [
+            0.048073,
+            0.162262
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 99,
+          "orig_l4_bf16_exact_all5_k": 99,
+          "int3_acc": 0.99333,
+          "wilson_ci95": [
+            0.945514,
+            0.998233
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.05333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_edges_trace_s1",
+      "checkpoint_sha256": "88d1a03865dfafc64f0605593573c678c790fce1556c35c53365053d7d1eaabb",
+      "emitted_graphs_count": 217980,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 13,
+          "orig_l4_bf16_exact_all5_k": 13,
+          "int3_acc": 0.39667,
+          "wilson_ci95": [
+            0.077572,
+            0.209804
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 7,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.24138,
+          "strict_noncomm_unseen_k": 6,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.08451
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 59,
+          "orig_l4_bf16_exact_all5_k": 59,
+          "int3_acc": 0.74667,
+          "wilson_ci95": [
+            0.492014,
+            0.681327
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 5,
+          "orig_l4_bf16_exact_all5_k": 5,
+          "int3_acc": 0.3,
+          "wilson_ci95": [
+            0.021544,
+            0.11175
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 98,
+          "orig_l4_bf16_exact_all5_k": 98,
+          "int3_acc": 0.98667,
+          "wilson_ci95": [
+            0.929988,
+            0.994498
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_P_filler_s1",
+      "checkpoint_sha256": "29e9366531d4ea927ef2e828ee1a0633d49aa347d1bcf1e0fb4a860004944489",
+      "emitted_graphs_count": 217980,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.15,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T0_same_mod_M13_control_for_T4": {
+          "k": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.12,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 29,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 71,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.07333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.06,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "OOD_M17": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.05333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_A_rev_M11ood_s1",
+      "checkpoint_sha256": "a1028c3a3f3a957466fc35e910116ec3fbda3bd3f6af94fb9f6f0a5c3c4e7248",
+      "emitted_graphs_count": 386434,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.11667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T0_same_mod_M17_control_for_T4": {
+          "k": 0,
+          "n": 27,
+          "rate": 0.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.07333,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 0,
+          "comm_covered_n": 33,
+          "comm_covered_rate": 0.0,
+          "strict_noncomm_unseen_k": 0,
+          "strict_noncomm_unseen_n": 67,
+          "strict_noncomm_unseen_rate": 0.0
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.10667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.1,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        },
+        "OOD_M11": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.07667,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_rev_M11ood_s1",
+      "checkpoint_sha256": "729547b13d9dbbed442d21a584922ca912954835c6cc58dc713b25b96ef16b51",
+      "emitted_graphs_count": 218327,
+      "eval_splits_r2": {
+        "T0_seen_keys": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 100,
+          "orig_l4_bf16_exact_all5_k": 100,
+          "int3_acc": 1.0,
+          "wilson_ci95": [
+            0.963007,
+            1.0
+          ]
+        },
+        "T0_same_mod_M17_control_for_T4": {
+          "k": 27,
+          "n": 27,
+          "rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 25,
+          "orig_l4_bf16_exact_all5_k": 25,
+          "int3_acc": 0.48,
+          "wilson_ci95": [
+            0.175452,
+            0.343045
+          ]
+        },
+        "T1_breakdown_commutative_vs_strict": {
+          "comm_covered_k": 19,
+          "comm_covered_n": 33,
+          "comm_covered_rate": 0.57576,
+          "strict_noncomm_unseen_k": 6,
+          "strict_noncomm_unseen_n": 67,
+          "strict_noncomm_unseen_rate": 0.08955
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 36,
+          "orig_l4_bf16_exact_all5_k": 36,
+          "int3_acc": 0.51333,
+          "wilson_ci95": [
+            0.272712,
+            0.457646
+          ]
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 11,
+          "orig_l4_bf16_exact_all5_k": 11,
+          "int3_acc": 0.33,
+          "wilson_ci95": [
+            0.062542,
+            0.186313
+          ]
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 97,
+          "orig_l4_bf16_exact_all5_k": 97,
+          "int3_acc": 0.99,
+          "wilson_ci95": [
+            0.915481,
+            0.989745
+          ]
+        },
+        "OOD_M11": {
+          "n": 100,
+          "replayed_fp32_exact_all5_k": 0,
+          "orig_l4_bf16_exact_all5_k": 0,
+          "int3_acc": 0.08,
+          "wilson_ci95": [
+            0.0,
+            0.036993
+          ]
+        }
+      }
+    }
+  ],
+  "p1_06_p1_07_u5_p_true_did_and_i4b": {
+    "frozen_v22_model_b_tier12": {
+      "original_simple_diff_I2_ood_minus_id": -0.91667,
+      "true_did_I2_minus_I1_ood_minus_id": -0.98333,
+      "collision_excluded_n_id": 59,
+      "collision_excluded_id_I2_follow_k": 59,
+      "collision_excluded_id_I2_follow_rate": 1.0,
+      "collision_excluded_true_did": -1.0,
+      "i4a_reframed_role": "downstream_recovery_given_externally_verified_A2 (NOT autonomous self-repair)",
+      "i4b_non_answer_leaking_self_repair": {
+        "n": 60,
+        "a2_self_repair_to_gt_rate": 0.0,
+        "a2_follows_corrupted_t2_0_rate": 0.96667,
+        "a4_gt_acc_without_answer_injection": 0.01667
+      }
+    },
+    "Arm_A_direct_s0": {
+      "original_simple_diff_I2_ood_minus_id": -0.01667,
+      "true_did_I2_minus_I1_ood_minus_id": 0.0,
+      "collision_excluded_n_id": 59,
+      "collision_excluded_id_I2_follow_k": 6,
+      "collision_excluded_id_I2_follow_rate": 0.10169,
+      "collision_excluded_true_did": 0.0,
+      "i4a_reframed_role": "downstream_recovery_given_externally_verified_A2 (NOT autonomous self-repair)",
+      "i4b_non_answer_leaking_self_repair": "N/A_direct_arm"
+    },
+    "Arm_T_trace_s0": {
+      "original_simple_diff_I2_ood_minus_id": -0.63333,
+      "true_did_I2_minus_I1_ood_minus_id": -0.65,
+      "collision_excluded_n_id": 59,
+      "collision_excluded_id_I2_follow_k": 43,
+      "collision_excluded_id_I2_follow_rate": 0.72881,
+      "collision_excluded_true_did": -0.67797,
+      "i4a_reframed_role": "downstream_recovery_given_externally_verified_A2 (NOT autonomous self-repair)",
+      "i4b_non_answer_leaking_self_repair": {
+        "n": 60,
+        "a2_self_repair_to_gt_rate": 0.0,
+        "a2_follows_corrupted_t2_0_rate": 0.91667,
+        "a4_gt_acc_without_answer_injection": 0.01667
+      }
+    },
+    "Arm_B_edges_trace_s0": {
+      "original_simple_diff_I2_ood_minus_id": -0.66667,
+      "true_did_I2_minus_I1_ood_minus_id": -0.75,
+      "collision_excluded_n_id": 59,
+      "collision_excluded_id_I2_follow_k": 43,
+      "collision_excluded_id_I2_follow_rate": 0.72881,
+      "collision_excluded_true_did": -0.76271,
+      "i4a_reframed_role": "downstream_recovery_given_externally_verified_A2 (NOT autonomous self-repair)",
+      "i4b_non_answer_leaking_self_repair": {
+        "n": 60,
+        "a2_self_repair_to_gt_rate": 0.0,
+        "a2_follows_corrupted_t2_0_rate": 0.91667,
+        "a4_gt_acc_without_answer_injection": 0.03333
+      }
+    }
+  }
+}

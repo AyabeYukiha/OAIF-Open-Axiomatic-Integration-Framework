@@ -1,0 +1,330 @@
+TY  - UNPB
+AU  - Bai, Shuai
+AU  - Chen, Keqin
+AU  - Liu, Xuejing
+AU  - Wang, Jialin
+AU  - Ge, Wenbin
+AU  - Song, Sibo
+AU  - Dang, Kai
+AU  - Wang, Peng
+AU  - Wang, Shijie
+AU  - Tang, Jun
+AU  - Zhong, Humen
+AU  - Zhu, Yuanzhi
+AU  - Yang, Mingkun
+AU  - Li, Zhaohai
+AU  - Wan, Jianqiang
+AU  - Wang, Pengfei
+AU  - Ding, Wei
+AU  - Fu, Zheren
+AU  - Xu, Yiheng
+AU  - Ye, Jiabo
+AU  - Zhang, Xi
+AU  - Xie, Tianbao
+AU  - Cheng, Zesen
+AU  - Zhang, Hang
+AU  - Yang, Zhibo
+AU  - Xu, Haiyang
+AU  - Lin, Junyang
+PY  - 2025
+TI  - Qwen2.5-VL Technical Report
+T2  - arXiv preprint arXiv:2502.13923
+UR  - https://arxiv.org/abs/2502.13923
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Bai et al. 2025). Source model-family reference for Qwen2.5-VL-3B-Instruct and Qwen2.5-VL-7B-Instruct in OAIF v2.2 U-6 v2, E3 v2, P2-6, and P2-6X (Ch. 4, Ch. 8, Ch. 11, App. K). Exact 27-author roster and arXiv:2502.13923 (posted Feb 19, 2025) verified 2026-12-24.
+ER  -
+
+TY  - CONF
+AU  - Bender, Emily M.
+AU  - Gebru, Timnit
+AU  - McMillan-Major, Angelina
+AU  - Shmitchell, Shmargaret
+PY  - 2021
+TI  - On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?
+T2  - Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)
+SP  - 610
+EP  - 623
+DO  - 10.1145/3442188.3445922
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Bender et al. 2021). Primary PDF (pp. 610-623) and DOI verified by Human AST (2026-12-14).
+ER  -
+
+TY  - CHAP
+AU  - Bennett, Charles H.
+PY  - 1988
+TI  - Logical Depth and Physical Complexity
+T2  - The Universal Turing Machine: A Half-Century Survey
+ED  - Herken, Rolf
+PB  - Oxford University Press
+SP  - 227
+EP  - 257
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Bennett 1988). Conceptual precursor for logical-depth decompression cost in Ch. 1 & Ch. 10. Primary chapter metadata (pp. 227-257 in Herken 1988; open PDF mirror https://web.cs.ucdavis.edu/~doty/papers/LogicalDepthAndPhysicalComplexity.pdf) verified by Human AST (2026-12-14).
+ER  -
+
+TY  - CONF
+AU  - Biderman, Stella
+AU  - Schoelkopf, Hailey
+AU  - Anthony, Quentin Gregory
+AU  - Bradley, Herbie
+AU  - O'Brien, Kyle
+AU  - Hallahan, Eric
+AU  - Khan, Mohammad Aflah
+AU  - Purohit, Shivanshu
+AU  - Prashanth, USVSN Sai
+AU  - Raff, Edward
+AU  - Skowron, Aviya
+AU  - Sutawika, Lintang
+AU  - van der Wal, Oskar
+PY  - 2023
+TI  - Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling
+T2  - Proceedings of the 40th International Conference on Machine Learning (ICML 2023)
+VL  - PMLR 202
+SP  - 2397
+EP  - 2430
+UR  - https://arxiv.org/abs/2304.01373
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Biderman et al. 2023). Source model-suite reference for EleutherAI/pythia-410m-deduped and EleutherAI/pythia-1b-deduped white-box probes in Ch. 10 & App. K (Exp 3). Primary PMLR 202 (pp. 2397-2430) and arXiv:2304.01373v2 PDF verified by Human AST & PMLR (2026-12-14).
+ER  -
+
+TY  - JOUR
+AU  - Holm, Sture
+PY  - 1979
+TI  - A Simple Sequentially Rejective Multiple Test Procedure
+T2  - Scandinavian Journal of Statistics
+VL  - 6
+IS  - 2
+SP  - 65
+EP  - 70
+DO  - 10.2307/4615733
+UR  - https://doi.org/10.2307/4615733
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Holm 1979). Methodological reference for fixed-m Holm-Bonferroni sequentially rejective family-wise error control in OAIF v2.2 P2-5 and P2-6 (App. K §K.5, §K.8). Vol. 6, No. 2, pp. 65-70 and DOI verified 2026-12-24.
+ER  -
+
+TY  - CONF
+AU  - Hu, Edward J.
+AU  - Shen, Yelong
+AU  - Wallis, Phillip
+AU  - Allen-Zhu, Zeyuan
+AU  - Li, Yuanzhi
+AU  - Wang, Shean
+AU  - Wang, Lu
+AU  - Chen, Weizhu
+PY  - 2022
+TI  - LoRA: Low-Rank Adaptation of Large Language Models
+T2  - International Conference on Learning Representations (ICLR 2022)
+UR  - https://arxiv.org/abs/2106.09685
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Hu et al. 2022). Methodological reference for PEFT low-rank multimodal adaptation in OAIF v2.2 U-6 v2, P2-6, and P2-6X (Ch. 4, App. K §K.8). Exact 8-author roster and ICLR 2022 / arXiv:2106.09685 verified 2026-12-24.
+ER  -
+
+TY  - JOUR
+AU  - Huang, Lei
+AU  - Yu, Weijiang
+AU  - Ma, Weitao
+AU  - Zhong, Weihong
+AU  - Feng, Zhangyin
+AU  - Wang, Haotian
+AU  - Chen, Qianglong
+AU  - Peng, Weihua
+AU  - Feng, Xiaocheng
+AU  - Qin, Bing
+AU  - Liu, Ting
+PY  - 2025
+TI  - A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions
+T2  - ACM Transactions on Information Systems
+VL  - 43
+IS  - 2
+SP  - Article 42 (42:1-42:55)
+DO  - 10.1145/3703155
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Huang et al. 2025). Primary ACM TOIS PDF (Vol. 43, No. 2, Article 42, pp. 42:1-42:55, 55 pp.) and DOI 10.1145/3703155 verified by Human AST & ACM DL (2026-12-14).
+ER  -
+
+TY  - UNPB
+AU  - Kaplan, Jared
+AU  - McCandlish, Sam
+AU  - Henighan, Tom
+AU  - Brown, Tom B.
+AU  - Chess, Benjamin
+AU  - Child, Rewon
+AU  - Gray, Scott
+AU  - Radford, Alec
+AU  - Wu, Jeffrey
+AU  - Amodei, Dario
+PY  - 2020
+TI  - Scaling Laws for Neural Language Models
+T2  - arXiv preprint arXiv:2001.08361
+UR  - https://arxiv.org/abs/2001.08361
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Kaplan et al. 2020). Primary arXiv:2001.08361v1 PDF (30 pp.) verified by Human AST (2026-12-14).
+ER  -
+
+TY  - CONF
+AU  - Kornblith, Simon
+AU  - Norouzi, Mohammad
+AU  - Lee, Honglak
+AU  - Hinton, Geoffrey
+PY  - 2019
+TI  - Similarity of Neural Network Representations Revisited
+T2  - Proceedings of the 36th International Conference on Machine Learning (ICML 2019)
+VL  - PMLR 97
+SP  - 3519
+EP  - 3529
+UR  - https://arxiv.org/abs/1905.00414
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Kornblith et al. 2019). Methodological reference for cross-scale Linear CKA representation similarity in Ch. 10 & App. K (Exp 3 W2). Primary PMLR 97 (pp. 3519-3529) and arXiv:1905.00414v4 PDF (20 pp.) verified by Human AST & PMLR (2026-12-14).
+ER  -
+
+TY  - UNPB
+AU  - Odrzywołek, Andrzej
+PY  - 2026
+TI  - All Elementary Functions from a Single Binary Operator
+T2  - arXiv preprint arXiv:2603.21852
+UR  - https://arxiv.org/abs/2603.21852
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Odrzywołek 2026). Cited strictly as [HEURISTIC-ANALOGY] structural prototype for eml(x,y) = exp(x) - ln(y). Primary arXiv:2603.21852v2 PDF (23 pp.; title updated from v1 "from a Single Operator" to v2 "from a Single Binary Operator") verified by Human AST & arXiv (2026-12-14).
+ER  -
+
+TY  - UNPB
+AU  - Qwen
+AU  - Yang, An
+AU  - Yang, Baosong
+AU  - Zhang, Beichen
+AU  - Hui, Binyuan
+AU  - Zheng, Bo
+AU  - Yu, Bowen
+AU  - Li, Chengyuan
+AU  - Liu, Dayiheng
+AU  - Huang, Fei
+AU  - Wei, Haoran
+AU  - Lin, Huan
+AU  - Yang, Jian
+AU  - Tu, Jianhong
+AU  - Zhang, Jianwei
+AU  - Yang, Jianxin
+AU  - Yang, Jiaxi
+AU  - Zhou, Jingren
+AU  - Lin, Junyang
+AU  - Dang, Kai
+AU  - Lu, Keming
+AU  - Bao, Keqin
+AU  - Yang, Kexin
+AU  - Yu, Le
+AU  - Li, Mei
+AU  - Xue, Mingfeng
+AU  - Zhang, Pei
+AU  - Zhu, Qin
+AU  - Men, Rui
+AU  - Lin, Runji
+AU  - Li, Tianhao
+AU  - Xia, Tingyu
+AU  - Ren, Xingzhang
+AU  - Ren, Xuancheng
+AU  - Fan, Yang
+AU  - Su, Yang
+AU  - Zhang, Yichang
+AU  - Wan, Yu
+AU  - Liu, Yuqiong
+AU  - Cui, Zeyu
+AU  - Zhang, Zhenru
+AU  - Qiu, Zihan
+PY  - 2024
+TI  - Qwen2.5 Technical Report
+T2  - arXiv preprint arXiv:2412.15115
+UR  - https://arxiv.org/abs/2412.15115
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Qwen et al. 2024). Source model-family reference for Qwen2.5-0.5B/1.5B/3B/7B and Qwen2.5-7B-Instruct in OAIF v2.2 E1, F-2, and P2-5 (Ch. 10, App. K §K.8). Exact 42-author arXiv BibTeX attribution (group lead Qwen plus An Yang through Zihan Qiu; v1 Dec 19, 2024, v2 Jan 3, 2025) verified 2026-12-24.
+ER  -
+
+TY  - CONF
+AU  - Roy, Olivier
+AU  - Vetterli, Martin
+PY  - 2007
+TI  - The Effective Rank: A Measure of Effective Dimensionality
+T2  - Proceedings of the 15th European Signal Processing Conference (EUSIPCO 2007)
+SP  - 606
+EP  - 610
+UR  - https://www.eurasip.org/Proceedings/Eusipco/Eusipco2007/Papers/a5p-h05.pdf
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Roy and Vetterli 2007). Methodological reference for Shannon spectral effective rank (erank) in Ch. 10 & App. K (Exp 3 W2). Primary EUSIPCO 2007 proceedings PDF (pp. 606-610) and open-access EURASIP mirror verified by Human AST (2026-12-14).
+ER  -
+
+TY  - JOUR
+AU  - Wilson, Edwin Bidwell
+PY  - 1927
+TI  - Probable Inference, the Law of Succession, and Statistical Inference
+T2  - Journal of the American Statistical Association
+VL  - 22
+IS  - 158
+SP  - 209
+EP  - 212
+DO  - 10.1080/01621459.1927.10502953
+UR  - https://doi.org/10.1080/01621459.1927.10502953
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Wilson 1927). Methodological reference for two-sided unrounded Wilson score confidence intervals (inverted score interval, not Clopper-Pearson exact binomial) in OAIF §K.5 three-state adjudication (App. K §K.5, §K.8). Vol. 22, No. 158, pp. 209-212 and DOI verified 2026-12-24.
+ER  -
+
+TY  - CONF
+AU  - Xu, Yilun
+AU  - Zhao, Shengjia
+AU  - Song, Jiaming
+AU  - Stewart, Russell
+AU  - Ermon, Stefano
+PY  - 2020
+TI  - A Theory of Usable Information under Computational Constraints
+T2  - International Conference on Learning Representations (ICLR 2020)
+UR  - https://arxiv.org/abs/2002.10689
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Xu et al. 2020). Conceptual precursor for predictive V-information in Ch. 1 & Ch. 10. Primary ICLR 2020 and arXiv:2002.10689v1 PDF (24 pp.) verified by Human AST (2026-12-14).
+ER  -
+
+TY  - CONF
+AU  - Yan, Jihui
+AU  - Yang, Xiaocui
+AU  - Wang, Daling
+AU  - Feng, Shi
+AU  - Zhang, Yifei
+AU  - Zhao, Yinzhi
+PY  - 2025
+TI  - SemanticCamo: Jailbreaking Large Language Models through Semantic Camouflage
+T2  - Findings of the Association for Computational Linguistics: ACL 2025
+CY  - Vienna, Austria
+SP  - 14427
+EP  - 14452
+DO  - 10.18653/v1/2025.findings-acl.745
+UR  - https://aclanthology.org/2025.findings-acl.745/
+N1  - OAIF-LIT metadata-only entry; Chicago 18th Author-Date key: (Yan et al. 2025). All 6 full author names (correcting legacy draft first author "Jun" to verified Jihui Yan), ACL 2025 Findings pagination (pp. 14427-14452, 26 pp.), DOI, and ACL Anthology URL verified by Human AST & ACL Anthology (2026-12-14).
+ER  -
+
+TY  - GEN
+AU  - DeepMind
+PY  - 2026a
+TI  - Gemini (Gemini 3.1 Pro) — Human-Directed, AI-Assisted Foundational Co-Construction of the OAIF Inventory Normalization Table and Terminology Locks (with ChatGPT 5.4/5.5) and Early Open Exploration / Interpretative Information Entropy (IIE) Formalizations
+ET  - Gemini 3.1 Pro (March-May 2026 sessions)
+PB  - Google DeepMind (Spring 2026 Foundational Architecture and Exploration Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (DeepMind 2026a; title-alphabetical 2026a precedes 2026b per CMOS 18th §15.20). Model lineage & era: Gemini 3.1 Pro, March-May 2026 (verified archive SHA-12 anchor E96B009062A7 and 258 thesis-structure segments in C:\OAIF_History_and_Manuals\). Records Human-Directed, AI-Assisted Foundational Development of the OAIF Inventory Normalization Table and OAIF Terminology Locks (in cross-architecture partnership with ChatGPT 5.4/5.5) alongside early IIE formalizations without conferring legal authorship or ethical accountability on any tool-class LLM (100% authorship and accountability held by Human AST Yi-Wei "Charlotte" Lee; OAIF Appendix H AST_CONFIG).
+ER  -
+
+TY  - GEN
+AU  - DeepMind
+PY  - 2026b
+TI  - Gemini (Gemini 4, Argon and Neon Session Lineages) — Bilingual Normalization (Inventory v1.1), Cross-Platform Audit Adaptation, Main Thesis v2.0-v2.2 Production, Presentation Typesetting, and Multi-Wave Empirical Verification Harnesses
+ET  - Gemini 4 Argon / Neon (October-December 2026 sessions)
+PB  - Google DeepMind (2026 Normalization, Drafting, Typesetting, and Empirical Verification Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (DeepMind 2026b; title-alphabetical 2026b follows 2026a per CMOS 18th §15.20). Model lineage & era: Gemini 4 (Argon and Neon session lineages), October-December 2026. Workspace release commits (845086b, 1bd2303, e2e23e3) and 26 historical baseline groups plus 46_ final closure (53714FC9DD24) verified in C:\OAIF_Project\. Records Human-Directed, AI-Assisted production and verification provenance without conferring legal authorship or ethical accountability on any tool-class LLM (100% authorship and accountability held by Human AST Yi-Wei "Charlotte" Lee; OAIF Appendix H AST_CONFIG).
+ER  -
+
+TY  - GEN
+AU  - OpenAI
+PY  - 2025
+TI  - ChatGPT (GPT-5.1 / GPT-5.2) — Collaborative Structural Formalizations for the Open Axiomatic Integration Framework (OAIF v2.1/v3.0 Initial Manuscript and Appendix Verification Blueprints)
+ET  - GPT-5.1 and GPT-5.2 (December 2025 sessions)
+PB  - OpenAI (December 2025 Session Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (OpenAI 2025). Model lineage & era: ChatGPT (GPT-5.1 / GPT-5.2), December 2025 (verified archive SHA-12 anchors 08223288D688, CA8E0DC771DC in C:\OAIF_History_and_Manuals\). Records Human-Directed, AI-Assisted initial structural drafting provenance without conferring legal authorship or ethical accountability on any tool-class LLM (100% authorship and accountability held by Human AST Yi-Wei "Charlotte" Lee; OAIF Appendix H AST_CONFIG).
+ER  -
+
+TY  - GEN
+AU  - OpenAI
+PY  - 2026a
+TI  - ChatGPT (ChatGPT 5.4 and ChatGPT 5.5) — Human-Directed, AI-Assisted Foundational Co-Construction of the OAIF Inventory Normalization Table (v1.0) and OAIF Terminology Locks Architecture
+ET  - ChatGPT 5.4 and ChatGPT 5.5 (April 21-May 21, 2026 sessions; in cross-architecture collaboration with Gemini 3.1 Pro)
+PB  - OpenAI (April-May 2026 Foundational Normalization Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (OpenAI 2026a; title-alphabetical 2026a precedes 2026b per CMOS 18th §15.20). Model lineage & era: ChatGPT 5.4 (Apr 21-24, 2026; SHA-12 anchors 47297F308328, 392247070A08, 56FA5EFB4396) and ChatGPT 5.5 (May 8-21, 2026; SHA-12 anchors 658C0C6C295D, 7B51F822E629) in C:\OAIF_History_and_Manuals\. Records Human-Directed, AI-Assisted Foundational Development of the OAIF Inventory Normalization Table (v1.0, 2026-04-28) and OAIF Terminology Locks in partnership with Gemini 3.1 Pro without conferring legal authorship or ethical accountability on any tool-class LLM (100% authorship and accountability held by Human AST Yi-Wei "Charlotte" Lee; OAIF Appendix H AST_CONFIG).
+ER  -
+
+TY  - GEN
+AU  - OpenAI
+PY  - 2026b
+TI  - ChatGPT (ChatGPT 6.2 and ChatGPT 6.3, Astra Read-Only Audit Lineage) — Cross-Architecture Red-Team Audits, Bounded Anti-Deadlock Governance, and Multi-Wave Empirical Blind Audits for OAIF Inventory v1.1 and Main Thesis v2.0-v2.2
+ET  - ChatGPT 6.2 and ChatGPT 6.3 Astra (November-December 2026 read-only audit sessions)
+PB  - OpenAI (2026 Read-Only Audit Archives; Human AST: Yi-Wei "Charlotte" Lee)
+N1  - Chicago 18th Author-Date provenance entry: (OpenAI 2026b; title-alphabetical 2026b follows 2026a per CMOS 18th §15.20). Model lineage & era: ChatGPT 6.2 and ChatGPT 6.3 (Astra read-only audit node), November-December 2026. SHA-256 audit deliveries archived in C:\OAIF_Project\07_audit_logs\cross_node_relay\from_astra\ and 26 historical baseline groups plus 46_ final closure. Records Human-Directed, AI-Assisted red-team audit provenance without conferring legal authorship or ethical accountability on any tool-class LLM (100% authorship and accountability held by Human AST Yi-Wei "Charlotte" Lee; OAIF Appendix H AST_CONFIG).
+ER  -

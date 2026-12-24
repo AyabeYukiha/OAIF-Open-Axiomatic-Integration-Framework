@@ -1,0 +1,25 @@
+# OAIF v2.2 Recommended .gitattributes
+# 1. Freeze legacy v2.1 archived paths as binary (-text) so Git NEVER alters original CRLF/LF bytes:
+08_inventory_v1_1/** -text
+09_thesis_v2_draft/** -text
+10_experiments_c4/** -text
+12_github_release_staging/** -text
+13_thesis_v2_1_empirical/** -text
+14_arxiv_zenodo_release_staging/** -text
+19_colab_followup_experiments/** -text
+20_precursor_v3_data/** -text
+# 2. Enforce clean LF line endings on newly authored v2.2+ scripts & docs:
+22_v2_2_phase1_errata/** text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.jsonl text eol=lf
+# 3. Explicit binary assets:
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.safetensors binary
+*.tar.gz binary

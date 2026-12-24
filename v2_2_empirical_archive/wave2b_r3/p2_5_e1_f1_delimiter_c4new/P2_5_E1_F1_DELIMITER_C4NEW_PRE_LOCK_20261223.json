@@ -1,0 +1,142 @@
+{
+  "study_id": "OAIF_v2_2_P2_5_E1_F1_10Model_Delimiter_And_LeakFree_C4New_v7_5",
+  "version": "v2.2-phase2.wave2b.r7.5",
+  "parent_run": "29_v2_2_phase2_wave2a_r3/WAVE2B_PRE_PLAN_v2_P2_4_AND_P2_5_20261223.md",
+  "blueprint_v2_sha256": "7cf8674c6dcb955d699d50008ca6a9c3887a5c773563e4be144f38447cdc989d",
+  "hypothesis": "Part 1 tests whether historical E1/F-1 integer accuracy ceilings (e.g. 71/90 in Qwen2.5) are caused by unterminated prefix-inequality scoring (s < st) via strict single-factor isolation S_A vs S_B ('\\n' terminator, asserting identical answer token IDs & bounded ans_only_logp diff), verified single-token randomized codes (S_C), and strict-grammar free greedy generation (S_D). Part 2 tests on a strictly disjoint, zero-shortcut 160-graph benchmark (40 cal / 120 held-out; exact equal allocation across all 8 (D2,D3,D4) digit tuples so I(D4;(D2,D3))=0.000000b; exact 50/50 YES/NO per candidate suffix {0,1,2}) whether leak-free C4-new reduces exact log-sum-exp graph-level calibrated NLL vs C1 by <= -0.10 bit/query separately for arithmetic and edge queries.",
+  "estimand": "Part 1: 1-digit (0..9) vs 2-digit (10..12) accuracy & 10/11/12->1 collapse counts across S_A/S_B/S_C/S_D on original 40 graphs (24A9B7179AD8), with explicit historical replication gate status (REPLICATION_MATCH within <=2 BF16/FP16 borderline ties vs HISTORICAL_REPLICATION_FAILURE; GPU prompt-KV-cached S_A/S_B ans_only_logp tolerance <=0.50). Part 2: graph-level (N=120) paired mean exact-LSE calibrated NLL diff C4_new - C1 (bits/query), separately for arithmetic and edge queries, plus depth-stratified arithmetic diagnostic (depth1_n2 zero-upstream vs depth2/3).",
+  "unit": "Part 1: original 30 held-out graphs (150 queries); Part 2: independent held-out graph (N=120; arithmetic & edge strictly separated, never pooled)",
+  "arms": [
+    "Part 1 (orig 40): C0_zero_context_null, C1_tier0_compact, C3_iie_tier1_logic_graph, C4_iie_tier1_plus_t2_trace x {S_A, S_B, S_C, S_D}",
+    "Part 2 (new 160 v2): C0_empty, C1_compact, C3_struct_no_ans, C4_new_leak_free, C4_old_answer_readable_upper_bound, C_filler_equal_len_control (exact full-prompt tokenizer token equality delta_tok==0 hard-asserted whenever len(prompt_c1)<=len(prompt_c4new) across cal & heldout; if ANY prompt has len(prompt_c1)>len(prompt_c4new), C4_new_minus_C_filler primary contract is strictly marked NOT_EVALUABLE_C1_EXCEEDS_C4NEW_LENGTH with full_120_equal_len_claim_valid=False, isolating exact-matched heldout graph subset sensitivity from exploratory unequal-length full-120 diagnostics)"
+  ],
+  "pairing": "Exact shared 40 original graphs (Part 1) and exact shared 160 disjoint v2 graphs (Part 2) across all 10 pinned historical models",
+  "numerical_tolerances_disclosed": {
+    "part1_historical_replication_int_tie_tolerance_queries": 2,
+    "part1_gpu_sa_vs_sb_ans_only_logp_batch_tolerance": 0.5,
+    "part1_dryrun_sa_vs_sb_ans_only_logp_tolerance": 1e-12,
+    "part2_filler_full_prompt_tok_diff_when_c1_le_c4new": 0
+  },
+  "primary_historical_cohort_10_models": [
+    {
+      "model_id": "Qwen/Qwen2.5-0.5B",
+      "family": "Qwen2.5",
+      "pinned_hf_commit_sha": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "dtype": "bfloat16",
+      "part1_joiner": "\\n",
+      "hist_c4_int_k": 71,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-1.5B",
+      "family": "Qwen2.5",
+      "pinned_hf_commit_sha": "8faed761d45a263340a0528343f099c05c9a4323",
+      "dtype": "bfloat16",
+      "part1_joiner": "\\n",
+      "hist_c4_int_k": 71,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-3B",
+      "family": "Qwen2.5",
+      "pinned_hf_commit_sha": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+      "dtype": "bfloat16",
+      "part1_joiner": "\\n",
+      "hist_c4_int_k": 71,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-7B",
+      "family": "Qwen2.5",
+      "pinned_hf_commit_sha": "d149729398750b98c0af14eb82c78cfe92750796",
+      "dtype": "bfloat16",
+      "part1_joiner": "\\n",
+      "hist_c4_int_k": 71,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "family": "Qwen2.5",
+      "pinned_hf_commit_sha": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "dtype": "bfloat16",
+      "part1_joiner": "\\n",
+      "hist_c4_int_k": 71,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "EleutherAI/pythia-410m-deduped",
+      "family": "Pythia",
+      "pinned_hf_commit_sha": "c4fc8d586d62df497f1f9b69d66d3ca419992d3e",
+      "dtype": "float16",
+      "part1_joiner": "\\n\\n",
+      "hist_c4_int_k": 16,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "EleutherAI/pythia-1b-deduped",
+      "family": "Pythia",
+      "pinned_hf_commit_sha": "7199d8fc61a6d565cd1f3c62bf11525b563e13b2",
+      "dtype": "float16",
+      "part1_joiner": "\\n\\n",
+      "hist_c4_int_k": 16,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "EleutherAI/pythia-1.4b-deduped",
+      "family": "Pythia",
+      "pinned_hf_commit_sha": "554d9c1bae3877f740aece41feb90f912cf9fedc",
+      "dtype": "float16",
+      "part1_joiner": "\\n\\n",
+      "hist_c4_int_k": 30,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "EleutherAI/pythia-2.8b-deduped",
+      "family": "Pythia",
+      "pinned_hf_commit_sha": "7d977fed8c4ce9649816af8cd5fe36a639cbe5b2",
+      "dtype": "float16",
+      "part1_joiner": "\\n\\n",
+      "hist_c4_int_k": 17,
+      "hist_c4_int_n": 90
+    },
+    {
+      "model_id": "EleutherAI/pythia-6.9b-deduped",
+      "family": "Pythia",
+      "pinned_hf_commit_sha": "372b1c08d9b5b0fc18ce86bbf294930e26e66ed5",
+      "dtype": "float16",
+      "part1_joiner": "\\n\\n",
+      "hist_c4_int_k": 81,
+      "hist_c4_int_n": 90
+    }
+  ],
+  "data_revision": "Part1_orig40_24A9B7179AD8_and_Part2_new160_v2_seed2026122325_B2CF9191AFE2",
+  "generator_sha256": "70a7351c94d38ee43f4d11f51b19ccbb4f37562a26f7492c1476263e389092a7",
+  "code_revision": "30_v2_2_phase2_wave2b/p2_5_e1_f1_delimiter_c4new",
+  "input_sha256": {
+    "part1_orig40_dataset_sha256": "24a9b7179ad89065616ea9190faf7f0b1f82407390178bb834d1ebe276c4e053",
+    "part2_new160_v2_dataset_sha256": "b2cf9191afe2ec4e4127e337423d9133a5ec2c762ae09b85e4507945466ff19b",
+    "wave2b_blueprint_v2": "7cf8674c6dcb955d699d50008ca6a9c3887a5c773563e4be144f38447cdc989d"
+  },
+  "split_ids": [
+    "Part1_orig40 (10 cal / 30 heldout; 71 1-digit + 19 2-digit int, 60 YES/NO)",
+    "Part2_new160_v2 (40 cal / 120 heldout; exact 5/tuple cal & 15/tuple heldout across all 8 (D2,D3,D4) tuples; exact 40/80 YES/NO per candidate suffix {0,1,2} in heldout)"
+  ],
+  "seeds": {
+    "part1_graph_seed": 20261219,
+    "part2_v2_graph_seed": 2026122325,
+    "bootstrap_and_mc_perm_seed": 2026122355
+  },
+  "hardware": "Google Colab exact NVIDIA L4 (regex \\bL4\\b rejecting L40S/T4, SM>=8.0 native non-emulated BF16, transformers>=4.46.0, safetensors>=0.4.5)",
+  "precision": "Qwen2.5: BF16; Pythia: FP16 (matching exact historical E1/F-1 dtypes); verifies canonical index/weight_map shards exist via safe relative paths OR legitimate HF Hub 0.x per-repo (`../../blobs/<digest>`) / HF Hub 1.x shared content-addressed (`../../../blobs/<hex2>/<hex40|64>`) symlinks (blocking traversal, non-digest files & cross-repo symlinks), validates real safetensors headers (incl. tensor shapes) OR zero-exec PyTorch ZIP pickle tensor keys using unforgeable private classes (_PklGlobal/_PklPersId/_PklTorchTensor) + explicit torch._utils rebuild allowlist + mandatory rebuild_op_count>=1 & persid_op_count>=1 (rejecting ordinary Python tuple forgery, ordinary ZIPs & junk 0x80), and cross-checks 100% of live loaded model named parameters against shard tensor keys allowing ONLY empirically storage-proved tied aliases OR explicit canonical architecture key renames (CANONICAL_CHECKPOINT_KEY_RENAMES: GPTNeoX embed_out.weight -> lm_head.weight, requiring source key in shard, loading_info confirming target not in missing_keys & source not in unexpected_keys, and exact tensor shape match when header shapes exist) + output_loading_info=True zero mismatches/errors and unexpected_keys restricted strictly to documented non-parameter legacy causal-mask/rotary buffer suffixes (.attention.bias, .attention.masked_bias, .rotary_emb.inv_freq)",
+  "metric": "exact_logsumexp_graph_level_calibrated_NLL_bits_C4_new_minus_C1 (zero 1e-12 clipping), digit1_vs_digit2_acc, parse_ok_rate, per_token_logp",
+  "threshold_source": "OAIF §K.5 Class II threshold <= -0.10 bit/query evaluated strictly on UNROUNDED float64 CI",
+  "direction": "CLASS_II_LOWER_IS_BETTER (<= -0.10 bit/query; separate k5_raw_verdict vs holm_reject_null0 vs joint_confirmatory_verdict)",
+  "ci_method": "10000_resample_graph_level_paired_bootstrap_95ci_unrounded_float64 + B=10000_monte_carlo_paired_sign_flip_approximation_(k+1)/(B+1)_H0_diff_eq_0_NOT_exact_2pow120",
+  "alpha": 0.05,
+  "multiplicity_family": "Fixed planned m_planned=5 within-family Holm-Bonferroni (Qwen2.5 m=5; Pythia m=5) on H0: mean_diff == 0.0, requiring unique pre-registered cohort model IDs per family. P0-05-03 HARD RULE: If budget abort or duplicate IDs leave m_completed < m_planned, Holm m is NEVER shrunk; incomplete family outputs holm_adjusted_p_full=None, holm_reject_null0=False, and joint_confirmatory_verdict=NOT_EVALUABLE_INCOMPLETE_FAMILY.",
+  "exclusions": "none (for C4_new_minus_C_filler only: if C1 exceeds C4-new token length on any prompt, full-120 equal-length claim is marked NOT_EVALUABLE and matched-subset sensitivity discloses exact excluded graph count)",
+  "missingness": "none",
+  "stop_rule": "Fixed 10 historical models + true monotonic deadline BudgetClock (`--max-wall-sec 8400`, `120s` reserve, outer notebook watchdog `8700s`) checked before model load, per-query across Part 1 (S_A/S_B/S_C/S_D) & Part 2, AND via zero-TOCTOU 5/5 pre-fsync 4-gate atomic finalizer (stages & fsyncs all 5 files including `tar.gz.staging.tmp` and `.commit.json.staging.tmp` without swallowing `OSError` BEFORE Gate 2 and BEFORE ANY os.replace; emits post-replace atomic `.tar.gz.published.json` proof `OAIF_WAVE2B_PUBLISH_PROOF_v7` after Gate 3/4). Runner verifier & Cell 3 pin pre-locked `EXPECTED_HARD_CAP_SEC = 8400.0` and `EXPECTED_MODELS_TARGET = 10` rather than trusting receipts, require independent external `RUN_START_TS`/`RUN_END_TS` on `completed_all=True`, enforce `(RUN_END_TS - RUN_START_TS) <= 8400` & OS `st_mtime`, reject missing commit/publish proofs & duplicate tar members, and verify exact unique pre-registered cohort prefix per-model partial JSON deliverables.",
+  "cost_cap": "estimated_6_to_12_CU_enforced_monotonic_cap_8400s_le_16_CU",
+  "timestamp_utc": "2026-12-23T11:02:39.711952+00:00"
+}

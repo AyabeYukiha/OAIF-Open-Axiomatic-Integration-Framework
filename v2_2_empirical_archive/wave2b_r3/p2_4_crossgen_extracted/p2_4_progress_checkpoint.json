@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-23T16:39:45.337928+00:00",
+  "completed_lineages": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "target_lineages": 6,
+  "elapsed_sec": 8835.5,
+  "remaining_work_sec": 2744.5,
+  "lineage_durations_sec": [
+    1442.3,
+    1441.9,
+    1445.2,
+    1442.5,
+    1446.2,
+    1442.3
+  ]
+}

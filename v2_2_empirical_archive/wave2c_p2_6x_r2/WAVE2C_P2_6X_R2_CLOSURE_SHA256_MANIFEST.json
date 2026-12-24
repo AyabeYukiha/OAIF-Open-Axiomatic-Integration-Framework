@@ -1,0 +1,63 @@
+{
+  "manifest_id": "OAIF_v2_2_Phase2_Wave2C_P2_6X_PostExecution_R2_Closure_Manifest",
+  "timestamp_utc": "2026-12-24T08:31:08.442925+00:00",
+  "file_count": 3,
+  "package_root_sha256": "b681b0ebcaa4392036ba47757394d5d6c1d1b746332b5d1eb2a458f5bdc8eee3",
+  "frozen_26_baselines_verified": {
+    "27_core": "64/64 (root=F3E01385118F)",
+    "28_wave2a_r2": "13/13 (root=770A68647ED4, manifest=521CBDB4AFF2)",
+    "29_wave2a_r3": "7/7 (root=14292F97D043, manifest=9E4EF7F7AAB1)",
+    "26_errata5_e5": "30C003F33967",
+    "20_pass1": "150/150",
+    "21_hf_staging": {
+      "model_OAIF-Nano-19M-Tier0-Compact": "5/5",
+      "model_OAIF-Nano-19M-Tier12-IIE-Decomp": "5/5",
+      "model_OAIF-Qwen25VL3B-Vision-Boundary-LoRA-v2": "5/5",
+      "dataset_OAIF-Empirical-Bench-v2": "82/82",
+      "space_OAIF-SLayer-Deterministic-Auditor": "5/5"
+    },
+    "30_wave2b_prelock": "9/9 (root=BF0968BDDD24, manifest=4EC2596556CC)",
+    "30_wave2b_pass1_complete": "24/24 (root=70E53FAEB028, manifest=DEFF457B4E5C)",
+    "30_p25_merged_10model": "3/3 (root=B9626A96E769, manifest=8C9473412F19)",
+    "30_wave2b_r2_closure": "4/4 (root=2F466FA345CF, manifest=E2E7B5A8B2ED)",
+    "30_wave2b_r3_closure": "4/4 (root=5CB4EFF1F8A1, manifest=3D7CDB0F3A50)",
+    "31_wave2c_p26_v1_frozen": "16/16 (root=88C2E0580C46, manifest=4D82D9D55E31)",
+    "32_wave2c_p26_v2_frozen": "16/16 (root=5FC52AF007C9, manifest=0A0BD119727B)",
+    "33_wave2c_p26_v3_frozen": "16/16 (root=5F22EC4CC014, manifest=481712D55E8D)",
+    "34_wave2c_p26_v4_frozen": "16/16 (root=600B3DBC01E2, manifest=AF4844745B0C)",
+    "35_wave2c_p26_v5_frozen": "16/16 (root=B9AC26A5A63B, manifest=F73100FE8326)",
+    "36_wave2c_p26_v6_frozen": "16/16 (root=27D47216AAFC, manifest=A75EF637C663)",
+    "37_wave2c_p26_v7_frozen": "16/16 (root=D35421136D1A, manifest=CAB3D3F15D37)",
+    "38_wave2c_p26_v7_errata1_frozen": "16/16 (root=439F0F027236, manifest=3C7DAD6E1EE8)",
+    "39_wave2c_p26_results_pass1_frozen": "28/28 (root=B83689C8A116, manifest=B319980C8D1B)",
+    "40_wave2c_p26_results_r2_frozen": "4/4 (root=CC3CB5CDE69D, manifest=F2191A99B2BE)",
+    "41_wave2c_p26_results_r3_frozen": "3/3 (root=397796C4A9D4, manifest=71E31898A26B)",
+    "42_wave2c_p26x_v1_frozen": "37/37 (root=3FC8198513C0, manifest=D5A4C8EA7DA3)",
+    "43_wave2c_p26x_v2_frozen": "37/37 (root=AC84DD27F9B7, manifest=00E654A9EA3E)",
+    "44_wave2c_p26x_v3_prelock_frozen": "37/37 (root=CBE999E32B78, manifest=EF4DB5099859)",
+    "45_wave2c_p26x_results_pass1_frozen": "39/39 (root=BF9A679E3932, manifest=2FDC37656146)"
+  },
+  "r2_closure_verification": {
+    "POST_X01_u6_v2_512x320_verified": true,
+    "POST_X02_bounded_hypothesis_framing_verified": true,
+    "POST_X03_ocr_299_440_overlap_27_item_diffs_4_verified": true,
+    "editorial_sample_cards_full_and_crop_verified": true
+  },
+  "pyc_count_21_checked_dirs": 0,
+  "raw_forbidden_term_byte_hits_all_files": 0,
+  "zero_0x08_backspace_bytes_all_text_files": 0,
+  "files": {
+    "TO_ASTRA_P2_6X_POST_EXECUTION_R2_CLOSURE_BRIEF_20261224.md": {
+      "bytes": 4580,
+      "sha256": "ccebc4caa9d15df48f6dffbac9cf2aa3af12faffb77d4455994c9db67c509c0d"
+    },
+    "WAVE2C_P2_6X_POST_EXECUTION_RESULTS_REPORT_R2_20261224.md": {
+      "bytes": 42502,
+      "sha256": "e6907cd6459fe8d5a4a2ee22bf4fbe9abfaade3be31733707e6ea7a5ffce9e3a"
+    },
+    "verify_and_seal_p2_6x_results_r2.py": {
+      "bytes": 19681,
+      "sha256": "f3f4f39059cfabcad917781d567e8a6b18552dba66ab0882e3df43d50f3399a1"
+    }
+  }
+}

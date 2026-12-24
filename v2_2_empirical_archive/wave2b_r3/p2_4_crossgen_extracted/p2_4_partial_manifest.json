@@ -1,0 +1,121 @@
+{
+  "manifest_id": "OAIF_v2_2_P2_4_CrossGen_Outputs_Manifest",
+  "timestamp_utc": "2026-12-23T16:39:46.794591+00:00",
+  "gpu_name": "NVIDIA L4",
+  "total_elapsed_sec": 8835.5,
+  "file_count": 28,
+  "files": {
+    "lineage0_checkpoints/L0_Arm_A_compact_C0_G0.safetensors": {
+      "bytes": 9951808,
+      "sha256": "3686195f1b4a689fd10bc85569074705cf5e6dd5a5d1d4496b7854e480776e26"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C1_G1.safetensors": {
+      "bytes": 9951808,
+      "sha256": "347bd0d4e34b43300e1f0e5e550446a43cbb57e83bebafeb62c7b7abf612f959"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C1_G2.safetensors": {
+      "bytes": 9951808,
+      "sha256": "de6ea968a3c7ae621ffea1fa01c931583c9b29d6c45b687d8a0ab63eca3b343f"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C1_G3.safetensors": {
+      "bytes": 9951808,
+      "sha256": "2edf3161e6e837eeee9369513a60ed8afeba09ed0e2a487f486ae74e77230c6e"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C23_shared_G1.safetensors": {
+      "bytes": 9951808,
+      "sha256": "26a5908858693f148fb0a082733859681356b22724de9dd05c0edfe30c9d01f4"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C2_G2.safetensors": {
+      "bytes": 9951808,
+      "sha256": "69801f33ac84da3edea3ab64d946499179d6cb279f203a27fbbe71c1a0b13158"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C2_G3.safetensors": {
+      "bytes": 9951808,
+      "sha256": "0fa360c902fd5cfd8a72294b140907d7309da8ec913d996ab96bde106703db1d"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C3_G2.safetensors": {
+      "bytes": 9951808,
+      "sha256": "f3987fac41bd4fe91927b73f4fbe310d4d2a126984fbc61a6802e6621b13bfa4"
+    },
+    "lineage0_checkpoints/L0_Arm_A_compact_C3_G3.safetensors": {
+      "bytes": 9951808,
+      "sha256": "09e2799633a4f7dcc62285dd302c39bd3bde0afa7b768491b0c98a9608ee0b58"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C0_G0.safetensors": {
+      "bytes": 9951808,
+      "sha256": "d026fd9f60c0cd73216f9457218174e383662315ef6f1407da260421f85e9b64"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C1_G1.safetensors": {
+      "bytes": 9951808,
+      "sha256": "cded2fda1902a4a2bc6002a68d7f1ccedcf5a83beb104c5c1322a5a7a6ba39dd"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C1_G2.safetensors": {
+      "bytes": 9951808,
+      "sha256": "c79090f7004b42f4b08256c805fa16745503ae9ad06b5886bc5d16b87f849ebc"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C1_G3.safetensors": {
+      "bytes": 9951808,
+      "sha256": "81ae780328652a09705c4ae617ab3739e8fec909a4a545970437532088f64ee6"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C23_shared_G1.safetensors": {
+      "bytes": 9951808,
+      "sha256": "9291e72f884beb89a956e65d60a62a3c8e061ce9e3b037e4bf632476c2345667"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C2_G2.safetensors": {
+      "bytes": 9951808,
+      "sha256": "5d53525d3d6d9539e138b578dac25dddeb39800457e9aadb9c734473516e208b"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C2_G3.safetensors": {
+      "bytes": 9951808,
+      "sha256": "da95c1e72d31059c2c56470a20903010bda846534d66533f712babeb7a8bac8b"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C3_G2.safetensors": {
+      "bytes": 9951808,
+      "sha256": "d29f95def182c5eab4b8b93527a65e738efb77820a63235dfe596acaa92b3526"
+    },
+    "lineage0_checkpoints/L0_Arm_B_trace_C3_G3.safetensors": {
+      "bytes": 9951808,
+      "sha256": "7c2c1152312738a78c714b464f724e26bc33a0bef774cf6cccc83f0dadde2b9f"
+    },
+    "p2_4_checkpoint_sha256_ledger.json": {
+      "bytes": 120741,
+      "sha256": "f40b9980247c86d13661a3d1dbe2c6989b72b1f76bf8070c5757f9400b512b4d"
+    },
+    "p2_4_eval_ledger_full.jsonl": {
+      "bytes": 24133284,
+      "sha256": "9a810ff53b09a29e6b873135f8626c1e8bd98e1bc37f2ef03fe07619061ae307"
+    },
+    "p2_4_handoff_artifacts_ledger.jsonl": {
+      "bytes": 257016164,
+      "sha256": "557b166ec727032337853ed07fc31dbb5d950fedc91ec0c4c746dd7e3c81ab7a"
+    },
+    "p2_4_partial_lineage_L0.json": {
+      "bytes": 128922,
+      "sha256": "e4dcbc0b2f3c6c3f678995a47e4ecaf9a647eb50f3cd8996c38e2cf2ca5a409e"
+    },
+    "p2_4_partial_lineage_L1.json": {
+      "bytes": 128982,
+      "sha256": "933fb8d04ddc7d976908514bdcfb2ad82e01f145840a6448f5e3172589ef85a3"
+    },
+    "p2_4_partial_lineage_L2.json": {
+      "bytes": 128912,
+      "sha256": "128c5bbabc1ca249e5fc7f528ffef50e4f199acda78161fa448373a63a386505"
+    },
+    "p2_4_partial_lineage_L3.json": {
+      "bytes": 128917,
+      "sha256": "4b89cba367ca54af4cca21760f32dde6719819d9b6c547a5150088e9d83feae2"
+    },
+    "p2_4_partial_lineage_L4.json": {
+      "bytes": 128915,
+      "sha256": "2a77f46336ef69905f659b037857aaf22304070f3c60059c1f8e23e4964d469e"
+    },
+    "p2_4_partial_lineage_L5.json": {
+      "bytes": 128890,
+      "sha256": "af66c9adca4078556695c79543279567cb122a717eeab49c040572cc564f4d08"
+    },
+    "p2_4_progress_checkpoint.json": {
+      "bytes": 316,
+      "sha256": "cc48ea3cb4167139c56b1203331c706cdecdae76547d0f7fc014b9be3c59a73c"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="920" height="595" viewBox="0 0 920 595">
+  <rect x="0" y="0" width="920" height="595" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 2｜OAIF v2.1 非語義模組管線與 S-Layer 語義邊界層閘門</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">精簡為「縮寫＋全稱＋正典 [鎖碼]」，細節請查 Master Locks。虛線灰底＝黃區模組（VI.1.4）。</text>
+  <line x1="28" y1="68" x2="892" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <text x="124" y="90" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#2B2B2B">1. 紀錄層（III.A.1）</text>
+  <text x="336" y="90" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#2B2B2B">2. 檔案庫（III.A.2）</text>
+  <text x="548" y="90" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#2B2B2B">3. 邊界設施（III.A.3）</text>
+  <text x="788" y="90" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#2B2B2B">4. 邊界閘門與移交</text>
+  <rect x="28.0" y="154.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="124.0" y="184.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">CTR</text>
+  <text x="124.0" y="206.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">連續性軌跡紀錄器</text>
+  <text x="124.0" y="225.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[II-03-115]</text>
+  <rect x="240.0" y="154.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="336.0" y="184.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">CTA</text>
+  <text x="336.0" y="206.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">連續性軌跡檔案庫</text>
+  <text x="336.0" y="225.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[II-03-116]</text>
+  <rect x="452.0" y="154.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="548.0" y="184.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">CSSI</text>
+  <text x="548.0" y="206.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">跨結構語義介面</text>
+  <text x="548.0" y="225.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-03-OV-085]</text>
+  <line x1="220.0" y1="197.0" x2="240.0" y2="197.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="240.0,197.0 231.8,200.7 231.8,193.3" fill="#111111"/>
+  <rect x="28.0" y="254.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="124.0" y="284.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">RIP</text>
+  <text x="124.0" y="306.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">原始互動池</text>
+  <text x="124.0" y="325.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-01-OV-069]</text>
+  <rect x="240.0" y="254.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="336.0" y="284.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">NIA</text>
+  <text x="336.0" y="306.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">非語義互動檔案庫</text>
+  <text x="336.0" y="325.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[II-03-117]</text>
+  <rect x="452.0" y="254.0" width="192.0" height="86.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="548.0" y="284.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">SBMAP［黃區］</text>
+  <text x="548.0" y="306.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">語義邊界映射協議</text>
+  <text x="548.0" y="325.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-03-OV-088]</text>
+  <line x1="220.0" y1="297.0" x2="240.0" y2="297.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="240.0,297.0 231.8,300.7 231.8,293.3" fill="#111111"/>
+  <rect x="28.0" y="354.0" width="192.0" height="86.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="124.0" y="384.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">SFCE［黃區］</text>
+  <text x="124.0" y="406.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">無語義壓縮引擎</text>
+  <text x="124.0" y="425.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-01-OV-070]</text>
+  <rect x="240.0" y="354.0" width="192.0" height="86.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="336.0" y="384.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">SCA［黃區］</text>
+  <text x="336.0" y="406.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">結構壓縮檔案庫</text>
+  <text x="336.0" y="425.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[II-03-118]</text>
+  <rect x="452.0" y="354.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="548.0" y="384.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">SBT</text>
+  <text x="548.0" y="406.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">語義邊界標籤集</text>
+  <text x="548.0" y="425.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-03-OV-089]</text>
+  <line x1="220.0" y1="397.0" x2="240.0" y2="397.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="240.0,397.0 231.8,400.7 231.8,393.3" fill="#111111"/>
+  <rect x="28.0" y="454.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="124.0" y="484.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">ENIL</text>
+  <text x="124.0" y="506.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">倫理中立影響日誌器</text>
+  <text x="124.0" y="525.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-01-OV-071]</text>
+  <rect x="240.0" y="454.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="336.0" y="484.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">IRA</text>
+  <text x="336.0" y="506.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">影響重現檔案庫</text>
+  <text x="336.0" y="525.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[II-03-119]</text>
+  <rect x="452.0" y="454.0" width="192.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="548.0" y="484.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.2" font-weight="700" fill="#111111">IG-SBTM</text>
+  <text x="548.0" y="506.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">跨世代語義邊界轉換</text>
+  <text x="548.0" y="525.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">[III-A-03-OV-090]</text>
+  <line x1="220.0" y1="497.0" x2="240.0" y2="497.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="240.0,497.0 231.8,500.7 231.8,493.3" fill="#111111"/>
+  <line x1="442" y1="197" x2="442" y2="497" stroke="#111111" stroke-width="1.5"/>
+  <line x1="432" y1="197" x2="442" y2="197" stroke="#111111" stroke-width="1.4"/>
+  <line x1="442.0" y1="197.0" x2="452.0" y2="197.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="452.0,197.0 443.8,200.7 443.8,193.3" fill="#111111"/>
+  <line x1="432" y1="297" x2="442" y2="297" stroke="#111111" stroke-width="1.4"/>
+  <line x1="442.0" y1="297.0" x2="452.0" y2="297.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="452.0,297.0 443.8,300.7 443.8,293.3" fill="#111111"/>
+  <line x1="432" y1="397" x2="442" y2="397" stroke="#111111" stroke-width="1.4"/>
+  <line x1="442.0" y1="397.0" x2="452.0" y2="397.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="452.0,397.0 443.8,400.7 443.8,393.3" fill="#111111"/>
+  <line x1="432" y1="497" x2="442" y2="497" stroke="#111111" stroke-width="1.4"/>
+  <line x1="442.0" y1="497.0" x2="452.0" y2="497.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="452.0,497.0 443.8,500.7 443.8,493.3" fill="#111111"/>
+  <line x1="658" y1="197" x2="658" y2="497" stroke="#111111" stroke-width="1.5"/>
+  <line x1="644" y1="197" x2="658" y2="197" stroke="#111111" stroke-width="1.4"/>
+  <line x1="644" y1="297" x2="658" y2="297" stroke="#111111" stroke-width="1.4"/>
+  <line x1="644" y1="397" x2="658" y2="397" stroke="#111111" stroke-width="1.4"/>
+  <line x1="644" y1="497" x2="658" y2="497" stroke="#111111" stroke-width="1.4"/>
+  <line x1="658.0" y1="286.0" x2="684.0" y2="286.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="684.0,286.0 675.8,289.7 675.8,282.3" fill="#111111"/>
+  <rect x="684.0" y="214.0" width="208.0" height="142.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.8"/>
+  <text x="788.0" y="254.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#111111">S-Layer</text>
+  <text x="788.0" y="276.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">語義邊界層</text>
+  <text x="788.0" y="295.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">[III-A-03-OV-091]</text>
+  <text x="788.0" y="313.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">CP-0..7、CP-Y1..Y3</text>
+  <text x="788.0" y="332.2" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.5" fill="#2B2B2B">輸出：SL_DECISION</text>
+  <rect x="684.0" y="408.0" width="208.0" height="126.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="788.0" y="440.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111111">流道 B → v3.0</text>
+  <text x="788.0" y="462.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">RI_FRAGMENT | SC_REP</text>
+  <text x="788.0" y="480.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">SM_SLOT_MAP | BT_TAGREC</text>
+  <text x="788.0" y="498.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">SL_DECISION</text>
+  <text x="788.0" y="516.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.0" fill="#2B2B2B">（僅限 V.A 五類物件）</text>
+  <line x1="788.0" y1="356.0" x2="788.0" y2="408.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="788.0,408.0 784.3,399.8 791.7,399.8" fill="#111111"/>
+  <text x="822.0" y="386.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.8" font-weight="700" fill="#2B2B2B">ALLOW</text>
+  <rect x="316.0" y="102.0" width="364.0" height="36.0" rx="4" ry="4" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="498.0" y="121.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.8" font-weight="700" fill="#111111">DENY → 退回外部重新生成（嚴禁內部靜默清洗）</text>
+  <polyline points="788.0,214.0 788.0,120.0 680.0,120.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="680.0,120.0 688.2,116.3 688.2,123.7" fill="#111111"/>
+  <polyline points="316.0,120.0 124.0,120.0 124.0,154.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="124.0,154.0 120.3,145.8 127.7,145.8" fill="#111111"/>
+  <line x1="28" y1="559" x2="892" y2="559" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="580" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：Ch. 4、App. C–G。各模組完整邊界約束請依 [鎖碼] 查閱正規化概念庫存清單 v1.1 主鎖檔。</text>
+</svg>

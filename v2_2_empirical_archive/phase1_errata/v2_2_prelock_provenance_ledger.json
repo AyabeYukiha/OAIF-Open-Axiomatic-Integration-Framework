@@ -1,0 +1,149 @@
+{
+  "errata_version": "v2.2-errata.1",
+  "suites": [
+    {
+      "suite": "v2.1 Exp 1.2 S-Layer",
+      "anchor_rel_path": "10_experiments_c4/suite_1_2_slayer_deterministic/EXP_1_2_SLAYER_PRE_LOCK_20261214.json",
+      "exists": true,
+      "sha256": "a4bb23cc70d8c3a976153a76eadbfc5eb2cc102b6a55f8f29270e26d3fcf881a",
+      "provenance_class": "PRE_RUN_LOCK_FILE_WITH_THRESHOLDS",
+      "note": "Thresholds locked in JSON prior to run; note legacy script rewrote lock if run without --verify-only."
+    },
+    {
+      "suite": "v2.1 Suite A v2",
+      "anchor_rel_path": "10_experiments_c4/suite_a_intergenerational/SUITE_A_PRE_EXECUTION_LOCK_v2_20261214.json",
+      "exists": true,
+      "sha256": "85370c74d2fccf7155343ffc64f75f50c5a0408062e43ab8c86b158c66f7585d",
+      "provenance_class": "PRE_RUN_LOCK_FILE_WITH_THRESHOLDS",
+      "note": "Explicit v1->v2 protocol revision & numeric thresholds."
+    },
+    {
+      "suite": "v2.1 Suite B v2",
+      "anchor_rel_path": "10_experiments_c4/suite_b_sandbox/SUITE_B_PRE_EXECUTION_LOCK_v2_20261214.json",
+      "exists": true,
+      "sha256": "d53e4d20aff97ea276bd5891779add5c2f6ef485e09d54d50b9cd241dd603092",
+      "provenance_class": "PRE_RUN_LOCK_FILE_WITH_THRESHOLDS",
+      "note": "Explicit v1->v2 budget revision & thresholds."
+    },
+    {
+      "suite": "v2.1 Exp 3 Pythia",
+      "anchor_rel_path": "10_experiments_c4/exp3_pytorch_whitebox/EXP_3_PYTORCH_PRE_EXECUTION_LOCK_20261214.json",
+      "exists": true,
+      "sha256": "99f39013a3c0f1904699c92c4f66d9a1de0a048d4bfa698752d0a5d8a46ff531",
+      "provenance_class": "PRE_RUN_LOCK_FILE_WITH_THRESHOLDS",
+      "note": "Explicit W1/W2/W3 lock."
+    },
+    {
+      "suite": "v2.2 F-1 Pythia 5-Scale",
+      "anchor_rel_path": "19_colab_followup_experiments/exp3_pythia_scaling/run_exp3_pythia_scaling_colab.py",
+      "exists": true,
+      "sha256": "e68eed22337df5a00f27c2ba64e382a71056db00af8244127c0f269a74940c4c",
+      "provenance_class": "IN_SCRIPT_DESIGN_NO_STANDALONE_PRELOCK_JSON",
+      "note": "No standalone pre-run lock JSON; parameters locked in script & archived summary."
+    },
+    {
+      "suite": "v2.2 F-2 UCCI Qwen-7B",
+      "anchor_rel_path": "19_colab_followup_experiments/exp2_ucci_power/run_exp2_ucci_power_colab.py",
+      "exists": true,
+      "sha256": "acf45d2f5032b520c300e00e256c01a70747978e20d01068b6e1e639a8fba1f1",
+      "provenance_class": "IN_SCRIPT_DESIGN_NO_STANDALONE_PRELOCK_JSON",
+      "note": "No standalone pre-run lock JSON; thresholds defined in script."
+    },
+    {
+      "suite": "v2.2 F-3 Vision 3B (Demoted)",
+      "anchor_rel_path": "19_colab_followup_experiments/exp3_vision_enum_power/run_exp3_vision_enum_power_colab.py",
+      "exists": true,
+      "sha256": "9d1e8c1b59a564a919eb40d5bc725370cc9928ca2c4933d049bea97c67e02075",
+      "provenance_class": "IN_SCRIPT_DESIGN_DEMOTED_P0_01",
+      "note": "No standalone pre-run lock JSON; demoted under P0-01."
+    },
+    {
+      "suite": "v2.2 U-1 DP Common-Mode",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u1_dp_common_mode/U1_DP_COMMON_MODE_PRE_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "6782b7657120e12b0d4ae6241114f6d4cb670d7223ce5b7f161e7f9c13cc5b80",
+      "provenance_class": "GENERATED_AT_RUNTIME_BY_SCRIPT",
+      "note": "Written at start of run_u1_dp_common_mode_sim.py (R4 qualitative; R3 extra sd check in runner)."
+    },
+    {
+      "suite": "v2.2 U-2 Selection Channel",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u2_selection_channel/U2_SELECTION_CHANNEL_PRE_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "ec7949acce62a6d3e500e0d27df80aac685dace277bba1e2710cb347c4ec257e",
+      "provenance_class": "GENERATED_AT_RUNTIME_BY_SCRIPT",
+      "note": "Written at start of run_u2_selection_channel_sim.py."
+    },
+    {
+      "suite": "v2.2 U-3A Vision Local (Demoted)",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u3_vision_local/U3_VISION_PRE_EXECUTION_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "ac972635d33e48a46885283556bb199bbe3e01c8248218d24393e745555a7d3e",
+      "provenance_class": "PRE_RUN_LOCK_FILE_DEMOTED_P0_01",
+      "note": "Pre-run lock file; Gemma max_tokens=64 deviated from 16; demoted under P0-01."
+    },
+    {
+      "suite": "v2.2 U-3B UCCI Local",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u3b_ucci_local/U3B_UCCI_PRE_EXECUTION_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "58b0c98cc43ea4d12f076862aa3362693357e2b451b060faacd8aa8dba667cb4",
+      "provenance_class": "PRE_RUN_LOCK_FILE_WITH_THRESHOLDS",
+      "note": "Pre-run lock file; subject to P1-05 (10 templates, 40 post-B turns, fenced JSON)."
+    },
+    {
+      "suite": "v2.2 U-4 v2 Mini-ZPES",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u4_mini_zpes/U4_MINI_ZPES_PRE_LOCK_v2_20261221.json",
+      "exists": true,
+      "sha256": "0c292b04b8d6b50bb3baa92414afa2e346e010fcabe9f85fff36e3d2dd2f41eb",
+      "provenance_class": "GENERATED_AT_RUNTIME_WITH_V1_REVISION",
+      "note": "Written at start of v2 script preserving v1 hashes; novelty check restored in v2.2-errata.1."
+    },
+    {
+      "suite": "v2.2 U-5 Dual Nano-19M",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u5_nano_pretrain/U5_NANO_PRETRAIN_PRE_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "0e84eae274272a6aec15edcb8492b11105c0c26bf1629128ac6890bee723e07a",
+      "provenance_class": "PRE_RUN_LOCK_NO_NUMERIC_EFFECT_THRESHOLD",
+      "note": "Pre-run protocol lock without formal numeric effect threshold -> descriptive."
+    },
+    {
+      "suite": "v2.2 U-6 v1 (Permanent HOLD)",
+      "anchor_rel_path": "20_precursor_v3_data/exp_u6_vision_lora_ood/U6_VISION_LORA_OOD_PRE_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "bc11d54e246fbb3c92b6d16502e01044f34ed407c04370adb82cef6aaa676eae",
+      "provenance_class": "PRE_RUN_LOCK_DEMOTED_P0_01_HOLD",
+      "note": "Demoted under P0-01; adapter FE85CE137820 permanently unpublished."
+    },
+    {
+      "suite": "v2.2 E1 Qwen 5-Scale",
+      "anchor_rel_path": "20_precursor_v3_data/exp_e1_cross_arch_iie_scaling/run_e1_cross_arch_iie_colab.py",
+      "exists": true,
+      "sha256": "4dbe487a3b64152cfc93193bce9756e389d1f39d98e401acd8e86e7a3091214a",
+      "provenance_class": "IN_SCRIPT_DESIGN_NO_STANDALONE_PRELOCK_JSON",
+      "note": "No standalone pre-run lock JSON."
+    },
+    {
+      "suite": "v2.2 E2 Neural Mini-ZPES",
+      "anchor_rel_path": "20_precursor_v3_data/exp_e2_neural_mini_zpes/run_e2_neural_mini_zpes_colab.py",
+      "exists": true,
+      "sha256": "d5f0a094f4050e4d593aa3aa4fab964d511fd71ec8750b73f507674aeb5f69b2",
+      "provenance_class": "IN_SCRIPT_DESIGN_NO_STANDALONE_PRELOCK_JSON",
+      "note": "No standalone pre-run lock JSON; docstring 20 seeds vs actual 15 seeds."
+    },
+    {
+      "suite": "v2.2 E3 v1 Vision (Demoted)",
+      "anchor_rel_path": "20_precursor_v3_data/exp_e3_vision_n200_scaling/run_e3_vision_n200_colab.py",
+      "exists": true,
+      "sha256": "db7f8ce8308ae4ccfb612b473d117412c56ff769cb48cd748eee61a10b317dd2",
+      "provenance_class": "IN_SCRIPT_DESIGN_DEMOTED_P0_01",
+      "note": "No standalone pre-run lock JSON; demoted under P0-01."
+    },
+    {
+      "suite": "v2.2 U-6 v2 + E3 v2 Label-Blind",
+      "anchor_rel_path": "20_precursor_v3_data/exp_v2_label_blind_vision/V2_LABEL_BLIND_VISION_PRE_LOCK_20261221.json",
+      "exists": true,
+      "sha256": "a6e10e5107787d864b72dc0f7ade9e5b6f2af80d4beaceb5659fadebdc4e7354",
+      "provenance_class": "PRE_RUN_LOCK_OMITS_NUMERIC_0.05",
+      "note": "Pre-run lock written before Colab run, omits numeric 0.05 -> 5% threshold marked post-hoc from runner code; V22-VIS-CF layout tracker opened."
+    }
+  ]
+}

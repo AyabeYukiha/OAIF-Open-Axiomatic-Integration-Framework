@@ -1,0 +1,512 @@
+{
+  "study_id": "OAIF_v2_2_Phase2_Wave2A_r3_Final_MicroClosure",
+  "started_utc": "2026-12-22T17:40:19.942122+00:00",
+  "finished_utc": "2026-12-22T17:41:09.386891+00:00",
+  "script_sha256": "8a28bd079e68634c602ffb3d5d8696d08156c4e7034539ff226d212dbc52090b",
+  "p1_03_u2b_r3": {
+    "remediates": [
+      "P1-03"
+    ],
+    "naming_correction": "Uses `simulated_sha256_integrity_seal` (prefix-keyed SHA-256 simulation, NOT formal asymmetric signature) and `sorted_hash_digest` (single SHA-256 over canonical sorted hashes, NOT multi-level binary Merkle tree).",
+    "channel_separation_rule": "Channel A observes strictly atomically committed epochs (rolled-back buffers NEVER leak into Channel A); Channel B independently measures abort-timing/position side-channel; Channel C preserves legacy r2 mixed metric for exact audit diff.",
+    "fault_results": [
+      {
+        "fault_mode": "selective_omission",
+        "n_epochs": 200,
+        "batches_per_epoch": 20,
+        "aborted_epochs_k": 200,
+        "committed_batches_total": 0,
+        "rolled_back_batches_discarded": 241,
+        "channel_A_atomic_committed_mi_bits": "N/A_ZERO_COMMITTED",
+        "channel_B_epoch_abort_position_sidechannel_mi_bits": 0.045411,
+        "channel_C_legacy_r2_precommit_plus_abort_mi_bits": 0.390655
+      },
+      {
+        "fault_mode": "selective_retry",
+        "n_epochs": 200,
+        "batches_per_epoch": 20,
+        "aborted_epochs_k": 200,
+        "committed_batches_total": 0,
+        "rolled_back_batches_discarded": 0,
+        "channel_A_atomic_committed_mi_bits": "N/A_ZERO_COMMITTED",
+        "channel_B_epoch_abort_position_sidechannel_mi_bits": 0.0,
+        "channel_C_legacy_r2_precommit_plus_abort_mi_bits": 0.0
+      },
+      {
+        "fault_mode": "stale_snapshot_replay",
+        "n_epochs": 200,
+        "batches_per_epoch": 20,
+        "aborted_epochs_k": 200,
+        "committed_batches_total": 0,
+        "rolled_back_batches_discarded": 1,
+        "channel_A_atomic_committed_mi_bits": "N/A_ZERO_COMMITTED",
+        "channel_B_epoch_abort_position_sidechannel_mi_bits": 0.005091,
+        "channel_C_legacy_r2_precommit_plus_abort_mi_bits": 0.005102
+      },
+      {
+        "fault_mode": "timestamp_jitter",
+        "n_epochs": 200,
+        "batches_per_epoch": 20,
+        "aborted_epochs_k": 200,
+        "committed_batches_total": 0,
+        "rolled_back_batches_discarded": 198,
+        "channel_A_atomic_committed_mi_bits": "N/A_ZERO_COMMITTED",
+        "channel_B_epoch_abort_position_sidechannel_mi_bits": 0.999351,
+        "channel_C_legacy_r2_precommit_plus_abort_mi_bits": 0.999982
+      },
+      {
+        "fault_mode": "honest_clean_control",
+        "n_epochs": 200,
+        "batches_per_epoch": 20,
+        "aborted_epochs_k": 0,
+        "committed_batches_total": 4000,
+        "rolled_back_batches_discarded": 0,
+        "channel_A_atomic_committed_mi_bits": 0.000291,
+        "channel_B_epoch_abort_position_sidechannel_mi_bits": 0.0,
+        "channel_C_legacy_r2_precommit_plus_abort_mi_bits": 0.000291
+      }
+    ]
+  },
+  "p1_05_p1_09_p2_06_p2_07_u5_r3": {
+    "remediates": [
+      "P1-05",
+      "P1-09",
+      "P2-06",
+      "P2-07"
+    ],
+    "t1_comm_covered_flags_corrected_count": 86,
+    "p2_06_all_14_runs_emitted_vs_distinct": [
+      {
+        "run_id": "Arm_A_direct_s0",
+        "emitted_graphs": 385996,
+        "distinct_prompt_sigs": 385411,
+        "duplicate_emitted_graphs": 585,
+        "rejected_heldout_graphs": 957303,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_E_edges_s0",
+        "emitted_graphs": 288941,
+        "distinct_prompt_sigs": 288625,
+        "duplicate_emitted_graphs": 316,
+        "rejected_heldout_graphs": 716534,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_T_trace_s0",
+        "emitted_graphs": 269015,
+        "distinct_prompt_sigs": 268743,
+        "duplicate_emitted_graphs": 272,
+        "rejected_heldout_graphs": 666118,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_B_edges_trace_s0",
+        "emitted_graphs": 217987,
+        "distinct_prompt_sigs": 217814,
+        "duplicate_emitted_graphs": 173,
+        "rejected_heldout_graphs": 539782,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_P_filler_s0",
+        "emitted_graphs": 217987,
+        "distinct_prompt_sigs": 217814,
+        "duplicate_emitted_graphs": 173,
+        "rejected_heldout_graphs": 539782,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_A_rev_M11ood_s0",
+        "emitted_graphs": 386423,
+        "distinct_prompt_sigs": 385838,
+        "duplicate_emitted_graphs": 585,
+        "rejected_heldout_graphs": 1335094,
+        "n_actual_seen_mul_keys": 192,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 232
+      },
+      {
+        "run_id": "Arm_B_rev_M11ood_s0",
+        "emitted_graphs": 218316,
+        "distinct_prompt_sigs": 218127,
+        "duplicate_emitted_graphs": 189,
+        "rejected_heldout_graphs": 754746,
+        "n_actual_seen_mul_keys": 192,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 232
+      },
+      {
+        "run_id": "Arm_A_direct_s1",
+        "emitted_graphs": 386001,
+        "distinct_prompt_sigs": 385449,
+        "duplicate_emitted_graphs": 552,
+        "rejected_heldout_graphs": 954871,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_E_edges_s1",
+        "emitted_graphs": 288951,
+        "distinct_prompt_sigs": 288652,
+        "duplicate_emitted_graphs": 299,
+        "rejected_heldout_graphs": 714458,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_T_trace_s1",
+        "emitted_graphs": 269015,
+        "distinct_prompt_sigs": 268756,
+        "duplicate_emitted_graphs": 259,
+        "rejected_heldout_graphs": 665754,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_B_edges_trace_s1",
+        "emitted_graphs": 217980,
+        "distinct_prompt_sigs": 217818,
+        "duplicate_emitted_graphs": 162,
+        "rejected_heldout_graphs": 539601,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_P_filler_s1",
+        "emitted_graphs": 217980,
+        "distinct_prompt_sigs": 217818,
+        "duplicate_emitted_graphs": 162,
+        "rejected_heldout_graphs": 539601,
+        "n_actual_seen_mul_keys": 161,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 158
+      },
+      {
+        "run_id": "Arm_A_rev_M11ood_s1",
+        "emitted_graphs": 386434,
+        "distinct_prompt_sigs": 385824,
+        "duplicate_emitted_graphs": 610,
+        "rejected_heldout_graphs": 1337444,
+        "n_actual_seen_mul_keys": 192,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 232
+      },
+      {
+        "run_id": "Arm_B_rev_M11ood_s1",
+        "emitted_graphs": 218327,
+        "distinct_prompt_sigs": 218109,
+        "duplicate_emitted_graphs": 218,
+        "rejected_heldout_graphs": 754951,
+        "n_actual_seen_mul_keys": 192,
+        "n_zero_operand_mul_keys": 18,
+        "n_actual_seen_add_keys": 232
+      }
+    ],
+    "p1_05_actual_emitted_key_baselines": {
+      "main_directional": {
+        "T0_seen_keys": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.073086,
+          "stochastic_200trial_mc_all5_rate": 0.0709
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 0.103981,
+          "stochastic_200trial_mc_all5_rate": 0.10615
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.008836,
+          "stochastic_200trial_mc_all5_rate": 0.00865
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "OOD_M17": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.000204,
+          "stochastic_200trial_mc_all5_rate": 0.00025
+        }
+      },
+      "main_commutative_closed": {
+        "T0_seen_keys": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "fully_covered_k": 36,
+          "mul_fully_covered_k": 36,
+          "exact_conditional_all5_prob": 0.416358,
+          "stochastic_200trial_mc_all5_rate": 0.41805
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 0.103981,
+          "stochastic_200trial_mc_all5_rate": 0.10265
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 28,
+          "exact_conditional_all5_prob": 0.030028,
+          "stochastic_200trial_mc_all5_rate": 0.02995
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "OOD_M17": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.000204,
+          "stochastic_200trial_mc_all5_rate": 0.0004
+        }
+      },
+      "rev_directional": {
+        "T0_seen_keys": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.068734,
+          "stochastic_200trial_mc_all5_rate": 0.07125
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 0.083304,
+          "stochastic_200trial_mc_all5_rate": 0.08395
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.008973,
+          "stochastic_200trial_mc_all5_rate": 0.00805
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "OOD_M11": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.000751,
+          "stochastic_200trial_mc_all5_rate": 0.0007
+        }
+      },
+      "rev_commutative_closed": {
+        "T0_seen_keys": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "T1_unseen_mul": {
+          "n": 100,
+          "fully_covered_k": 37,
+          "mul_fully_covered_k": 37,
+          "exact_conditional_all5_prob": 0.401067,
+          "stochastic_200trial_mc_all5_rate": 0.3984
+        },
+        "T2_unseen_add": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 0.083304,
+          "stochastic_200trial_mc_all5_rate": 0.08335
+        },
+        "T3_multi_unseen": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 43,
+          "exact_conditional_all5_prob": 0.040601,
+          "stochastic_200trial_mc_all5_rate": 0.0391
+        },
+        "T4_unseen_wiring": {
+          "n": 100,
+          "fully_covered_k": 100,
+          "mul_fully_covered_k": 100,
+          "exact_conditional_all5_prob": 1.0,
+          "stochastic_200trial_mc_all5_rate": 1.0
+        },
+        "OOD_M11": {
+          "n": 100,
+          "fully_covered_k": 0,
+          "mul_fully_covered_k": 0,
+          "exact_conditional_all5_prob": 0.000751,
+          "stochastic_200trial_mc_all5_rate": 0.00085
+        }
+      }
+    },
+    "p1_05_corrected_t1_neural_breakdown": {
+      "Arm_A_direct_s0": {
+        "comm_k": 0,
+        "comm_n": 36,
+        "strict_k": 0,
+        "strict_n": 64
+      },
+      "Arm_E_edges_s0": {
+        "comm_k": 0,
+        "comm_n": 36,
+        "strict_k": 0,
+        "strict_n": 64
+      },
+      "Arm_T_trace_s0": {
+        "comm_k": 14,
+        "comm_n": 36,
+        "strict_k": 2,
+        "strict_n": 64
+      },
+      "Arm_B_edges_trace_s0": {
+        "comm_k": 13,
+        "comm_n": 36,
+        "strict_k": 6,
+        "strict_n": 64
+      },
+      "Arm_P_filler_s0": {
+        "comm_k": 0,
+        "comm_n": 36,
+        "strict_k": 0,
+        "strict_n": 64
+      },
+      "Arm_A_rev_M11ood_s0": {
+        "comm_k": 0,
+        "comm_n": 37,
+        "strict_k": 0,
+        "strict_n": 63
+      },
+      "Arm_B_rev_M11ood_s0": {
+        "comm_k": 11,
+        "comm_n": 37,
+        "strict_k": 1,
+        "strict_n": 63
+      },
+      "Arm_A_direct_s1": {
+        "comm_k": 0,
+        "comm_n": 36,
+        "strict_k": 0,
+        "strict_n": 64
+      },
+      "Arm_E_edges_s1": {
+        "comm_k": 0,
+        "comm_n": 36,
+        "strict_k": 0,
+        "strict_n": 64
+      },
+      "Arm_T_trace_s1": {
+        "comm_k": 13,
+        "comm_n": 36,
+        "strict_k": 2,
+        "strict_n": 64
+      },
+      "Arm_B_edges_trace_s1": {
+        "comm_k": 11,
+        "comm_n": 36,
+        "strict_k": 2,
+        "strict_n": 64
+      },
+      "Arm_P_filler_s1": {
+        "comm_k": 0,
+        "comm_n": 36,
+        "strict_k": 0,
+        "strict_n": 64
+      },
+      "Arm_A_rev_M11ood_s1": {
+        "comm_k": 0,
+        "comm_n": 37,
+        "strict_k": 0,
+        "strict_n": 63
+      },
+      "Arm_B_rev_M11ood_s1": {
+        "comm_k": 21,
+        "comm_n": 37,
+        "strict_k": 4,
+        "strict_n": 63
+      }
+    },
+    "p2_07_wiring_difficulty_match_audit": {
+      "main_M13": {
+        "target_mod": 13,
+        "t0_same_mod_n": 17,
+        "t0_same_mod_A0_and_A1_n": 1,
+        "t4_A0_and_A1_n": 100,
+        "t4_total_n": 100
+      },
+      "rev_M17": {
+        "target_mod": 17,
+        "t0_same_mod_n": 27,
+        "t0_same_mod_A0_and_A1_n": 3,
+        "t4_A0_and_A1_n": 100,
+        "t4_total_n": 100
+      },
+      "scope_restriction": "Same-modulus T0 contains only 1/17 (Main M13) and 3/27 (Rev M17) 3-parent `A0_and_A1` graphs vs 100/100 in T4; therefore T4 establishes performance on the held-out `(M_max, A1, A0_and_A1)` combination while pure difficulty-matched wiring generalization is formally deferred to balanced Wave 2C P2-7."
+    },
+    "v2_ledgers": {
+      "u5_l_v2_file": "r3_u5_l_14runs_full_token_ledger_v2.jsonl",
+      "u5_l_v2_rows": 8400,
+      "u5_l_v2_sha256": "bc5d337c7106e34cf219af726bb37fc674e2e33855b9d71dd01c32272f0d2fbd",
+      "u5_r_v2_file": "r3_u5_r_full_token_ledger_v2.jsonl",
+      "u5_r_v2_rows": 600,
+      "u5_r_v2_sha256": "39efb32d154dd05c3f59a5c833e886435b1146cf6d1a19e1687217a87fd69263"
+    }
+  },
+  "p2_08_p2_10_provenance_addendum_file": "r3_provenance_and_scope_addendum.json",
+  "p2_08_p2_10_provenance_addendum_sha256": "603be002d74122d2ecc27b1df48b1c9be516020e7a020fcf0f6ff0e31997aecb"
+}

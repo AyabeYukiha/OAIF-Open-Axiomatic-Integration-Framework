@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="990" viewBox="0 0 720 990">
+  <rect x="0" y="0" width="720" height="990" fill="#FFFFFF"/>
+  <text x="26" y="32" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="700" fill="#111111">Figure 8. OAIF v2.2 Multi-Wave Empirical Synthesis &amp; §K.5 Evidence Boundaries</text>
+  <text x="26" y="53" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#555555">Strictly Pipeline A Verification Summary — 26 Historical Baseline Groups + 46_ Final Closure {53714FC9DD24}</text>
+  <line x1="26" y1="64" x2="694" y2="64" stroke="#111111" stroke-width="1.5"/>
+  <rect x="26.0" y="76.0" width="668.0" height="202.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="38.0" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#111111">Layer 1 — Phase 1 &amp; Errata 1–5 (20_–26_): Deterministic Gate, Dual 19M Pretraining &amp; §K.5 Errata</text>
+  <rect x="38.0" y="105.0" width="316.0" height="162.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="48.5" y="125.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#111111">S-Layer v2.2 (e5) [30C003F33967]</text>
+  <text x="48.5" y="143.1" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• 66/66 hardening PASS; 240/240 legacy parity.</text>
+  <text x="48.5" y="158.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• 0 silent scrubbing; rejects dup keys/NaN.</text>
+  <text x="48.5" y="173.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• Orthogonal 4-status outer envelope.</text>
+  <text x="48.5" y="188.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• CP-7 1:1 bijection: TRANSFER_MANIFEST_ONLY.</text>
+  <text x="48.5" y="203.5" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• Verdict: Pipeline B deterministic core PASS.</text>
+  <rect x="366.0" y="105.0" width="316.0" height="162.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="376.5" y="125.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#111111">U-5 Dual 19.0M &amp; U-6 v2 / E3 v2 Vision</text>
+  <text x="376.5" y="142.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.6" fill="#2B2B2B">• U-5 Model B: 100% ID; OOD M=17 GPU falls to</text>
+  <text x="376.5" y="157.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.6" fill="#2B2B2B">  5.33% (16/300)(A) / 4.33% (13/300)(B).</text>
+  <text x="376.5" y="172.7" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.6" fill="#2B2B2B">• U-6 v2: P0-01 cured (U-6 v1 perm HOLD).</text>
+  <text x="376.5" y="187.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.6" fill="#2B2B2B">• Errata-1/2 Wilson: 6 INCONC / 1 NEG / 0 PASS</text>
+  <text x="376.5" y="202.5" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.6" fill="#2B2B2B">  (5% FA: POST_HOC_FROM_RUNNER; P2-10 noted).</text>
+  <rect x="26.0" y="290.0" width="668.0" height="266.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+  <text x="38.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#111111">Layer 2 — Wave 2A (27_–29_, r3 9E4EF7F7AAB1): 20/20 CLOSED Hard Boundaries</text>
+  <rect x="38.0" y="319.0" width="316.0" height="226.0" rx="4" ry="4" fill="#F4F4F4" stroke="#111111" stroke-width="1.3"/>
+  <text x="48.5" y="339.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#111111">Suite A-ECC / A-Cost &amp; U-1b Maritime DP</text>
+  <text x="48.5" y="356.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">• A-ECC R4 (200x25=5,000): 3-copy ECC beats 1-copy</text>
+  <text x="48.5" y="370.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  T0_3c 5000/5000, T12_3c 4972/5000 vs</text>
+  <text x="48.5" y="385.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  T0_1c 73/5000, T12_1c 41/5000, hyb 257/5000.</text>
+  <text x="48.5" y="399.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">• A-Cost: 25-cell grid. U-1b [BOUNDED_IDENT]:</text>
+  <text x="48.5" y="414.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  4.5m: 4.2055 → 2.2445 m (500/500 → 0/500);</text>
+  <text x="48.5" y="428.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  6.0m: 233/500 (mean peak 2.9982 m);</text>
+  <text x="48.5" y="442.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  hist U-1 (20_) 5-ch R4 0/500 hard limit.</text>
+  <rect x="366.0" y="319.0" width="316.0" height="226.0" rx="4" ry="4" fill="#F4F4F4" stroke="#111111" stroke-width="1.3"/>
+  <text x="376.5" y="339.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#111111">U-2b r3, U-4b / E2b &amp; U5-L/P/R</text>
+  <text x="376.5" y="356.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">• U-2b r3 3-Channel Side-Channel Taxonomy:</text>
+  <text x="376.5" y="370.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  Ch A N/A_ZERO_COMMITTED | Ch B ABORT_POS</text>
+  <text x="376.5" y="385.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  Ch C LEGACY_MIXED_REFERENCE.</text>
+  <text x="376.5" y="399.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">• U-4b / E2b [EXTERNALLY_ENCODED_</text>
+  <text x="376.5" y="414.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  STRUCTURAL_PROXIES]: No ethical emergence</text>
+  <text x="376.5" y="428.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">  demonstrated (6 discrete + 3 neural worlds).</text>
+  <text x="376.5" y="442.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.1" fill="#2B2B2B">• U5-L r3: 14 runs (86 fixed); CF-r3 480 cards.</text>
+  <rect x="26.0" y="568.0" width="668.0" height="210.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="38.0" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#111111">Layer 3 — Wave 2B (30_) &amp; Wave 2C (38_–46_): Cross-Gen, 10-Model Debias &amp; Vision</text>
+  <rect x="38.0" y="597.0" width="316.0" height="170.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="48.5" y="617.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#111111">Wave 2B (r3 3D7CDB0F3A50) -&gt; Fig. 9</text>
+  <text x="48.5" y="634.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">• P2-4 [PILOT N=6, 108 runs, mod-11 DAG]:</text>
+  <text x="48.5" y="649.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  Arm_B G0-&gt;G3 100.00% (Arm_A 0.33%);</text>
+  <text x="48.5" y="664.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  G2 repair -&gt; G3 fresh 297/300 &amp; 0/300 rec.</text>
+  <text x="48.5" y="679.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">• P2-5 [POST_DEVIATION, C4-new − C1_compact]:</text>
+  <text x="48.5" y="694.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  INT: 0 PASS / 8 NEGATIVE / 2 INCONCLUSIVE.</text>
+  <text x="48.5" y="708.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  YES/NO: 3/10 numerical thresholds met.</text>
+  <rect x="366.0" y="597.0" width="316.0" height="170.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="376.5" y="617.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#111111">Wave 2C (41_ &amp; 46_) -&gt; Fig. 10</text>
+  <text x="376.5" y="634.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">• P2-6 [FIXED_COHORT_QUALIFICATION_FAILURE]:</text>
+  <text x="376.5" y="649.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  192/192 lookups==0.50; 2,640/2,640 enums;</text>
+  <text x="376.5" y="664.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  ALL 3 arms FAIL -&gt; keep S-Layer in Pip B.</text>
+  <text x="376.5" y="679.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">• P2-6X [EXPLORATORY, {53714FC9DD24}]:</text>
+  <text x="376.5" y="694.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  440/480 diff-span OCR exact; C2_self +30 pp</text>
+  <text x="376.5" y="708.8" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2B2B2B">  ZH-TW recovery -&gt; vision-decision dissociation.</text>
+  <rect x="26.0" y="790.0" width="668.0" height="152.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="36.5" y="810.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.3" font-weight="700" fill="#111111">Governance Closure — DP-13 Anti-Deadlock Stop Rule (Open Exploration / Pipeline A / CANDIDATE)</text>
+  <text x="36.5" y="828.1" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• Analogous resource-exhaustion failure mode under finite budgets (structural counter-design only; NO duality/proof).</text>
+  <text x="36.5" y="843.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• Formal PASS—CLOSED requires: ALL required checks complete AND 0 open Category 1–3 defects.</text>
+  <text x="36.5" y="858.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• Budget exhaustion with open defects MUST terminate as INCOMPLETE (never silently promoted).</text>
+  <text x="36.5" y="873.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#2B2B2B">• Current v2.2 State: 26 historical baseline groups + 46_ closure (53714FC9DD24) = ZERO DRIFT; Suite C PENDING.</text>
+  <line x1="26" y1="956.0" x2="694.0" y2="956.0" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="26" y="975.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.3" fill="#555555">Coordinates: App. A (§A.6 DP-13), App. F (§F.5), App. K (§K.5.2, §K.6.2, §K.8). Zero v3.0 emergence claimed.</text>
+</svg>

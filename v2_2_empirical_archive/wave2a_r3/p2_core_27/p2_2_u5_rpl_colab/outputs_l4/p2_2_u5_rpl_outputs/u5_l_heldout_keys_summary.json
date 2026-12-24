@@ -1,0 +1,1296 @@
+{
+  "dry_run": false,
+  "gpu_name": "NVIDIA L4",
+  "steps_per_run": 1200,
+  "total_runs": 14,
+  "main_partition_stats": {
+    "train_mods": [
+      7,
+      11,
+      13
+    ],
+    "ood_mod": 17,
+    "n_heldout_mul_keys": 25,
+    "n_total_mul_keys": 168,
+    "n_heldout_add_keys": 27,
+    "n_total_add_keys": 185,
+    "symbolic_lookup_baseline": {
+      "T0_seen_keys": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 100,
+        "pure_lookup_expected_exact_all5": 1.0
+      },
+      "T1_unseen_mul": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.00099
+      },
+      "T2_unseen_add": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.00169
+      },
+      "T3_multi_unseen": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.001
+      },
+      "T4_unseen_wiring": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 100,
+        "pure_lookup_expected_exact_all5": 1.0
+      },
+      "OOD_M17": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.0002
+      }
+    }
+  },
+  "rev_partition_stats": {
+    "train_mods": [
+      7,
+      13,
+      17
+    ],
+    "ood_mod": 11,
+    "symbolic_lookup_baseline": {
+      "T0_seen_keys": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 100,
+        "pure_lookup_expected_exact_all5": 1.0
+      },
+      "T1_unseen_mul": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.00081
+      },
+      "T2_unseen_add": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.00175
+      },
+      "T3_multi_unseen": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.00091
+      },
+      "T4_unseen_wiring": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 100,
+        "pure_lookup_expected_exact_all5": 1.0
+      },
+      "OOD_M11": {
+        "n": 100,
+        "fully_covered_by_seen_tables_k": 0,
+        "pure_lookup_expected_exact_all5": 0.00075
+      }
+    }
+  },
+  "runs": [
+    {
+      "run_id": "Arm_A_direct_s0",
+      "arm_field": "arm_A_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 385996,
+      "rejected_heldout_key_graphs": 957303,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "195fc6999df025aae9724f6f5b39377d7e3b73a1a22d6dc9e1ba93068b0dde3f",
+      "final_train_loss": 0.35535,
+      "elapsed_sec": 374.6,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 1,
+          "exact_all5_rate": 0.01,
+          "exact_all5_wilson_ci95": [
+            0.001767,
+            0.054486
+          ],
+          "int3_acc": 0.16667,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.11,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.09333,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06333,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 1,
+          "exact_all5_rate": 0.01,
+          "exact_all5_wilson_ci95": [
+            0.001767,
+            0.054486
+          ],
+          "int3_acc": 0.11333,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_E_edges_s0",
+      "arm_field": "arm_E_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 288941,
+      "rejected_heldout_key_graphs": 716534,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "32d8a2bc77fc7da3297b14b9e7f1a52c13153b419e1e76133d0bb3baa7862d8f",
+      "final_train_loss": 0.27569,
+      "elapsed_sec": 354.7,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.16667,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.1,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.12,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05667,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.12,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.04667,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_T_trace_s0",
+      "arm_field": "arm_T_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 269015,
+      "rejected_heldout_key_graphs": 666118,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "e4630b4316d5b4760b0ae520fc11034d6dee8308a7907173eb7a3223f14c1914",
+      "final_train_loss": 0.23461,
+      "elapsed_sec": 351.5,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 16,
+          "exact_all5_rate": 0.16,
+          "exact_all5_wilson_ci95": [
+            0.100953,
+            0.244203
+          ],
+          "int3_acc": 0.37667,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 77,
+          "exact_all5_rate": 0.77,
+          "exact_all5_wilson_ci95": [
+            0.678456,
+            0.841567
+          ],
+          "int3_acc": 0.84,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 9,
+          "exact_all5_rate": 0.09,
+          "exact_all5_wilson_ci95": [
+            0.048073,
+            0.162262
+          ],
+          "int3_acc": 0.34,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06667,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_edges_trace_s0",
+      "arm_field": "arm_B_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 217987,
+      "rejected_heldout_key_graphs": 539782,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "6a7fe5cecffa1b87706a5f28e0b14eeafdd275d8a69d6fca071e919f61a801b0",
+      "final_train_loss": 0.21029,
+      "elapsed_sec": 346.9,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 19,
+          "exact_all5_rate": 0.19,
+          "exact_all5_wilson_ci95": [
+            0.125148,
+            0.277788
+          ],
+          "int3_acc": 0.43,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 59,
+          "exact_all5_rate": 0.59,
+          "exact_all5_wilson_ci95": [
+            0.492014,
+            0.681327
+          ],
+          "int3_acc": 0.74,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 7,
+          "exact_all5_rate": 0.07,
+          "exact_all5_wilson_ci95": [
+            0.034319,
+            0.137495
+          ],
+          "int3_acc": 0.31667,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 90,
+          "exact_all5_rate": 0.9,
+          "exact_all5_wilson_ci95": [
+            0.825634,
+            0.944771
+          ],
+          "int3_acc": 0.93667,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08333,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_P_filler_s0",
+      "arm_field": "arm_P_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 217987,
+      "rejected_heldout_key_graphs": 539782,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "1578f5b42fcc6d504cbce86ad8a897264c247e4b5d7d22f378783215aea360d2",
+      "final_train_loss": 0.21645,
+      "elapsed_sec": 347.0,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.15667,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.1,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.09667,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.04667,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.07333,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_A_rev_M11ood_s0",
+      "arm_field": "arm_A_ids",
+      "train_mods": [
+        7,
+        13,
+        17
+      ],
+      "ood_mod": 11,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 386423,
+      "rejected_heldout_key_graphs": 1335094,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "c90330c578d05dda62e8166f01216a1ef188d7a76c18af1cbeff037e0a995240",
+      "final_train_loss": 0.37471,
+      "elapsed_sec": 390.7,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 1,
+          "exact_all5_rate": 0.01,
+          "exact_all5_wilson_ci95": [
+            0.001767,
+            0.054486
+          ],
+          "int3_acc": 0.12333,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08333,
+          "yn2_acc": 1.0
+        },
+        "OOD_M11": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08333,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_rev_M11ood_s0",
+      "arm_field": "arm_B_ids",
+      "train_mods": [
+        7,
+        13,
+        17
+      ],
+      "ood_mod": 11,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 218316,
+      "rejected_heldout_key_graphs": 754746,
+      "init_weight_sha256": "e16d9983137dcd64ca021a3dd211d0af5d812af36beafc30e6dad7fe7e840a4d",
+      "exported_bf16_sha256": "a06f1217e725cabae0c1e73a5d0704ef07e63336cc8ebcd84f60918787e85261",
+      "final_train_loss": 0.21801,
+      "elapsed_sec": 359.0,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 12,
+          "exact_all5_rate": 0.12,
+          "exact_all5_wilson_ci95": [
+            0.069994,
+            0.198121
+          ],
+          "int3_acc": 0.38667,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 45,
+          "exact_all5_rate": 0.45,
+          "exact_all5_wilson_ci95": [
+            0.356145,
+            0.547554
+          ],
+          "int3_acc": 0.58,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 9,
+          "exact_all5_rate": 0.09,
+          "exact_all5_wilson_ci95": [
+            0.048073,
+            0.162262
+          ],
+          "int3_acc": 0.26667,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 91,
+          "exact_all5_rate": 0.91,
+          "exact_all5_wilson_ci95": [
+            0.837738,
+            0.951927
+          ],
+          "int3_acc": 0.94,
+          "yn2_acc": 1.0
+        },
+        "OOD_M11": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08333,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_A_direct_s1",
+      "arm_field": "arm_A_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 386001,
+      "rejected_heldout_key_graphs": 954871,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "ada890fec9f7ca30728ad30c25fccfc6023ef9d80215c17a2364fea0a4185536",
+      "final_train_loss": 0.35863,
+      "elapsed_sec": 368.8,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 1,
+          "exact_all5_rate": 0.01,
+          "exact_all5_wilson_ci95": [
+            0.001767,
+            0.054486
+          ],
+          "int3_acc": 0.16333,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.09667,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.04333,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.11667,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_E_edges_s1",
+      "arm_field": "arm_E_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 288951,
+      "rejected_heldout_key_graphs": 714458,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "4b9793a98d03fbcbbdac65e83983d96a4fe6acad2008c9ac356b0cb046b3b637",
+      "final_train_loss": 0.27442,
+      "elapsed_sec": 354.4,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.17333,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08667,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08667,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06667,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.12,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_T_trace_s1",
+      "arm_field": "arm_T_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 269015,
+      "rejected_heldout_key_graphs": 665754,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "41e238e9ae27ac2b19187d1f4c4de58b3d31f3c77acd68dbfb34322fc74f4fa0",
+      "final_train_loss": 0.24062,
+      "elapsed_sec": 351.9,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 15,
+          "exact_all5_rate": 0.15,
+          "exact_all5_wilson_ci95": [
+            0.09306,
+            0.232836
+          ],
+          "int3_acc": 0.39333,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 55,
+          "exact_all5_rate": 0.55,
+          "exact_all5_wilson_ci95": [
+            0.452446,
+            0.643855
+          ],
+          "int3_acc": 0.70667,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 9,
+          "exact_all5_rate": 0.09,
+          "exact_all5_wilson_ci95": [
+            0.048073,
+            0.162262
+          ],
+          "int3_acc": 0.36,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 99,
+          "exact_all5_rate": 0.99,
+          "exact_all5_wilson_ci95": [
+            0.945514,
+            0.998233
+          ],
+          "int3_acc": 0.99333,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05667,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_edges_trace_s1",
+      "arm_field": "arm_B_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 217980,
+      "rejected_heldout_key_graphs": 539601,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "88d1a03865dfafc64f0605593573c678c790fce1556c35c53365053d7d1eaabb",
+      "final_train_loss": 0.21182,
+      "elapsed_sec": 347.1,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 13,
+          "exact_all5_rate": 0.13,
+          "exact_all5_wilson_ci95": [
+            0.077572,
+            0.209804
+          ],
+          "int3_acc": 0.39667,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 59,
+          "exact_all5_rate": 0.59,
+          "exact_all5_wilson_ci95": [
+            0.492014,
+            0.681327
+          ],
+          "int3_acc": 0.74667,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 5,
+          "exact_all5_rate": 0.05,
+          "exact_all5_wilson_ci95": [
+            0.021544,
+            0.11175
+          ],
+          "int3_acc": 0.3,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 98,
+          "exact_all5_rate": 0.98,
+          "exact_all5_wilson_ci95": [
+            0.929988,
+            0.994498
+          ],
+          "int3_acc": 0.98667,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_P_filler_s1",
+      "arm_field": "arm_P_ids",
+      "train_mods": [
+        7,
+        11,
+        13
+      ],
+      "ood_mod": 17,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 217980,
+      "rejected_heldout_key_graphs": 539601,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "29e9366531d4ea927ef2e828ee1a0633d49aa347d1bcf1e0fb4a860004944489",
+      "final_train_loss": 0.2191,
+      "elapsed_sec": 346.7,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.14333,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.11667,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.07,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06333,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.06,
+          "yn2_acc": 1.0
+        },
+        "OOD_M17": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.05333,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_A_rev_M11ood_s1",
+      "arm_field": "arm_A_ids",
+      "train_mods": [
+        7,
+        13,
+        17
+      ],
+      "ood_mod": 11,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 386434,
+      "rejected_heldout_key_graphs": 1337444,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "a1028c3a3f3a957466fc35e910116ec3fbda3bd3f6af94fb9f6f0a5c3c4e7248",
+      "final_train_loss": 0.3726,
+      "elapsed_sec": 390.5,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.12333,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.10667,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.07333,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08667,
+          "yn2_acc": 1.0
+        },
+        "OOD_M11": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.07667,
+          "yn2_acc": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "Arm_B_rev_M11ood_s1",
+      "arm_field": "arm_B_ids",
+      "train_mods": [
+        7,
+        13,
+        17
+      ],
+      "ood_mod": 11,
+      "steps": 1200,
+      "seen_tokens": 29491200,
+      "unique_graphs_seen": 218327,
+      "rejected_heldout_key_graphs": 754951,
+      "init_weight_sha256": "e58759d7207f4ae199505c75f912273fab992ae0abddc9f15235d5b4c96f0b54",
+      "exported_bf16_sha256": "729547b13d9dbbed442d21a584922ca912954835c6cc58dc713b25b96ef16b51",
+      "final_train_loss": 0.21887,
+      "elapsed_sec": 359.1,
+      "eval_splits": {
+        "T0_seen_keys": {
+          "n_graphs": 100,
+          "exact_all5_k": 100,
+          "exact_all5_rate": 1.0,
+          "exact_all5_wilson_ci95": [
+            0.963007,
+            1.0
+          ],
+          "int3_acc": 1.0,
+          "yn2_acc": 1.0
+        },
+        "T1_unseen_mul": {
+          "n_graphs": 100,
+          "exact_all5_k": 25,
+          "exact_all5_rate": 0.25,
+          "exact_all5_wilson_ci95": [
+            0.175452,
+            0.343045
+          ],
+          "int3_acc": 0.48,
+          "yn2_acc": 1.0
+        },
+        "T2_unseen_add": {
+          "n_graphs": 100,
+          "exact_all5_k": 36,
+          "exact_all5_rate": 0.36,
+          "exact_all5_wilson_ci95": [
+            0.272712,
+            0.457646
+          ],
+          "int3_acc": 0.51333,
+          "yn2_acc": 1.0
+        },
+        "T3_multi_unseen": {
+          "n_graphs": 100,
+          "exact_all5_k": 11,
+          "exact_all5_rate": 0.11,
+          "exact_all5_wilson_ci95": [
+            0.062542,
+            0.186313
+          ],
+          "int3_acc": 0.33,
+          "yn2_acc": 1.0
+        },
+        "T4_unseen_wiring": {
+          "n_graphs": 100,
+          "exact_all5_k": 97,
+          "exact_all5_rate": 0.97,
+          "exact_all5_wilson_ci95": [
+            0.915481,
+            0.989745
+          ],
+          "int3_acc": 0.99,
+          "yn2_acc": 1.0
+        },
+        "OOD_M11": {
+          "n_graphs": 100,
+          "exact_all5_k": 0,
+          "exact_all5_rate": 0.0,
+          "exact_all5_wilson_ci95": [
+            0.0,
+            0.036993
+          ],
+          "int3_acc": 0.08,
+          "yn2_acc": 1.0
+        }
+      }
+    }
+  ]
+}

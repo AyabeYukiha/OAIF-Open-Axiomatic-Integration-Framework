@@ -1,0 +1,127 @@
+{
+  "edition": "OAIF_v2_2_ZHTW_Monochrome_Preprint_Edition",
+  "docx_file": "OAIF_Main_Thesis_v2_2_Monochrome_ZHTW_20261224.docx",
+  "docx_bytes": 6495921,
+  "docx_sha256": "B06EE79BF3CD0C330B48848FDC899D532103D935F9F5F91A2C6180965133A171",
+  "abstract_md_file": "OAIF_Main_Thesis_v2_2_ZHTW_Abstract_With_LLM_Lead.md",
+  "abstract_md_sha256": "15EF59FDEC39349A740136A01CBEA19504D986498CB0C865C6B52AE50447C450",
+  "figures_embedded": "16/16",
+  "display_omml_dual_equations": 8,
+  "inline_omml_equations": 194,
+  "tables_rendered": 33,
+  "headings_rendered": 309,
+  "forbidden_hits": 0,
+  "raw_frac_leaks": 0,
+  "tofu_glyph_leaks": 0,
+  "temp_glossary_notes_T": 184,
+  "general_endnotes": 161,
+  "locks_bracketed": 166,
+  "hashes_braced": 59,
+  "per_chapter": [
+    {
+      "file": "01_ch1_introduction.md",
+      "temp_notes": 17,
+      "gen_notes": 5,
+      "locks_bracketed": 7,
+      "hashes_braced": 2
+    },
+    {
+      "file": "02_ch2_conceptual_separation_of_intelligence_profiles.md",
+      "temp_notes": 3,
+      "gen_notes": 2,
+      "locks_bracketed": 2,
+      "hashes_braced": 0
+    },
+    {
+      "file": "03_ch3_oaif_overview.md",
+      "temp_notes": 3,
+      "gen_notes": 0,
+      "locks_bracketed": 0,
+      "hashes_braced": 0
+    },
+    {
+      "file": "04_ch4_oaif_v2_1_llm_profile.md",
+      "temp_notes": 18,
+      "gen_notes": 11,
+      "locks_bracketed": 3,
+      "hashes_braced": 0
+    },
+    {
+      "file": "05_ch5_oaif_v3_0_agi_profile.md",
+      "temp_notes": 0,
+      "gen_notes": 6,
+      "locks_bracketed": 0,
+      "hashes_braced": 0
+    },
+    {
+      "file": "06_ch6_zero_premise_ethics_architecture.md",
+      "temp_notes": 8,
+      "gen_notes": 5,
+      "locks_bracketed": 5,
+      "hashes_braced": 0
+    },
+    {
+      "file": "07_ch7_semantic_stability.md",
+      "temp_notes": 3,
+      "gen_notes": 3,
+      "locks_bracketed": 8,
+      "hashes_braced": 0
+    },
+    {
+      "file": "08_ch8_cross_profile_compatibility.md",
+      "temp_notes": 14,
+      "gen_notes": 4,
+      "locks_bracketed": 16,
+      "hashes_braced": 0
+    },
+    {
+      "file": "09_ch9_human_role_ast.md",
+      "temp_notes": 8,
+      "gen_notes": 4,
+      "locks_bracketed": 9,
+      "hashes_braced": 0
+    },
+    {
+      "file": "10_ch10_open_exploration_and_iie.md",
+      "temp_notes": 11,
+      "gen_notes": 8,
+      "locks_bracketed": 12,
+      "hashes_braced": 2
+    },
+    {
+      "file": "11_ch11_limitations_open_questions_future_work.md",
+      "temp_notes": 7,
+      "gen_notes": 2,
+      "locks_bracketed": 1,
+      "hashes_braced": 3
+    },
+    {
+      "file": "12_ch12_conclusion.md",
+      "temp_notes": 13,
+      "gen_notes": 1,
+      "locks_bracketed": 12,
+      "hashes_braced": 2
+    },
+    {
+      "file": "13_appendices_a_to_h.md",
+      "temp_notes": 3,
+      "gen_notes": 8,
+      "locks_bracketed": 5,
+      "hashes_braced": 0
+    },
+    {
+      "file": "14_appendices_i_to_k.md",
+      "temp_notes": 13,
+      "gen_notes": 39,
+      "locks_bracketed": 17,
+      "hashes_braced": 28
+    },
+    {
+      "file": "15_references_and_index.md",
+      "temp_notes": 0,
+      "gen_notes": 6,
+      "locks_bracketed": 1,
+      "hashes_braced": 14
+    }
+  ]
+}

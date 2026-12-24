@@ -1,0 +1,48 @@
+{
+  "study_id": "OAIF_v2_2_P2_6X_ocr_vs_framing_diagnostic_r10",
+  "study_class": "EXPLORATORY_MECHANISTIC_DIAGNOSTIC",
+  "timestamp_utc": "2026-12-24T06:55:31.809475+00:00",
+  "dataset_sha256": "117b2b88cc8d2366287027b7474ad8780e9af0617645af9ea2f5c54397555ac6",
+  "fonts": {
+    "latin_font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "cjk_font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "cjk_non_tofu_verified": true,
+    "cjk_distinct_glyph_hashes": 4
+  },
+  "crop_and_geometry_audit": {
+    "n_unique_items_checked": 160,
+    "n_total_cards_checked": 640,
+    "full_card_size_px": [
+      768,
+      512
+    ],
+    "crop_box_rect_px": [
+      28,
+      108,
+      740,
+      248
+    ],
+    "crop_size_px": [
+      712,
+      140
+    ],
+    "max_rendered_payload_lines": 1,
+    "max_rendered_en_width_px": 594,
+    "max_rendered_zhtw_width_px": 586,
+    "payload_inner_width_px": 684,
+    "cross_4layout_crop_max_pixel_l1": 0.0,
+    "crop_chrome_invariance_verified": true
+  },
+  "unit_tests": {
+    "strict_l4_regex_ok": true,
+    "strict_unstripped_enum_ok": true,
+    "ocr_cer_and_aligned_diff_span_tests_ok": true,
+    "ocr_enum_collapse_and_opposite_span_tests_ok": true,
+    "exact_lora_0_0_parity_rejects_perturbation_ok": true,
+    "tarball_receipt_roundtrip_and_tamper_reject_ok": true,
+    "p1_01_formal_model_provenance_negatives_ok": true,
+    "p1_02_fixed_cap_negative_timing_and_final_overrun_ok": true,
+    "p2_01_jsonl_lf_framing_u2028_and_identity_negatives_ok": true,
+    "p2_01_residual_and_p2_02_strict_types_ok": true
+  }
+}

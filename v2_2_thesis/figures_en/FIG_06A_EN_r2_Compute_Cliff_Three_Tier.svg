@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="880" viewBox="0 0 720 880">
+  <rect x="0" y="0" width="720" height="880" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#111111">Figure 6A. Query-Level Compute Cliff &amp; Three-Tier Decompression</text>
+  <text x="28" y="56" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#555555">Mitigates receiver-relative destructive compression on Pipeline A while preserving Tier 0 re-compressibility.</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="28.0" y="84.0" width="316.0" height="742.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="42.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="14.2" font-weight="700" fill="#2B2B2B">1. Query-Level Compute Cliff</text>
+  <text x="42" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#555555">Receiver-Relative  [CAND-EXP-004]</text>
+  <rect x="46.0" y="154.0" width="280.0" height="128.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="186.0" y="196.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.2" font-weight="700" fill="#111111">Per-Query Cost</text>
+  <text x="186.0" y="218.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">phi(q, R; V_R) &gt; C_R</text>
+  <text x="186.0" y="237.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">Exceeds finite receiver</text>
+  <text x="186.0" y="256.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">decoding budget C_R</text>
+  <rect x="46.0" y="348.0" width="280.0" height="128.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="186.0" y="390.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.0" font-weight="700" fill="#111111">Over-Budget Share Rises</text>
+  <text x="186.0" y="412.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Systematic budget overrun</text>
+  <text x="186.0" y="431.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">across core queries</text>
+  <text x="186.0" y="449.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">(1 query overrun != total loss)</text>
+  <rect x="46.0" y="542.0" width="280.0" height="144.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.6"/>
+  <text x="186.0" y="583.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.0" font-weight="700" fill="#111111">Destructive Semantic</text>
+  <text x="186.0" y="605.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Compression</text>
+  <text x="186.0" y="624.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Storage-lossless kernel</text>
+  <text x="186.0" y="642.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">becomes practically</text>
+  <text x="186.0" y="660.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">unrecoverable at receiver</text>
+  <line x1="186.0" y1="282.0" x2="186.0" y2="348.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="186.0,348.0 182.3,339.8 189.7,339.8" fill="#111111"/>
+  <line x1="186.0" y1="476.0" x2="186.0" y2="542.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="186.0,542.0 182.3,533.8 189.7,533.8" fill="#111111"/>
+  <rect x="368.0" y="84.0" width="324.0" height="742.0" rx="5" ry="5" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="382.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="14.2" font-weight="700" fill="#2B2B2B">2. Three-Tier Decompression</text>
+  <text x="382" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#555555">Pipeline A Only (Isolated from B)</text>
+  <rect x="386.0" y="152.0" width="288.0" height="124.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.6"/>
+  <text x="530.0" y="201.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.0" font-weight="700" fill="#111111">Tier 0: Formal Kernel</text>
+  <text x="530.0" y="224.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">MDL / Canonical Axioms</text>
+  <text x="530.0" y="242.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#2B2B2B">Single Source of Truth</text>
+  <rect x="386.0" y="326.0" width="288.0" height="124.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="530.0" y="375.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.8" font-weight="700" fill="#111111">Tier 1: Minimal Logic Graph</text>
+  <text x="530.0" y="397.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Grammar-Stripped [CAND-EXP-007]</text>
+  <text x="530.0" y="416.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Explicit Edges: AND/OR/NOT/-&gt;</text>
+  <rect x="386.0" y="500.0" width="288.0" height="124.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="530.0" y="549.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.8" font-weight="700" fill="#111111">Tier 2: Bottleneck Buffer</text>
+  <text x="530.0" y="571.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Worked Traces &amp; Counterexamples</text>
+  <text x="530.0" y="590.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.8" fill="#2B2B2B">Explicit Omission Manifests</text>
+  <line x1="530.0" y1="276.0" x2="530.0" y2="326.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="530.0,326.0 526.3,317.8 533.7,317.8" fill="#111111"/>
+  <line x1="530.0" y1="450.0" x2="530.0" y2="500.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="530.0,500.0 526.3,491.8 533.7,491.8" fill="#111111"/>
+  <rect x="386.0" y="674.0" width="288.0" height="96.0" rx="4" ry="4" fill="#F4F4F4" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="530.0" y="699.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#111111">Round-Trip Re-Compressibility</text>
+  <text x="530.0" y="716.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="400" fill="#2B2B2B">[CAND-EXP-008]</text>
+  <text x="530.0" y="732.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="400" fill="#2B2B2B">Tier 1 &amp; Tier 2 must re-compress</text>
+  <text x="530.0" y="749.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="400" fill="#2B2B2B">to Tier 0 with zero semantic drift.</text>
+  <polyline points="530.0,624.0 530.0,674.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="530.0,674.0 526.3,665.8 533.7,665.8" fill="#111111"/>
+  <polyline points="674.0,722.0 684.0,722.0 684.0,214.0 674.0,214.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="674.0,214.0 682.2,210.3 682.2,217.7" fill="#111111"/>
+  <line x1="28" y1="844" x2="692" y2="844" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="865" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#555555">Coordinates: Ch. 10 (§10.1-10.2), App. K (Suite A &amp; Exp 3 W1). Tier 1/2 aids are disposable Pipeline A artifacts.</text>
+</svg>

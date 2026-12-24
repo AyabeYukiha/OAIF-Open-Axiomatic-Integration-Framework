@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="990" viewBox="0 0 720 990">
+  <rect x="0" y="0" width="720" height="990" fill="#FFFFFF"/>
+  <text x="26" y="32" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="17.0" font-weight="700" fill="#111111">圖 8｜OAIF v2.2 多波次實證總成與 §K.5 證據邊界</text>
+  <text x="26" y="53" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.4" fill="#555555">嚴格屬人類側流道 A 驗證彙整 — 26 組歷史凍結基線群組＋46_ 最終閉環 {53714FC9DD24}</text>
+  <line x1="26" y1="64" x2="694" y2="64" stroke="#111111" stroke-width="1.5"/>
+  <rect x="26.0" y="76.0" width="668.0" height="202.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="38.0" y="98.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" font-weight="700" fill="#111111">第一層 — Phase 1 與勘誤 1–5（20_–26_）：確定性閘門、雙 19M 預訓練與 §K.5 勘誤</text>
+  <rect x="38.0" y="105.0" width="316.0" height="162.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="48.5" y="125.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">S-Layer v2.2 (e5) [30C003F33967]</text>
+  <text x="48.5" y="142.9" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 66/66 項強化通過；240/240 歷史一致。</text>
+  <text x="48.5" y="157.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 0 次靜默清洗；拒收重複鍵與非有限浮點。</text>
+  <text x="48.5" y="172.7" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 四項正交外層狀態欄位完整分離。</text>
+  <text x="48.5" y="187.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• CP-7 嚴格 1:1 雙射：限 TRANSFER_MANIFEST。</text>
+  <text x="48.5" y="202.5" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 結論：流道 B 確定性核心閘門 PASS。</text>
+  <rect x="366.0" y="105.0" width="316.0" height="162.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="376.5" y="125.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">U-5 雙 19.0M 原創與 U-6 v2／E3 v2 視覺</text>
+  <text x="376.5" y="142.7" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.4" fill="#2B2B2B">• U-5 Model B：分布內 100%，未見 M=17 GPU</text>
+  <text x="376.5" y="157.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.4" fill="#2B2B2B">  跌至 5.33% (16/300)(A)／4.33% (13/300)(B)。</text>
+  <text x="376.5" y="172.1" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.4" fill="#2B2B2B">• U-6 v2 根治 P0-01（舊 v1 永久 HOLD）。</text>
+  <text x="376.5" y="186.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.4" fill="#2B2B2B">• 勘誤 1/2 Wilson：6 INCONC / 1 NEG / 0 PASS</text>
+  <text x="376.5" y="201.5" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.4" fill="#2B2B2B">  （5% 門檻取自 runner；保留 P2-10 例外）。</text>
+  <rect x="26.0" y="290.0" width="668.0" height="266.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+  <text x="38.0" y="312.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" font-weight="700" fill="#111111">第二層 — Wave 2A（27_–29_，r3 9E4EF7F7AAB1）：20/20 CLOSED 硬邊界</text>
+  <rect x="38.0" y="319.0" width="316.0" height="226.0" rx="4" ry="4" fill="#F4F4F4" stroke="#111111" stroke-width="1.3"/>
+  <text x="48.5" y="339.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">Suite A-ECC／A-Cost 與 U-1b 海事 DP</text>
+  <text x="48.5" y="356.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">• A-ECC R4（200x25=5,000）：3 副本勝單副本</text>
+  <text x="48.5" y="370.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  T0_3c 5000/5000、T12_3c 4972/5000 對比</text>
+  <text x="48.5" y="384.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  T0_1c 73/5000、T12_1c 41/5000、hyb 257/5000。</text>
+  <text x="48.5" y="398.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">• A-Cost：25 格網格。U-1b［有界可識別性］：</text>
+  <text x="48.5" y="413.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  4.5m：4.2055 → 2.2445 m（500/500 → 0/500）；</text>
+  <text x="48.5" y="427.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  6.0m：233/500（平均峰值 2.9982 m）；</text>
+  <text x="48.5" y="441.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  歷史 U-1（20_）五路 R4 呈現 0/500 硬極限。</text>
+  <rect x="366.0" y="319.0" width="316.0" height="226.0" rx="4" ry="4" fill="#F4F4F4" stroke="#111111" stroke-width="1.3"/>
+  <text x="376.5" y="339.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">U-2b r3、U-4b／E2b 與 U5-L/P/R</text>
+  <text x="376.5" y="356.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">• U-2b r3 三通道側通道分類：</text>
+  <text x="376.5" y="370.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  Ch A 零提交不適用｜Ch B 僅中止位置｜</text>
+  <text x="376.5" y="384.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  Ch C LEGACY_MIXED_REFERENCE。</text>
+  <text x="376.5" y="398.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">• U-4b／E2b［EXTERNALLY_ENCODED_</text>
+  <text x="376.5" y="413.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  STRUCTURAL_PROXIES］：未證倫理湧現</text>
+  <text x="376.5" y="427.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">  （6 離散區態＋3 神經微世界）。</text>
+  <text x="376.5" y="441.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="9.9" fill="#2B2B2B">• U5-L r3：14 跑次（修 86 標記）；CF-r3 480 卡。</text>
+  <rect x="26.0" y="568.0" width="668.0" height="210.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="38.0" y="590.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" font-weight="700" fill="#111111">第三層 — Wave 2B（30_）與 Wave 2C（38_–46_）：跨世代、十模型消偏與視覺診斷</text>
+  <rect x="38.0" y="597.0" width="316.0" height="170.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="48.5" y="617.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">Wave 2B（r3 3D7CDB0F3A50）-&gt; 見圖 9</text>
+  <text x="48.5" y="634.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">• P2-4［先導 N=6、108 跑次、mod-11 DAG］：</text>
+  <text x="48.5" y="649.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  Arm_B G0-&gt;G3 100.00%（Arm_A 0.33%）；</text>
+  <text x="48.5" y="663.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  G2 修復後 G3 新鮮題 297/300、0/300 復發。</text>
+  <text x="48.5" y="678.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">• P2-5［偏離後，C4-new − C1_compact］：</text>
+  <text x="48.5" y="693.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  整數查詢 0 PASS / 8 NEG / 2 INCONC（否證）。</text>
+  <text x="48.5" y="707.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  是非查詢 3/10 達數值門檻。</text>
+  <rect x="366.0" y="597.0" width="316.0" height="170.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+  <text x="376.5" y="617.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">Wave 2C（41_ 與 46_）-&gt; 見圖 10</text>
+  <text x="376.5" y="634.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">• P2-6［固定模型群資格未達標］：</text>
+  <text x="376.5" y="649.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  192/192 查表==0.50；2,640/2,640 枚舉；</text>
+  <text x="376.5" y="663.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  三臂全未達標 -&gt; 流道 B 維持確定性 S-Layer。</text>
+  <text x="376.5" y="678.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">• P2-6X［僅探索性假說，{53714FC9DD24}］：</text>
+  <text x="376.5" y="693.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  440/480 差異段 OCR 精確；C2_self 繁中挽回</text>
+  <text x="376.5" y="707.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#2B2B2B">  約 30 pp -&gt; 指向視覺感知與決策路徑解離。</text>
+  <rect x="26.0" y="790.0" width="668.0" height="152.0" rx="4" ry="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="36.5" y="810.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" font-weight="700" fill="#111111">治理閉環 — DP-13 資源有界防死鎖停止規則（Open Exploration / 流道 A / 候選未鎖）</text>
+  <text x="36.5" y="827.9" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 呈現與無約束發散於有限預算下類比之資源耗竭模式（純結構反設計視角；不宣稱數學對偶或對齊保證）。</text>
+  <text x="36.5" y="842.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 正式 PASS—CLOSED 須滿足：全部必要核驗完成 且 0 項未決 Category 1–3 缺失。</text>
+  <text x="36.5" y="857.7" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 若預算耗盡仍存未決缺失，必須嚴格終止為 INCOMPLETE（絕不靜默放行）。</text>
+  <text x="36.5" y="872.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.6" fill="#2B2B2B">• 現行 v2.2 狀態：26 組歷史基線群組＋46_ 閉環（53714FC9DD24）＝零漂移；實驗組 C 維持待預註冊。</text>
+  <line x1="26" y1="956.0" x2="694.0" y2="956.0" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="26" y="975.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="10.3" fill="#555555">對照座標：App. A（§A.6 DP-13）、App. F（§F.5）、App. K（§K.5.2、§K.6.2、§K.8）。零宣稱 v3.0 湧現。</text>
+</svg>

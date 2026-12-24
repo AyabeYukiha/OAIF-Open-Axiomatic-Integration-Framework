@@ -1,0 +1,23 @@
+{
+  "manifest_id": "OAIF_v2_2_P2_5_Merged_10Model_Manifest",
+  "timestamp_utc": "2026-12-23T13:11:29.264380+00:00",
+  "source_qwen25_tar_sha256": "240f7d7428de2bb3d4591a0c5ac318b085ea86642c3b04ded81222cec165a698",
+  "source_pythia_tar_sha256": "e9aca79308d61691208cf34f8721522325faaff848328d68afde0d9bdca8fef1",
+  "merger_script_sha256": "cfdace2688ed175f780a39b60b3541ecead0dec14cf0af4183980b68f8f9fc66",
+  "merged_package_root_sha256": "b9626a96e7694e7ecbf23e4ed78bb49c01be0ae9f70d1537738d2d0545780ea6",
+  "file_count": 3,
+  "files": {
+    "p2_5_merged_10model_ledger_78k.jsonl.gz": {
+      "bytes": 10752298,
+      "sha256": "5d94107504051b23c85ed32e760eb88b1e94061706dde263e47663750b4c9a4d"
+    },
+    "P2_5_MERGED_10MODEL_REPORT_20261223.md": {
+      "bytes": 6013,
+      "sha256": "91c8bfc053d37f4a5379592aeb1582dbf85d3b604f7a5db1b86508cf2acc78ba"
+    },
+    "p2_5_merged_10model_summary.json": {
+      "bytes": 453623,
+      "sha256": "b4543faa93b602cf0bbdc5c2dacbe84dea950e362cd9e5628e348f9c49382225"
+    }
+  }
+}

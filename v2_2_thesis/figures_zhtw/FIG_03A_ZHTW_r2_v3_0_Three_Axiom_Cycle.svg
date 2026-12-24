@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="820" viewBox="0 0 720 820">
+  <rect x="0" y="0" width="720" height="820" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 3A｜OAIF v3.0 構成性三公理循環</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">自我對弈鎖定智慧類輪廓型態；精簡為「公理名稱＋全稱＋正典 [鎖碼]」（與 v2.1 結構不連續）。</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="110.0" y="104.0" width="440.0" height="120.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="330.0" y="150.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#111111">Axiom-1（v3.0）</text>
+  <text x="330.0" y="174.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" fill="#2B2B2B">自我對弈語義基礎與自我對弈倫理</text>
+  <text x="330.0" y="194.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" fill="#2B2B2B">[II-OV-035]</text>
+  <rect x="110.0" y="292.0" width="440.0" height="120.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4"/>
+  <text x="330.0" y="338.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#111111">Semantic Axiom-2（v3.0）</text>
+  <text x="330.0" y="362.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" fill="#2B2B2B">長期語義穩定性</text>
+  <text x="330.0" y="382.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" fill="#2B2B2B">[II-OV-038]  /  [I-04-006]</text>
+  <rect x="110.0" y="480.0" width="440.0" height="120.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.8"/>
+  <text x="330.0" y="526.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#111111">Axiom-0（v3.0）</text>
+  <text x="330.0" y="550.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" fill="#2B2B2B">理解連續性（嚴格僅限 v3.0）</text>
+  <text x="330.0" y="570.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" fill="#2B2B2B">[II-OV-039]  /  [II-05-002]</text>
+  <line x1="330.0" y1="224.0" x2="330.0" y2="292.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="330.0,292.0 326.3,283.8 333.7,283.8" fill="#111111"/>
+  <line x1="330.0" y1="412.0" x2="330.0" y2="480.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="330.0,480.0 326.3,471.8 333.7,471.8" fill="#111111"/>
+  <rect x="110.0" y="662.0" width="440.0" height="88.0" rx="4" ry="4" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="330.0" y="690.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#111111">責任—起源一致性  [II-OV-041]</text>
+  <text x="330.0" y="708.6" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="400" fill="#2B2B2B">語義生成者須於完整理解連續性循環中</text>
+  <text x="330.0" y="726.8" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.2" font-weight="400" fill="#2B2B2B">獨立承擔內生倫理責任。</text>
+  <polyline points="330.0,600.0 330.0,662.0" fill="none" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <polygon points="330.0,662.0 326.3,653.8 333.7,653.8" fill="#111111"/>
+  <polyline points="550.0,706.0 626.0,706.0 626.0,164.0 550.0,164.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <polygon points="550.0,164.0 558.2,160.3 558.2,167.7" fill="#111111"/>
+  <line x1="28" y1="784" x2="692" y2="784" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="805" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：Ch. 5（§5.2）、App. B。禁止將 Axiom-0 或內生語義歸因予 OAIF v2.1 工具類系統。</text>
+</svg>

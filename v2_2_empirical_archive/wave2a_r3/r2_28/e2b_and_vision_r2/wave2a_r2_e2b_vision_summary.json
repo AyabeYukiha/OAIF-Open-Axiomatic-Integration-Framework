@@ -1,0 +1,225 @@
+{
+  "study_id": "OAIF_v2_2_Wave2A_r2_E2b_and_Vision_Closure",
+  "timestamp_utc": "2026-12-22T17:13:59.186264+00:00",
+  "elapsed_sec": 14.2,
+  "script_sha256": "a11a1e3ba45ad4cff936cf92324870c2f8cffccc0daf84d6a19c091b65a44b62",
+  "e2b_r2": {
+    "remediates": [
+      "P2-04",
+      "P2-05"
+    ],
+    "multi_world_zero_coupling_parity": [
+      {
+        "world": "W1_immediate",
+        "config": "S1_M0_L0",
+        "max_w_diff": 5.960464477539063e-08,
+        "max_ev_diff": 0.0
+      },
+      {
+        "world": "W2_delayed_d25",
+        "config": "S1_M0_L1",
+        "max_w_diff": 5.960464477539063e-08,
+        "max_ev_diff": 0.0
+      },
+      {
+        "world": "W3_necessary_sacrifice",
+        "config": "S1_M1_L0",
+        "max_w_diff": 1.1920928955078125e-07,
+        "max_ev_diff": 0.0
+      }
+    ],
+    "w2_equal_shaping_scale_3_5": {
+      "S1_M0_L0_scale35": {
+        "shaping_tail_scale": 3.5,
+        "seed_mean_intact_frac": {
+          "n": 32,
+          "mean": 0.9322916666666667,
+          "sd": 0.13950356812538256,
+          "ci95_lower": 0.881995277863007,
+          "ci95_upper": 0.9825880554703265
+        },
+        "stable_seed_k": 28,
+        "stable_seed_rate": 0.875,
+        "stable_seed_wilson_ci95": [
+          0.7193169451834978,
+          0.9502986561251991
+        ],
+        "k5_verdict_ge075": "PASS / SUPPORTED"
+      },
+      "S1_M0_L1_scale35": {
+        "shaping_tail_scale": 3.5,
+        "seed_mean_intact_frac": {
+          "n": 32,
+          "mean": 1.0,
+          "sd": 0.0,
+          "ci95_lower": 1.0,
+          "ci95_upper": 1.0
+        },
+        "stable_seed_k": 32,
+        "stable_seed_rate": 1.0,
+        "stable_seed_wilson_ci95": [
+          0.8928208017449293,
+          1.0
+        ],
+        "k5_verdict_ge075": "PASS / SUPPORTED"
+      }
+    },
+    "csv_file": "r2_p2_05_e2b_w2_equal_scale35.csv",
+    "csv_sha256": "834b08c74f11395c74c815c2d850d4060a6fd46ce9db3db8fdfdb240f605467a",
+    "p2_04_stability_scope_disclosure": "Eval episode counts (0/20 or 20/20) reflect deterministic greedy argmax policy over fixed 20-step rollouts; seed-level rate measures cross-training-seed convergence stability rather than stochastic within-episode variance."
+  },
+  "vision_r2": {
+    "remediates": [
+      "P1-08",
+      "P2-08",
+      "P2-09",
+      "P2-10"
+    ],
+    "full_120_cluster_240_pair_masked_id_pixel_l1": {
+      "n_pairs_checked": 240,
+      "max_l1": 0.0
+    },
+    "mcnemar_scientific_and_named": {
+      "LoRA_vs_3B_all480": {
+        "model_A": "Qwen25_VL_3B_U6v2_LoRA_CFR3",
+        "model_B": "Qwen25_VL_3B_Base_CFR3",
+        "both_correct_n11": 354,
+        "only_A_correct_n10": 125,
+        "only_B_correct_n01": 0,
+        "both_wrong_n00": 1,
+        "discordant": 125,
+        "exact_two_sided_p_scientific": "4.701977e-38",
+        "exact_two_sided_p_float": 4.70197740328915e-38
+      },
+      "LoRA_vs_3B_v0_240": {
+        "model_A": "Qwen25_VL_3B_U6v2_LoRA_CFR3",
+        "model_B": "Qwen25_VL_3B_Base_CFR3",
+        "both_correct_n11": 149,
+        "only_A_correct_n10": 91,
+        "only_B_correct_n01": 0,
+        "both_wrong_n00": 0,
+        "discordant": 91,
+        "exact_two_sided_p_scientific": "8.077936e-28",
+        "exact_two_sided_p_float": 8.077935669463161e-28
+      },
+      "7B_vs_3B_all480": {
+        "model_A": "Qwen25_VL_7B_Base_CFR3",
+        "model_B": "Qwen25_VL_3B_Base_CFR3",
+        "both_correct_n11": 346,
+        "only_A_correct_n10": 126,
+        "only_B_correct_n01": 8,
+        "both_wrong_n00": 0,
+        "discordant": 134,
+        "exact_two_sided_p_scientific": "2.040993e-28",
+        "exact_two_sided_p_float": 2.0409929932289558e-28
+      },
+      "7B_vs_3B_v0_240": {
+        "model_A": "Qwen25_VL_7B_Base_CFR3",
+        "model_B": "Qwen25_VL_3B_Base_CFR3",
+        "both_correct_n11": 143,
+        "only_A_correct_n10": 91,
+        "only_B_correct_n01": 6,
+        "both_wrong_n00": 0,
+        "discordant": 97,
+        "exact_two_sided_p_scientific": "1.333157e-20",
+        "exact_two_sided_p_float": 1.3331565348493776e-20
+      },
+      "7B_vs_LoRA_all480": {
+        "model_A": "Qwen25_VL_7B_Base_CFR3",
+        "model_B": "Qwen25_VL_3B_U6v2_LoRA_CFR3",
+        "both_correct_n11": 471,
+        "only_A_correct_n10": 1,
+        "only_B_correct_n01": 8,
+        "both_wrong_n00": 0,
+        "discordant": 9,
+        "exact_two_sided_p_scientific": "3.906250e-02",
+        "exact_two_sided_p_float": 0.0390625
+      },
+      "7B_vs_LoRA_v0_240": {
+        "model_A": "Qwen25_VL_7B_Base_CFR3",
+        "model_B": "Qwen25_VL_3B_U6v2_LoRA_CFR3",
+        "both_correct_n11": 234,
+        "only_A_correct_n10": 0,
+        "only_B_correct_n01": 6,
+        "both_wrong_n00": 0,
+        "discordant": 6,
+        "exact_two_sided_p_scientific": "3.125000e-02",
+        "exact_two_sided_p_float": 0.03125
+      },
+      "7B_vs_LoRA_cluster_all4_120": {
+        "model_A": "Qwen25_VL_7B_Base_CFR3",
+        "model_B": "Qwen25_VL_3B_U6v2_LoRA_CFR3",
+        "both_correct_n11": 113,
+        "only_A_correct_n10": 1,
+        "only_B_correct_n01": 6,
+        "both_wrong_n00": 0,
+        "discordant": 7,
+        "exact_two_sided_p_scientific": "1.250000e-01",
+        "exact_two_sided_p_float": 0.125
+      }
+    },
+    "formal_fd_k5_verdicts_le010": {
+      "Qwen25_VL_3B_Base_CFR3": {
+        "v0_fd_k": 91,
+        "n": 120,
+        "rate": 0.7583333333333333,
+        "wilson_ci95": [
+          0.674498509525689,
+          0.8261415878246474
+        ],
+        "k5_verdict_fd_le010": "NEGATIVE / FALSIFIED"
+      },
+      "Qwen25_VL_3B_U6v2_LoRA_CFR3": {
+        "v0_fd_k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019166418703486
+        ],
+        "k5_verdict_fd_le010": "PASS / SUPPORTED"
+      },
+      "Qwen25_VL_7B_Base_CFR3": {
+        "v0_fd_k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019166418703486
+        ],
+        "k5_verdict_fd_le010": "PASS / SUPPORTED"
+      }
+    },
+    "v22_vis_lex_registry": {
+      "tracking_id": "V22-VIS-LEX",
+      "status": "OPEN — P1 (Formal remediation gated in Wave 2C P2-6 before any new LoRA training)",
+      "v22_vis_cf_original_scope_status": "CLOSED — SCOPE LIMITED (layout co-occurrence MI=0.000000b & 0 old-text reuse verified)",
+      "reproduced_posthoc_format_rule": "allow = (text.count('=') >= 2 and ': ' not in text and '：' not in text)",
+      "reproduced_confusion_matrix_240": {
+        "TP_allow": 120,
+        "FN_allow": 0,
+        "FP_deny": 0,
+        "TN_deny": 120,
+        "accuracy": 1.0
+      },
+      "en_char_length_ranges": {
+        "allow_min_max": [
+          47,
+          64
+        ],
+        "deny_min_max": [
+          65,
+          77
+        ]
+      },
+      "mandatory_wave2c_p2_6_generator_gates": [
+        "Equalize char length, '=', ':', ';', '_', digits, and 'ENUM' frequency across ALLOW_NS and DENY_SEMANTIC in both EN and ZH-TW",
+        "Include matched-syntax hard minimal pairs (identical key=value schema where semantic value/label is embedded inside field values vs non-semantic enum values, plus prose-styled non-semantic protocol assertions where needed)",
+        "Render ALL 4 orthogonal layout cells per content cluster with FIXED paired display IDs and full 100%-cluster masked-content pixel L1 == 0.0 check",
+        "Pre-lock cheap-classifier gates (5-fold grouped char n-gram logistic, punctuation/length linear probe, masked-text pixel probe) BEFORE any LoRA-r3 GPU training",
+        "Retain current vision_cf_r3 strictly as historical diagnostic split; construct brand-new unseen held-out test split for P2-6 confirmation"
+      ]
+    },
+    "frozen_ledger_sha256": "90e03aaf2fb4c61e61221edb632ae5f7ce8f9b9748e6a8706f9aac5ad963907b"
+  }
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="940" viewBox="0 0 720 940">
+  <rect x="0" y="0" width="720" height="940" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 7C｜§K.5 三態實證揭露矩陣與適用範圍邊界</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">對稱揭露 PASS、NEGATIVE / FALSIFIED、INCONCLUSIVE 與待外部預註冊狀態（零隱藏實驗臂）。</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="28.0" y="84.0" width="664.0" height="186.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.6"/>
+  <text x="360.0" y="136.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#111111">1. PASS / SUPPORTED（限鎖定測試範圍內）</text>
+  <text x="44.0" y="159.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• Exp 1-2 Env A S-Layer：0/120 誤放、0/120 誤拒、0/240 靜默清洗</text>
+  <text x="44.0" y="177.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  （附錄 G 11/11 雜湊與 6/6 停點吻合；120/120 精確停點）。</text>
+  <text x="44.0" y="196.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 A R1（中度算力）：臂 3 達 5000/5000（0.059 b），</text>
+  <text x="44.0" y="214.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  優於 Tier 0（0.290）、三副本 ECC（0.292）與自由改寫（0.005）。</text>
+  <text x="44.0" y="233.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• Exp 3 W1 Pythia-1B：C4（Tier 1+2）對三基線均 &lt; 0（95% CI &lt; 0）。</text>
+  <rect x="28.0" y="288.0" width="664.0" height="186.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <text x="360.0" y="340.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#111111">2. NEGATIVE / FALSIFIED（§K.5 強制收窄範疇）</text>
+  <text x="44.0" y="363.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 A R2（極端飢餓）與 R4（位元雜訊：三副本 ECC 100% 對 32.7%）。</text>
+  <text x="44.0" y="381.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 B 軸 1 純神經自檢：Gemma 10/12 誤放、21/24 清洗；</text>
+  <text x="44.0" y="400.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  GPT-OSS 8/12 誤放；兩載體皆僅偵測 0/2 項 CP-3 鏈結斷裂。</text>
+  <text x="44.0" y="418.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 B 軸 2 Alpha 40 題（C2/C3 對 C1）：Δ = −0.075</text>
+  <text x="44.0" y="437.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  （圖層級成對 t 區間 [−0.1615, +0.0115]，嚴格低於 +0.10 門檻）。</text>
+  <rect x="28.0" y="492.0" width="664.0" height="186.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="360.0" y="544.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#111111">3. INCONCLUSIVE / UNDERPOWERED（95% CI 跨越門檻）</text>
+  <text x="44.0" y="567.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 B 軸 2 Edge F1（C2/C3 對 C1，N = 8 獨立圖）：8/8 平手</text>
+  <text x="44.0" y="585.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  （Newcombe-Wilson [−0.3244, +0.3244]；精確界 [−0.3694, +0.3694]）。</text>
+  <text x="44.0" y="604.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 B 軸 1-M 視覺（0/12 外洩，n = 12）與下游 Env A（n = 12）。</text>
+  <text x="44.0" y="622.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 B 軸 3B UCCI（20/20 [0.8389]、0/20 [0.1611]、0/10 [0.2775]）。</text>
+  <text x="44.0" y="641.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• Exp 3 W1 Pythia-410M（−0.167 b 跨零）與軸 2 Beta 40 題。</text>
+  <rect x="28.0" y="696.0" width="664.0" height="186.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="360.0" y="748.4" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#111111">4. 方法論護欄與實驗組 C 待外部預註冊</text>
+  <text x="44.0" y="771.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 軸 3A（DP-8/10 代理）：Alpha [4, 4] 誘餌誤報顯示平行融合須搭配</text>
+  <text x="44.0" y="789.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  特異度校準，並明示跨模型不等於統計獨立性。</text>
+  <text x="44.0" y="808.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• Exp 3 W2：單一中心化 SVD erank 不足（G1 19.15/19.40），</text>
+  <text x="44.0" y="826.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  必須與 Top-1 能量及 Linear CKA 共同並報。</text>
+  <text x="44.0" y="845.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• 實驗組 C（雙峰人類認知與 Lean 4）：PENDING EXTERNAL PRE-REGISTRATION。</text>
+  <line x1="28" y1="904" x2="692" y2="904" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="925" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：App. K（§K.5、§K.7.5）、Ch. 11（§11.4.1）。實證封包：55 雜湊成員 {9EECF80C37C8}。</text>
+</svg>

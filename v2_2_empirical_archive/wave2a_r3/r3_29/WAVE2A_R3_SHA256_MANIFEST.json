@@ -1,0 +1,51 @@
+{
+  "manifest_id": "OAIF_v2_2_Phase2_Wave2A_r3_MicroClosure_Manifest",
+  "timestamp_utc": "2026-12-22T17:41:12.162039+00:00",
+  "curated_file_count": 7,
+  "package_root_sha256": "14292f97d043358df21f7f6d5b5aeb335b40ec2f836a335f488e41a8e70e73b6",
+  "frozen_baselines_verified": {
+    "errors": [],
+    "p27": "64/64 (root=F3E01385118F)",
+    "p28": "13/13 (root=770A68647ED4, R0=521CBDB4AFF2)",
+    "e5": "30C003F33967",
+    "pass1": "150/150",
+    "hf": {
+      "model_OAIF-Nano-19M-Tier0-Compact": "5/5",
+      "model_OAIF-Nano-19M-Tier12-IIE-Decomp": "5/5",
+      "model_OAIF-Qwen25VL3B-Vision-Boundary-LoRA-v2": "5/5",
+      "dataset_OAIF-Empirical-Bench-v2": "82/82",
+      "space_OAIF-SLayer-Deterministic-Auditor": "5/5"
+    },
+    "pyc_count": 0
+  },
+  "files": {
+    "WAVE2B_PRE_PLAN_v2_P2_4_AND_P2_5_20261223.md": {
+      "bytes": 7265,
+      "sha256": "7cf8674c6dcb955d699d50008ca6a9c3887a5c773563e4be144f38447cdc989d"
+    },
+    "r3_provenance_and_scope_addendum.json": {
+      "bytes": 1277,
+      "sha256": "603be002d74122d2ecc27b1df48b1c9be516020e7a020fcf0f6ff0e31997aecb"
+    },
+    "r3_u5_l_14runs_full_token_ledger_v2.jsonl": {
+      "bytes": 5205126,
+      "sha256": "bc5d337c7106e34cf219af726bb37fc674e2e33855b9d71dd01c32272f0d2fbd"
+    },
+    "r3_u5_r_full_token_ledger_v2.jsonl": {
+      "bytes": 416203,
+      "sha256": "39efb32d154dd05c3f59a5c833e886435b1146cf6d1a19e1687217a87fd69263"
+    },
+    "run_wave2a_r3_micro_closure.py": {
+      "bytes": 46041,
+      "sha256": "8a28bd079e68634c602ffb3d5d8696d08156c4e7034539ff226d212dbc52090b"
+    },
+    "seal_and_verify_wave2a_r3.py": {
+      "bytes": 7021,
+      "sha256": "c09d1664bcd46ef86d690de743ab6c3c687e0be98d2567dd1518bcc521a1856c"
+    },
+    "wave2a_r3_micro_closure_summary.json": {
+      "bytes": 16772,
+      "sha256": "d3412ff5298299f4d94ceabf07fb470285a6d541503bafe2c9447665e5f6b942"
+    }
+  }
+}

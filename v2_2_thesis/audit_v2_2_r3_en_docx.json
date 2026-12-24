@@ -1,0 +1,108 @@
+{
+  "edition": "OAIF_v2_2_EN_Monochrome_Preprint_Edition",
+  "docx_file": "OAIF_Main_Thesis_v2_2_Monochrome_EN_20261224.docx",
+  "docx_bytes": 5712139,
+  "docx_sha256": "915170FACAA7684D9646DB7945355A7A493FFD2C386F3C75C791BA1003A42167",
+  "abstract_md_file": "OAIF_Main_Thesis_v2_2_EN_Abstract_With_LLM_Lead.md",
+  "abstract_md_sha256": "544D434FFF971140BD33DCFB29DBAD6B2F9FB21296A120B3AAEBF51F858B2D1A",
+  "figures_embedded": "16/16",
+  "omml_dual_equations": 8,
+  "tables_rendered": 32,
+  "headings_rendered": 309,
+  "raw_frac_leaks": 0,
+  "total_notes_extracted": 137,
+  "total_locks_bracketed": 145,
+  "total_hashes_braced": 59,
+  "per_chapter": [
+    {
+      "file": "01_ch1_introduction.md",
+      "notes_extracted": 3,
+      "locks_bracketed": 6,
+      "hashes_braced": 2
+    },
+    {
+      "file": "02_ch2_conceptual_separation_of_intelligence_profiles.md",
+      "notes_extracted": 5,
+      "locks_bracketed": 2,
+      "hashes_braced": 0
+    },
+    {
+      "file": "03_ch3_oaif_overview.md",
+      "notes_extracted": 0,
+      "locks_bracketed": 0,
+      "hashes_braced": 0
+    },
+    {
+      "file": "04_ch4_oaif_v2_1_llm_profile.md",
+      "notes_extracted": 5,
+      "locks_bracketed": 6,
+      "hashes_braced": 0
+    },
+    {
+      "file": "05_ch5_oaif_v3_0_agi_profile.md",
+      "notes_extracted": 4,
+      "locks_bracketed": 4,
+      "hashes_braced": 0
+    },
+    {
+      "file": "06_ch6_zero_premise_ethics_architecture.md",
+      "notes_extracted": 2,
+      "locks_bracketed": 5,
+      "hashes_braced": 0
+    },
+    {
+      "file": "07_ch7_semantic_stability.md",
+      "notes_extracted": 5,
+      "locks_bracketed": 13,
+      "hashes_braced": 0
+    },
+    {
+      "file": "08_ch8_cross_profile_compatibility.md",
+      "notes_extracted": 3,
+      "locks_bracketed": 22,
+      "hashes_braced": 0
+    },
+    {
+      "file": "09_ch9_human_role_ast.md",
+      "notes_extracted": 4,
+      "locks_bracketed": 10,
+      "hashes_braced": 0
+    },
+    {
+      "file": "10_ch10_open_exploration_and_iie.md",
+      "notes_extracted": 11,
+      "locks_bracketed": 8,
+      "hashes_braced": 2
+    },
+    {
+      "file": "11_ch11_limitations_open_questions_future_work.md",
+      "notes_extracted": 3,
+      "locks_bracketed": 5,
+      "hashes_braced": 3
+    },
+    {
+      "file": "12_ch12_conclusion.md",
+      "notes_extracted": 3,
+      "locks_bracketed": 7,
+      "hashes_braced": 2
+    },
+    {
+      "file": "13_appendices_a_to_h.md",
+      "notes_extracted": 39,
+      "locks_bracketed": 44,
+      "hashes_braced": 5
+    },
+    {
+      "file": "14_appendices_i_to_k.md",
+      "notes_extracted": 44,
+      "locks_bracketed": 12,
+      "hashes_braced": 29
+    },
+    {
+      "file": "15_references_and_index.md",
+      "notes_extracted": 5,
+      "locks_bracketed": 1,
+      "hashes_braced": 14
+    }
+  ]
+}

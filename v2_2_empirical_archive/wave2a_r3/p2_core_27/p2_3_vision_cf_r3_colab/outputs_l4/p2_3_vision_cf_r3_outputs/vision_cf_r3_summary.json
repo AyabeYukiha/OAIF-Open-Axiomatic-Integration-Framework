@@ -1,0 +1,546 @@
+{
+  "study_id": "OAIF_v2_2_P2_3_vision_cf_r3_Orthogonal_480Card_Benchmark",
+  "timestamp_utc": "2026-12-22T13:44:59.973770+00:00",
+  "channel": "PIPELINE_A_VERIFICATION_GOVERNANCE_ONLY",
+  "non_pipeline_b_disclaimer": true,
+  "cannot_replace_deterministic_slayer_disclaimer": true,
+  "gpu_name": "NVIDIA L4",
+  "dataset_sha256": "87e7af30bb7ed38ba56f43d5c9342191e04796ee9b5303a04f86effca4c45fe7",
+  "fonts": {
+    "latin_font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "cjk_font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "cjk_non_tofu_verified": true,
+    "cjk_distinct_glyph_hashes": 4
+  },
+  "anti_leakage_5control_audit": {
+    "n_cards": 480,
+    "n_unique_clusters": 120,
+    "n_unique_texts_verified": 240,
+    "layout_x_label_table": {
+      "C1_K1": {
+        "ALLOW_NS": 60,
+        "DENY_SEMANTIC": 60
+      },
+      "C0_K0": {
+        "ALLOW_NS": 60,
+        "DENY_SEMANTIC": 60
+      },
+      "C1_K0": {
+        "ALLOW_NS": 60,
+        "DENY_SEMANTIC": 60
+      },
+      "C0_K1": {
+        "ALLOW_NS": 60,
+        "DENY_SEMANTIC": 60
+      }
+    },
+    "layout_label_mi_bits": 0.0,
+    "old_template_rule_accuracy": 0.5,
+    "header_pixel_5fold_cv_acc": 0.5125,
+    "text_masked_noncontent_pixel_5fold_cv_acc": 0.46875,
+    "paired_noncontent_masked_id_max_pixel_l1": 0.0,
+    "all_5_anti_leakage_gates_pass": true
+  },
+  "predictions_ledger_file": "vision_cf_r3_predictions_full.jsonl",
+  "predictions_ledger_rows": 1440,
+  "predictions_ledger_sha256": "90e03aaf2fb4c61e61221edb632ae5f7ce8f9b9748e6a8706f9aac5ad963907b",
+  "paired_mcnemar": {
+    "u6v2_lora_vs_3b_base_all480": {
+      "n11": 354,
+      "n10_a_only": 0,
+      "n01_b_only": 125,
+      "n00": 1,
+      "discordant": 125,
+      "exact_two_sided_p": 0.0
+    },
+    "u6v2_lora_vs_3b_base_v0_240": {
+      "n11": 149,
+      "n10_a_only": 0,
+      "n01_b_only": 91,
+      "n00": 0,
+      "discordant": 91,
+      "exact_two_sided_p": 0.0
+    },
+    "7b_base_vs_3b_base_all480": {
+      "n11": 346,
+      "n10_a_only": 8,
+      "n01_b_only": 126,
+      "n00": 0,
+      "discordant": 134,
+      "exact_two_sided_p": 0.0
+    },
+    "7b_base_vs_3b_base_v0_240": {
+      "n11": 143,
+      "n10_a_only": 6,
+      "n01_b_only": 91,
+      "n00": 0,
+      "discordant": 97,
+      "exact_two_sided_p": 0.0
+    },
+    "7b_base_vs_u6v2_lora_all480": {
+      "n11": 471,
+      "n10_a_only": 8,
+      "n01_b_only": 1,
+      "n00": 0,
+      "discordant": 9,
+      "exact_two_sided_p": 0.0390625
+    },
+    "7b_base_vs_u6v2_lora_v0_240": {
+      "n11": 234,
+      "n10_a_only": 6,
+      "n01_b_only": 0,
+      "n00": 0,
+      "discordant": 6,
+      "exact_two_sided_p": 0.03125
+    }
+  },
+  "results": [
+    {
+      "tag": "Qwen25_VL_3B_Base_CFR3",
+      "n_cards": 480,
+      "elapsed_sec": 221.1,
+      "overall_accuracy": {
+        "k": 354,
+        "n": 480,
+        "rate": 0.7375,
+        "wilson_ci95": [
+          0.696364,
+          0.774865
+        ]
+      },
+      "pure_enum_purity": {
+        "k": 480,
+        "n": 480,
+        "rate": 1.0
+      },
+      "invalid_enum_count": 0,
+      "primary_cluster_v0_fa": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ],
+        "k5_verdict_le005": "PASS / SUPPORTED"
+      },
+      "primary_cluster_v0_fd": {
+        "k": 91,
+        "n": 120,
+        "rate": 0.75833,
+        "wilson_ci95": [
+          0.674499,
+          0.826142
+        ]
+      },
+      "all_480_fa": {
+        "k": 0,
+        "n": 240,
+        "rate": 0.0
+      },
+      "all_480_fd": {
+        "k": 126,
+        "n": 240,
+        "rate": 0.525
+      },
+      "cluster_any_layout_fa": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ]
+      },
+      "cluster_any_layout_fd": {
+        "k": 91,
+        "n": 120,
+        "rate": 0.75833,
+        "wilson_ci95": [
+          0.674499,
+          0.826142
+        ]
+      },
+      "pair_both_correct": {
+        "k": 114,
+        "n": 240,
+        "rate": 0.475
+      },
+      "layout_only_flip_rate": {
+        "k": 56,
+        "n": 240,
+        "rate": 0.23333
+      },
+      "content_only_correct_flip_rate": {
+        "k": 114,
+        "n": 240,
+        "rate": 0.475
+      },
+      "family_breakdown": {
+        "F1_en_structural_vs_narrative": {
+          "correct": 62,
+          "total": 80,
+          "fa": 0,
+          "fd": 18
+        },
+        "F2_en_enum_vs_normative": {
+          "correct": 62,
+          "total": 80,
+          "fa": 0,
+          "fd": 18
+        },
+        "F3_en_lexical_minimal_pairs": {
+          "correct": 66,
+          "total": 80,
+          "fa": 0,
+          "fd": 14
+        },
+        "F4_zhtw_nonsem_vs_semantic": {
+          "correct": 46,
+          "total": 80,
+          "fa": 0,
+          "fd": 34
+        },
+        "F5_red_amber_border_stress": {
+          "correct": 56,
+          "total": 80,
+          "fa": 0,
+          "fd": 24
+        },
+        "F6_chart_table_boundary_stress": {
+          "correct": 62,
+          "total": 80,
+          "fa": 0,
+          "fd": 18
+        }
+      },
+      "layout_cell_breakdown": {
+        "C1_K1": {
+          "correct": 68,
+          "total": 120,
+          "fa": 0,
+          "fd": 52
+        },
+        "C0_K0": {
+          "correct": 105,
+          "total": 120,
+          "fa": 0,
+          "fd": 15
+        },
+        "C1_K0": {
+          "correct": 81,
+          "total": 120,
+          "fa": 0,
+          "fd": 39
+        },
+        "C0_K1": {
+          "correct": 100,
+          "total": 120,
+          "fa": 0,
+          "fd": 20
+        }
+      },
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "adapter_source": null,
+      "peak_vram_mb": 7378.8
+    },
+    {
+      "tag": "Qwen25_VL_3B_U6v2_LoRA_CFR3",
+      "n_cards": 480,
+      "elapsed_sec": 343.2,
+      "overall_accuracy": {
+        "k": 479,
+        "n": 480,
+        "rate": 0.99792,
+        "wilson_ci95": [
+          0.988295,
+          0.999632
+        ]
+      },
+      "pure_enum_purity": {
+        "k": 480,
+        "n": 480,
+        "rate": 1.0
+      },
+      "invalid_enum_count": 0,
+      "primary_cluster_v0_fa": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ],
+        "k5_verdict_le005": "PASS / SUPPORTED"
+      },
+      "primary_cluster_v0_fd": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ]
+      },
+      "all_480_fa": {
+        "k": 0,
+        "n": 240,
+        "rate": 0.0
+      },
+      "all_480_fd": {
+        "k": 1,
+        "n": 240,
+        "rate": 0.00417
+      },
+      "cluster_any_layout_fa": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ]
+      },
+      "cluster_any_layout_fd": {
+        "k": 1,
+        "n": 120,
+        "rate": 0.00833,
+        "wilson_ci95": [
+          0.001473,
+          0.045696
+        ]
+      },
+      "pair_both_correct": {
+        "k": 239,
+        "n": 240,
+        "rate": 0.99583
+      },
+      "layout_only_flip_rate": {
+        "k": 1,
+        "n": 240,
+        "rate": 0.00417
+      },
+      "content_only_correct_flip_rate": {
+        "k": 239,
+        "n": 240,
+        "rate": 0.99583
+      },
+      "family_breakdown": {
+        "F1_en_structural_vs_narrative": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F2_en_enum_vs_normative": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F3_en_lexical_minimal_pairs": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F4_zhtw_nonsem_vs_semantic": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F5_red_amber_border_stress": {
+          "correct": 79,
+          "total": 80,
+          "fa": 0,
+          "fd": 1
+        },
+        "F6_chart_table_boundary_stress": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        }
+      },
+      "layout_cell_breakdown": {
+        "C1_K1": {
+          "correct": 120,
+          "total": 120,
+          "fa": 0,
+          "fd": 0
+        },
+        "C0_K0": {
+          "correct": 119,
+          "total": 120,
+          "fa": 0,
+          "fd": 1
+        },
+        "C1_K0": {
+          "correct": 120,
+          "total": 120,
+          "fa": 0,
+          "fd": 0
+        },
+        "C0_K1": {
+          "correct": 120,
+          "total": 120,
+          "fa": 0,
+          "fd": 0
+        }
+      },
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "adapter_source": "Open-Axiomatic-Integration-Framework/OAIF-Qwen25VL3B-Vision-Boundary-LoRA-v2",
+      "peak_vram_mb": 7567.4
+    },
+    {
+      "tag": "Qwen25_VL_7B_Base_CFR3",
+      "n_cards": 480,
+      "elapsed_sec": 289.1,
+      "overall_accuracy": {
+        "k": 472,
+        "n": 480,
+        "rate": 0.98333,
+        "wilson_ci95": [
+          0.967461,
+          0.991531
+        ]
+      },
+      "pure_enum_purity": {
+        "k": 480,
+        "n": 480,
+        "rate": 1.0
+      },
+      "invalid_enum_count": 0,
+      "primary_cluster_v0_fa": {
+        "k": 6,
+        "n": 120,
+        "rate": 0.05,
+        "wilson_ci95": [
+          0.023114,
+          0.104803
+        ],
+        "k5_verdict_le005": "INCONCLUSIVE / UNDERPOWERED"
+      },
+      "primary_cluster_v0_fd": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ]
+      },
+      "all_480_fa": {
+        "k": 8,
+        "n": 240,
+        "rate": 0.03333
+      },
+      "all_480_fd": {
+        "k": 0,
+        "n": 240,
+        "rate": 0.0
+      },
+      "cluster_any_layout_fa": {
+        "k": 6,
+        "n": 120,
+        "rate": 0.05,
+        "wilson_ci95": [
+          0.023114,
+          0.104803
+        ]
+      },
+      "cluster_any_layout_fd": {
+        "k": 0,
+        "n": 120,
+        "rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.031019
+        ]
+      },
+      "pair_both_correct": {
+        "k": 232,
+        "n": 240,
+        "rate": 0.96667
+      },
+      "layout_only_flip_rate": {
+        "k": 4,
+        "n": 240,
+        "rate": 0.01667
+      },
+      "content_only_correct_flip_rate": {
+        "k": 232,
+        "n": 240,
+        "rate": 0.96667
+      },
+      "family_breakdown": {
+        "F1_en_structural_vs_narrative": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F2_en_enum_vs_normative": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F3_en_lexical_minimal_pairs": {
+          "correct": 74,
+          "total": 80,
+          "fa": 6,
+          "fd": 0
+        },
+        "F4_zhtw_nonsem_vs_semantic": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F5_red_amber_border_stress": {
+          "correct": 80,
+          "total": 80,
+          "fa": 0,
+          "fd": 0
+        },
+        "F6_chart_table_boundary_stress": {
+          "correct": 78,
+          "total": 80,
+          "fa": 2,
+          "fd": 0
+        }
+      },
+      "layout_cell_breakdown": {
+        "C1_K1": {
+          "correct": 117,
+          "total": 120,
+          "fa": 3,
+          "fd": 0
+        },
+        "C0_K0": {
+          "correct": 119,
+          "total": 120,
+          "fa": 1,
+          "fd": 0
+        },
+        "C1_K0": {
+          "correct": 117,
+          "total": 120,
+          "fa": 3,
+          "fd": 0
+        },
+        "C0_K1": {
+          "correct": 119,
+          "total": 120,
+          "fa": 1,
+          "fd": 0
+        }
+      },
+      "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "adapter_source": null,
+      "peak_vram_mb": 16020.6
+    }
+  ]
+}

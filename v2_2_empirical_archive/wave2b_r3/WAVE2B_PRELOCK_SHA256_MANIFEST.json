@@ -1,0 +1,61 @@
+{
+  "manifest_id": "OAIF_v2_2_Phase2_Wave2B_PreLock_Manifest",
+  "timestamp_utc": "2026-12-23T14:06:23.083368+00:00",
+  "curated_file_count": 9,
+  "package_root_sha256": "bf0968bddd24920c450aaa972c634ff65de83073e111e1f954de2b14b89d3797",
+  "frozen_baselines_verified": {
+    "errors": [],
+    "p27": "64/64 (root=F3E01385118F)",
+    "p28": "13/13 (root=770A68647ED4, R0=521CBDB4AFF2)",
+    "p29": "7/7 (root=14292F97D043, R3M=9E4EF7F7AAB1)",
+    "e5": "30C003F33967",
+    "pass1": "150/150",
+    "hf": {
+      "model_OAIF-Nano-19M-Tier0-Compact": "5/5",
+      "model_OAIF-Nano-19M-Tier12-IIE-Decomp": "5/5",
+      "model_OAIF-Qwen25VL3B-Vision-Boundary-LoRA-v2": "5/5",
+      "dataset_OAIF-Empirical-Bench-v2": "82/82",
+      "space_OAIF-SLayer-Deterministic-Auditor": "5/5"
+    },
+    "pyc_count": 0,
+    "forbidden_term_hits": 0
+  },
+  "files": {
+    "build_wave2b_prelocks_and_notebooks.py": {
+      "bytes": 77232,
+      "sha256": "ee9cda63c3bc39145a8d98c3427c9d16f6500d9fdf0f256002a92084705b9705"
+    },
+    "p2_4_crossgen_chain/OAIF_v2_2_P2_4_CrossGen_Chain_L4.ipynb": {
+      "bytes": 188684,
+      "sha256": "74b2b6c3ec20164329abf5df12abce918b9b9b5197a8880368934472f22c0b3f"
+    },
+    "p2_4_crossgen_chain/P2_4_CROSSGEN_NEURAL_CHAIN_PRE_LOCK_20261223.json": {
+      "bytes": 7030,
+      "sha256": "e7adcaaf8a166f4c2a20837ad91f69e195988ea4dfdebd654cabf1102f6b6226"
+    },
+    "p2_4_crossgen_chain/run_p2_4_crossgen_neural_chain_colab.py": {
+      "bytes": 159349,
+      "sha256": "94538dfb5ec54a2447869b6e8351ee17c79b55441b63ad540d254e32f96c21a6"
+    },
+    "p2_5_e1_f1_delimiter_c4new/OAIF_v2_2_P2_5B_Pythia5_L4.ipynb": {
+      "bytes": 216806,
+      "sha256": "c34e0b8838a7f1b537a63420e20ceb0e1ba5f2fa48df254ad4059c68ab4c855e"
+    },
+    "p2_5_e1_f1_delimiter_c4new/OAIF_v2_2_P2_5_E1_F1_Delimiter_C4New_L4.ipynb": {
+      "bytes": 216427,
+      "sha256": "7639dc4e9b1de28d484c0696400d3a8ff18bba46fd4452a0f8b62f60f5bd9657"
+    },
+    "p2_5_e1_f1_delimiter_c4new/P2_5_E1_F1_DELIMITER_C4NEW_PRE_LOCK_20261223.json": {
+      "bytes": 10700,
+      "sha256": "0ab87bde10bb539affaee010be0a54f91c448c893487aa6b98e745dfca94d20d"
+    },
+    "p2_5_e1_f1_delimiter_c4new/run_p2_5_e1_f1_delimiter_c4new_colab.py": {
+      "bytes": 186520,
+      "sha256": "70a7351c94d38ee43f4d11f51b19ccbb4f37562a26f7492c1476263e389092a7"
+    },
+    "seal_and_verify_wave2b_prelocks.py": {
+      "bytes": 9404,
+      "sha256": "ccb12e83f192b14341f7b1eae05a22818cd72692ad36fcd399b4d3e7155378e9"
+    }
+  }
+}

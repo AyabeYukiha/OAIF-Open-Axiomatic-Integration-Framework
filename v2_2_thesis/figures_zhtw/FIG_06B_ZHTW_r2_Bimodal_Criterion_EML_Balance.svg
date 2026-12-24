@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="880" viewBox="0 0 720 880">
+  <rect x="0" y="0" width="720" height="880" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="18.0" font-weight="700" fill="#111111">圖 6B｜雙峰認知探索共同判準與雙支柱互補類比</text>
+  <text x="28" y="56" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.2" fill="#555555">實驗組 C.1 共同否證規則（§K.4）與雙支柱 eml(x, y) = exp(x) − ln(y) 啟發性結構類比。</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="28.0" y="84.0" width="664.0" height="384.0" rx="5" ry="5" fill="#F4F4F4" stroke="#7A7A7A" stroke-width="1.2"/>
+  <text x="42.0" y="108.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#2B2B2B">1. 雙峰人類認知探索協議（實驗組 C.1 — 3 × 3 = 9 格）</text>
+  <rect x="48.0" y="124.0" width="296.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="196.0" y="154.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111111">封閉探索策略型子群組</text>
+  <text x="196.0" y="176.5" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" fill="#2B2B2B">[CAND-EXP-009]</text>
+  <text x="196.0" y="194.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" fill="#2B2B2B">降低自然語言文法負荷</text>
+  <rect x="376.0" y="124.0" width="296.0" height="86.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="524.0" y="154.1" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.0" font-weight="700" fill="#111111">開放探索策略型子群組</text>
+  <text x="524.0" y="176.5" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" fill="#2B2B2B">[CAND-EXP-010]</text>
+  <text x="524.0" y="194.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.4" fill="#2B2B2B">降低收斂失焦漂移負荷</text>
+  <rect x="48.0" y="262.0" width="624.0" height="182.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+  <text x="360.0" y="302.9" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111111">獨立 §K.5 95% CI 裁決（共同成功判準）</text>
+  <text x="64.0" y="325.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• PASS / SUPPORTED（1/9 組合）：</text>
+  <text x="64.0" y="344.2" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  兩子群組皆各自獨立達成 PASS / SUPPORTED。</text>
+  <text x="64.0" y="362.8" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• NEGATIVE / FALSIFIED（5/9 組合）：</text>
+  <text x="64.0" y="381.4" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  任一子群組落入 NEGATIVE / FALSIFIED 即判定否證。</text>
+  <text x="64.0" y="400.0" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">• INCONCLUSIVE / UNDERPOWERED（3/9 組合）：</text>
+  <text x="64.0" y="418.6" text-anchor="start" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.6" fill="#2B2B2B">  兩組皆未遭否證，且至少一組信賴區間跨越門檻。</text>
+  <line x1="196.0" y1="210.0" x2="260.0" y2="262.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="260.0,262.0 251.3,259.7 255.9,254.0" fill="#111111"/>
+  <line x1="524.0" y1="210.0" x2="460.0" y2="262.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="460.0,262.0 464.1,254.0 468.7,259.7" fill="#111111"/>
+  <rect x="28.0" y="492.0" width="664.0" height="336.0" rx="5" ry="5" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <text x="42.0" y="516.0" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.8" font-weight="700" fill="#2B2B2B">2. 雙支柱制衡 — eml(x, y) = exp(x) − ln(y)［僅為啟發性類比］</text>
+  <rect x="68.0" y="536.0" width="584.0" height="104.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.6"/>
+  <text x="360.0" y="575.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.0" font-weight="700" fill="#111111">Integration 整合支柱（ln 極）</text>
+  <text x="360.0" y="598.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.0" fill="#2B2B2B">不可變正典公理 ｜ 反語義污染閘門</text>
+  <text x="360.0" y="617.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.0" fill="#2B2B2B">單獨運作 → 過早收斂死鎖  [CAND-EXP-003]</text>
+  <rect x="68.0" y="702.0" width="584.0" height="104.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <text x="360.0" y="741.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="15.0" font-weight="700" fill="#111111">Open Exploration 開放探索支柱（exp 極）</text>
+  <text x="360.0" y="764.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.0" fill="#2B2B2B">可否證 IIE 與觀測多樣性結構假說</text>
+  <text x="360.0" y="783.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="13.0" fill="#2B2B2B">單獨運作 → 語義漂移與不可重壓縮</text>
+  <line x1="360.0" y1="640.0" x2="360.0" y2="702.0" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="360.0,702.0 356.3,693.8 363.7,693.8" fill="#111111"/>
+  <polygon points="360.0,640.0 363.7,648.2 356.3,648.2" fill="#111111"/>
+  <text x="424.0" y="675.0" text-anchor="middle" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="12.8" font-weight="700" fill="#2B2B2B">雙向制衡張力</text>
+  <line x1="28" y1="844" x2="692" y2="844" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="865" font-family="'Microsoft JhengHei', 'Noto Sans TC', Arial, sans-serif" font-size="11.0" fill="#555555">座標：Ch. 10（§10.3–10.4）、App. K（§K.4）。實驗組 C（Suite C）維持 PENDING EXTERNAL PRE-REGISTRATION。</text>
+</svg>

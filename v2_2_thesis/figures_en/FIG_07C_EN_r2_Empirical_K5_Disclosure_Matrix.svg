@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="720" height="940" viewBox="0 0 720 940">
+  <rect x="0" y="0" width="720" height="940" fill="#FFFFFF"/>
+  <text x="28" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#111111">Figure 7C. §K.5 Three-State Empirical Disclosure Matrix</text>
+  <text x="28" y="56" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#555555">Symmetric PASS, NEGATIVE / FALSIFIED, INCONCLUSIVE, and PENDING disclosure (zero arm suppression).</text>
+  <line x1="28" y1="68" x2="692" y2="68" stroke="#111111" stroke-width="1.5"/>
+  <rect x="28.0" y="84.0" width="664.0" height="186.0" rx="5" ry="5" fill="#E8E8E8" stroke="#111111" stroke-width="1.6"/>
+  <text x="360.0" y="136.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#111111">1. PASS / SUPPORTED  (Within Locked Test Scope)</text>
+  <text x="44.0" y="159.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Exp 1-2 Env A S-Layer: 0/120 FA, 0/120 FD, 0/240 Scrub</text>
+  <text x="44.0" y="177.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  (11/11 App. G SHA-256 &amp; 6/6 checkpoint replays; 120/120 exact stops).</text>
+  <text x="44.0" y="196.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite A v2 R1 (Moderate Compute): Arm 3 achieves 5000/5000 (0.059 b),</text>
+  <text x="44.0" y="215.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  outperforming Tier 0 (0.290), 3x ECC (0.292), and Free Paraphrase (0.005).</text>
+  <text x="44.0" y="234.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Exp 3 W1 Pythia-1B: C4 (Tier 1+2) &lt; 0 across all 3 baselines (95% CI &lt; 0).</text>
+  <rect x="28.0" y="288.0" width="664.0" height="186.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <text x="360.0" y="340.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#111111">2. NEGATIVE / FALSIFIED  (Mandatory §K.5 Scope Narrowing)</text>
+  <text x="44.0" y="363.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite A R2 (Extreme Starvation) &amp; R4 (Bit Noise: 3x ECC 100% vs. 32.7%).</text>
+  <text x="44.0" y="381.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite B Axis 1 Neural Self-Policing: Gemma 10/12 FA &amp; 21/24 Scrub;</text>
+  <text x="44.0" y="400.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  GPT-OSS 8/12 FA; both detect 0/2 CP-3 chain breaks.</text>
+  <text x="44.0" y="419.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite B Axis 2 Alpha 40-Q Acc (C2/C3 vs. C1): Delta = -0.075</text>
+  <text x="44.0" y="438.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  (graph-level paired-t [-0.1615, +0.0115], strictly below +0.10 threshold).</text>
+  <rect x="28.0" y="492.0" width="664.0" height="186.0" rx="5" ry="5" fill="#F4F4F4" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="360.0" y="544.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#111111">3. INCONCLUSIVE / UNDERPOWERED  (95% CI Straddles Threshold)</text>
+  <text x="44.0" y="567.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite B Axis 2 Edge F1 (C2/C3 vs. C1, N = 8 graphs): 8/8 tie</text>
+  <text x="44.0" y="585.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  (Newcombe-Wilson [-0.3244, +0.3244]; exact bound [-0.3694, +0.3694]).</text>
+  <text x="44.0" y="604.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite B Axis 1-M Vision (0/12 leak, n = 12) &amp; Downstream Env A (n = 12).</text>
+  <text x="44.0" y="623.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite B Axis 3B UCCI (20/20 [0.8389], 0/20 [0.1611], 0/10 [0.2775]).</text>
+  <text x="44.0" y="642.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Exp 3 W1 Pythia-410M (-0.167 b, CI crosses 0) &amp; Axis 2 Beta 40-Q.</text>
+  <rect x="28.0" y="696.0" width="664.0" height="186.0" rx="5" ry="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="360.0" y="748.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#111111">4. Methodological Guards &amp; Suite C Pending External Gate</text>
+  <text x="44.0" y="771.2" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Axis 3A (DP-8/10 Proxy): Alpha [4, 4] decoy FP proves parallel fusion</text>
+  <text x="44.0" y="789.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  requires specificity calibration + explicit non-independence disclaimer.</text>
+  <text x="44.0" y="808.6" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Exp 3 W2: Scalar centered-SVD erank alone is insufficient (G1 19.15/19.40);</text>
+  <text x="44.0" y="827.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">  must be co-reported jointly with Top-1 Energy and Linear CKA.</text>
+  <text x="44.0" y="846.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#2B2B2B">• Suite C (Human Bimodal &amp; Lean 4): PENDING EXTERNAL PRE-REGISTRATION.</text>
+  <line x1="28" y1="904" x2="692" y2="904" stroke="#CCCCCC" stroke-width="1.0"/>
+  <text x="28" y="925" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#555555">Coordinates: App. K (§K.5, §K.7.5), Ch. 11 (§11.4.1). Empirical Archive: 55 hashed members {9EECF80C37C8}.</text>
+</svg>
